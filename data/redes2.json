@@ -4510,7 +4510,7 @@
     "me_gusta": 5,
     "comentarios": 0,
     "compartidos": null,
-    "vistas": 324,
+    "vistas": 325,
     "propia": "Sí",
     "key": "yt-jkV1hG70-4c",
     "url": "https://www.youtube.com/watch?v=jkV1hG70-4c"
@@ -4629,7 +4629,7 @@
     "fecha": "2026-11-27",
     "texto": "⚖️💜 Banfi participó de un",
     "nota_id": null,
-    "me_gusta": 48,
+    "me_gusta": 51,
     "comentarios": 0,
     "compartidos": null,
     "vistas": null,
@@ -4643,7 +4643,7 @@
     "fecha": "2026-11-27",
     "texto": "⚖️💜 Banfi participó de un",
     "nota_id": null,
-    "me_gusta": 11,
+    "me_gusta": 13,
     "comentarios": 1,
     "compartidos": 1,
     "vistas": null,
@@ -4678,5 +4678,21 @@
     "propia": "Sí",
     "key": "fb-116101835114568_1805422598249994",
     "url": "https://www.facebook.com/1769483335177254/posts/1805422598249994"
+  },
+  {
+    "red": "Instagram",
+    "cuenta": "@pmynoticias",
+    "fecha": "2026-11-27",
+    "texto": "JURÓ NUEVO JUEZ DE LA CÁMARA PENAL DE PUERTO MADRYN Se realizó en la Sala de Audiencias del Superior Tribunal de Justicia el acto en el cual",
+    "nota_id": 15205,
+    "me_gusta": null,
+    "comentarios": null,
+    "compartidos": null,
+    "vistas": null,
+    "propia": "No",
+    "key": "cp-74da3910979d72e8",
+    "url": "https://www.instagram.com/p/DgQgARwiqmq/",
+    "cuenta_url": "https://www.instagram.com/pmynoticias/",
+    "carga": "búsqueda en redes de otras cuentas (título de la nota identificado)"
   }
 ]
