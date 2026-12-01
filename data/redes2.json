@@ -4496,7 +4496,7 @@
     "me_gusta": 2,
     "comentarios": 0,
     "compartidos": null,
-    "vistas": 127,
+    "vistas": 128,
     "propia": "Sí",
     "key": "yt-XTX4uUVOH3c",
     "url": "https://www.youtube.com/watch?v=XTX4uUVOH3c"
@@ -4629,7 +4629,7 @@
     "fecha": "2026-11-27",
     "texto": "⚖️💜 Banfi participó de un",
     "nota_id": null,
-    "me_gusta": 52,
+    "me_gusta": 54,
     "comentarios": 0,
     "compartidos": null,
     "vistas": null,
@@ -4694,5 +4694,33 @@
     "url": "https://www.instagram.com/p/DgQgARwiqmq/",
     "cuenta_url": "https://www.instagram.com/pmynoticias/",
     "carga": "búsqueda en redes de otras cuentas (título de la nota identificado)"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-11-30",
+    "texto": "Comodoro Rivadavia: confir",
+    "nota_id": null,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1809179637874290",
+    "url": "https://www.facebook.com/1769483335177254/posts/1809179637874290"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-11-30",
+    "texto": "El STJ fue parte de una fo",
+    "nota_id": null,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "compartidos": 1,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1809111977881056",
+    "url": "https://www.facebook.com/1769483335177254/posts/1809111977881056"
   }
 ]
