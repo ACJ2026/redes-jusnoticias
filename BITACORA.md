@@ -2,6 +2,23 @@
 
 > Documento de continuidad para personas y asistentes de IA. Leer antes de cambiar código o datos. Registrar aquí cada intervención relevante y actualizar el estado al terminar.
 
+## Trabajo en curso
+
+> Se actualiza al terminar cada tarea. Es lo primero que lee quien retome el trabajo (Claude o GPT de relevo). Reglas y esquema: `AGENTS.md`.
+
+**Última actualización:** 01/12/2026 (Claude).
+
+- **Etapa:** congelado desde el 01/12/2026. Solo arreglos de fallas comprobadas, cada uno con su prueba. Algo nuevo solo si lo pide Ignacio.
+- **En curso:** PR «Esquema de trabajo» (rama `claude/esquema-trabajo`): reglas en `AGENTS.md`/`CLAUDE.md`, esta sección, muestra de control, `REGLAS.md` y `CONTINUIDAD_IA.md` marcados como históricos.
+- **Racha para «Listo»:** se cuenta desde el 01/12/2026. Necesita 30 días seguidos de actualizaciones sin fallas y Visitas con datos.
+- **Codex:** está conectado al repositorio, pero en los PR #174, #175 y #178 contestó que no tenía cupo. Se revisa si tiene cupo; si no, alcanza con las comprobaciones en verde y se anota.
+- **Pendiente de Ignacio:**
+  - Activar Cloudflare Web Analytics (proyecto jusnoticias → Metrics → Web Analytics → Enable).
+  - Borrar el secreto `GEMINI_API_KEY` de Cloudflare: ya no se usa.
+  - Decidir si se pide el permiso de alcance de Facebook o de comentarios de Instagram. Como el tablero está congelado, entrarían como excepción.
+  - Avisar cuando esté todo ok para el informe final para Planificación y Gestión. Incluye el comparativo de los poderes judiciales de la Patagonia y la auditoría de redes.
+- **Siguiente paso:** unir el PR del esquema y revisar cada pocos días que las actualizaciones sigan sin fallas.
+
 ## Objetivo y reglas de trabajo
 
 - Mantener el tablero existente de repercusión de JusNoticias y ampliarlo sin perder el historial de notas, medios y redes.
@@ -12,7 +29,7 @@
 - Trabajar en ramas de cambios; no editar `main` directamente.
 - Distinguir entre código implementado, pruebas locales, ejecución de GitHub Actions y despliegue de Vercel. Una etapa no prueba automáticamente las otras.
 
-## Arquitectura observada al iniciar esta intervención
+## Arquitectura observada al iniciar esta intervención (histórico, octubre de 2026: hoy el tablero está en Cloudflare Pages, no en Vercel)
 
 - Tablero público estático: `publico/tablero_publico.html`; Vercel publica la carpeta `publico/` y usa `publico/index.html`.
 - La plantilla HTML vive en `templates/tablero.html` como texto plano versionado; `scripts/armar_publico.py` la lee con `pathlib` y los datos se insertan en el marcador `/*DATOS*/`.
@@ -1350,3 +1367,20 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Enlaces para el canal:** en Visitas hay una cajita que agrega `?utm_source=whatsapp&utm_medium=canal` al enlace de una nota. `functions/api/google-metrics.js` clasifica esas visitas como «Canal de WhatsApp», y Visitas muestra el total del período.
 - **Sin Chrome ni API:** las vistas y reacciones de cada mensaje no se traen (Ignacio descartó Claude in Chrome por el consumo).
 - **Pruebas:** historial (un valor por día, sin borrar), columna de cambio, enlace marcado, clasificación de la fuente y seguidores en el reporte. Todas OK. Probado en el navegador en 1280 y 375 px.
+
+## 2026-12-01 — Esquema de trabajo Claude + Codex (Claude, pedido de Ignacio)
+
+- **Qué:** se aplica al tablero el esquema que ya usa el proyecto de trading.
+  - `AGENTS.md` y `CLAUDE.md` (mismo texto) suman la etapa (congelado), los roles, el circuito de cada cambio, la regla de desacuerdos con Codex, qué necesita el «sí» de Ignacio, las excepciones autorizadas, la definición de «Listo» y la memoria compartida.
+  - `BITACORA.md` tiene al principio «Trabajo en curso».
+- **Codex, si tiene cupo (decisión de Ignacio, 01/12):** ya estaba conectado, pero en los PR #174, #175 y #178 contestó que no tenía cupo. Si no revisa, alcanza con las comprobaciones en verde y queda anotado.
+- **Muestra de control:** `tests/muestra_control.json` y `tests/test_muestra_control.py`.
+  - 10 notas reales de febrero a noviembre de 2026, con 2 publicaciones de medios cada una. Son publicaciones que el tablero ya había encontrado con «Revisión completa» y confianza alta.
+  - Suma 10 notas más de temas parecidos (bancos, choques, condenas) que compiten.
+  - La prueba exige que cada publicación vaya a su nota y que, si se saca su nota, no se asigne a otra.
+  - El texto de las notas se bajó de JusNoticias el 01/12. El título de cada publicación sale de su dirección web.
+  - No se eligieron casos de familia, menores ni delitos sexuales.
+  - Comprobado que la prueba falla si se rompe el umbral de detección (se probó subiéndolo de 0,57 a 0,95).
+  - No lee `data/*.json` ni la red, así que respeta la regla 3.
+- **Históricos:** `REGLAS.md` (habla de Vercel y permitía escribir datos directo en `main`) y `CONTINUIDAD_IA.md` (del 20/10, apunta a otro repositorio) llevan un aviso al principio. No se borró nada. La regla de conservar las filas halladas por otro método pasó a `docs/REGLAS_IA.md`.
+- **Sin cambios** en qué se cuenta, cómo se detecta ni en los datos.

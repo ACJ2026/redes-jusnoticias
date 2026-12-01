@@ -1,3 +1,5 @@
+> **Histórico (aviso del 01/12/2026).** Este archivo es del 20/10/2026, apunta a otro repositorio (`ignacervo-cell/jusnoticias-tablero`) y a un PR que ya no existe. No se usa para trabajar: leer `AGENTS.md` y «Trabajo en curso» al principio de `BITACORA.md`.
+
 # Continuidad del proyecto para otra IA
 
 Última actualización: 20/10/2026 (hora argentina).
