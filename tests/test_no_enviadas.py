@@ -76,6 +76,13 @@ class NoEnviadasTest(unittest.TestCase):
         self.assertNotIn("nombre: 'Notas publicadas'", RESUMEN)
         self.assertIn("'Notas mandadas a medios'", REPORTE)
 
+    def test_se_mando_se_ve_en_azul_y_no_en_rojo(self):
+        # Pedido de Ignacio (01/12/2026): «se mandó» destacado en azul, «no se mandó» en rojo.
+        self.assertIn(".envio-btn{", PLANTILLA)
+        self.assertIn("background:var(--accent)", PLANTILLA[PLANTILLA.index(".envio-btn{"):PLANTILLA.index(".envio-btn.no-enviada")])
+        self.assertIn(".envio-btn.no-enviada{background:transparent;color:var(--bad)", PLANTILLA)
+        self.assertIn("'✗ No se mandó' : '✓ Se mandó'", PLANTILLA)
+
     def test_lista_de_entrada_bien_formada(self):
         lista = json.loads((ROOT / "data/no_enviadas.json").read_text(encoding="utf-8"))["notas"]
         ids = [f["nota_id"] for f in lista]

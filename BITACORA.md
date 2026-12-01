@@ -1404,3 +1404,13 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Probado en el navegador** en 1280 y 375 px, sin errores y sin desbordes. El botón no se pudo probar guardando de verdad: necesita la base de Cloudflare y la clave.
 - **Codex (PR #180):** observó que el resumen llamaba «Notas publicadas» a la cifra de las mandadas a medios. Es correcto: se cambió la etiqueta a «Notas mandadas a medios» y se sumó la prueba.
 - **Resultado:** PR #180. `validar`, `pruebas-historial` y Cloudflare Pages en verde; en la segunda vuelta (commit `0e03a0d`) Codex no encontró nada. Pendiente: que Ignacio pruebe guardar con el botón (necesita la clave).
+
+## 2026-12-01 — «¿Se mandó a medios?» más claro (Claude, pedido de Ignacio)
+
+- **Qué cambia:**
+  - «✓ Se mandó» pasa a ser un botón azul relleno, y «✗ No se mandó» queda en rojo.
+  - Las notas con medios muestran «✓ Se mandó» en azul, sin botón: siempre cuentan.
+  - Arriba de la tabla hay una línea que explica los colores.
+- **Sin cambios** en qué se cuenta.
+- **Pruebas:** una nueva en `tests/test_no_enviadas.py`; todas OK. Probado en 1280 px (claro) y 375 px (oscuro), sin errores ni desbordes.
+
