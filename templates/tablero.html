@@ -753,10 +753,12 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
   // Notas que no se mandaron a medios (pedido de Ignacio, 01/12/2026): quedan fuera del porcentaje.
   // La lista de entrada está en data/no_enviadas.json; el botón de la tabla de Notas manda sobre ella.
   // Una nota con al menos un medio nunca queda afuera: si salió en un medio, se difundió.
+  // Además, las notas de la categoría «Documentos» de WordPress no se mandan a medios (dato de Ignacio, 01/12/2026).
   const NO_ENVIADAS = new Set((D.no_enviadas || []).map(x => Number(x.nota_id)));
+  const DOCUMENTOS = new Set((D.notas || []).filter(n => n.documentos).map(n => Number(n.id)));
   const envioManual = new Map();
   let conAlgunMedio = null;
-  const marcadaNoEnviada = id => envioManual.has(Number(id)) ? !envioManual.get(Number(id)) : NO_ENVIADAS.has(Number(id));
+  const marcadaNoEnviada = id => envioManual.has(Number(id)) ? !envioManual.get(Number(id)) : (NO_ENVIADAS.has(Number(id)) || DOCUMENTOS.has(Number(id)));
   const fueraDeMedios = id => {
     if (!conAlgunMedio) conAlgunMedio = new Set(D.repercusion.filter(r => r.confianza !== 'Baja' && Boolean(r.url)).map(r => Number(r.nota_id)));
     return marcadaNoEnviada(id) && !conAlgunMedio.has(Number(id));

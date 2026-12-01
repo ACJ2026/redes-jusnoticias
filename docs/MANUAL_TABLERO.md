@@ -110,5 +110,6 @@ La adaptación a celular se aplica a todas las tablas del tablero, no solo a la 
 El porcentaje de notas con repercusión se calcula solo sobre las notas **mandadas a medios**. Las que no se mandan (informes por área, avisos de feria, resoluciones, cursos, etc.) quedan afuera, para no bajar el número con notas que nunca fueron para medios. Una nota que se mandó y nadie levantó sigue contando.
 
 - Hay una lista de entrada en `data/no_enviadas.json`.
+- Las notas de la categoría **«Documentos»** de WordPress quedan afuera solas: no se mandan a medios.
 - En la tabla de Notas, la columna «¿Se mandó a medios?» muestra «No (fuera del %)» o «Sí». Tocando el botón, con la clave de revisión, se cambia.
 - Una nota con al menos un medio siempre cuenta.

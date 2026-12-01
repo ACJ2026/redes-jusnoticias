@@ -45,7 +45,7 @@ def addd(d, n): return (dt.date.fromisoformat(d) + dt.timedelta(days=n)).isoform
 jn_raw = []
 p = 1
 while True:
-    j = getj(f'https://jusnoticias.juschubut.gov.ar/wp-json/wp/v2/posts?after={DESDE}T00:00:00&per_page=100&page={p}&_fields=id,date,title,content')
+    j = getj(f'https://jusnoticias.juschubut.gov.ar/wp-json/wp/v2/posts?after={DESDE}T00:00:00&per_page=100&page={p}&_fields=id,date,title,content,categories')
     # No confundir un error de red/JSON con el final normal de la paginación.
     # getj devuelve None si la descarga falla o la respuesta no es JSON válido;
     # una lista vacía sí es una respuesta válida que marca el final.
@@ -56,6 +56,10 @@ while True:
     p += 1
 FALLO = re.compile(r'fallo|conden|juicio|jurad|culpable|absol|absuel|prisi|homicid|abuso|sentencia|orden[oóa]|indemniz|veredicto|jury|destitu|preventiva|c[aá]mara|confirm|anul|revoc|tutela|patern|estaf|imputad|femicid|seros|banco|crimen|enjuiciamiento|servidumbre|multa|identidad|caballo|crianza|maternidad|pluriparental|apellido|sextorsi|despegar|choc|fertilid|hormonal|elevan|amenaza|robo', re.I)
 SERV = re.compile(r'adopci|convocatoria|resoluci|acuerdo plenario|curso|feria|subasta|listado|novedades legislativas|informe anual de gesti[oó]n:|generador de citas|taller|principios y est|conferencia|conversatorio|jornada |jornadas preparatorias|introducci[oó]n al registro|llamado a concurso|segundo encuentro del m|inteligencia artificial generativa|razonamiento y redacci|primeros auxilios|acced[eé] al informe', re.I)
+# Las notas de la categoría «Documentos» de WordPress no se mandan a medios (dato de Ignacio,
+# 01/12/2026): el tablero las deja fuera del porcentaje, salvo que hayan salido en algún medio.
+CATEGORIA_DOCUMENTOS = 417
+def es_documento(categorias): return CATEGORIA_DOCUMENTOS in (categorias or [])
 JN, notas = [], []
 for x in jn_raw:
     t = strip(x['title']['rendered'])
@@ -63,7 +67,9 @@ for x in jn_raw:
     body = strip(x['content']['rendered'])
     d = x['date'][:10]
     tipo = 'Agenda y servicios' if (SERV.search(t) and not re.search(r'conden|culpable|fallo', t, re.I)) else ('Fallo o caso' if FALLO.search(t) else 'Institucional')
-    notas.append({'id': x['id'], 'fecha': d, 'titulo': t, 'tipo': tipo, 'mes': d[:7]})
+    nota = {'id': x['id'], 'fecha': d, 'titulo': t, 'tipo': tipo, 'mes': d[:7]}
+    if es_documento(x.get('categories')): nota['documentos'] = True
+    notas.append(nota)
     JN.append({'id': x['id'], 'date': d, 'titulo': t, 'body': body, 'tk': toks(t + ' ' + body[:1500]), 'sh': shing(body), 'tb': toks(t + ' ' + body)})
 print('notas', len(notas))
 

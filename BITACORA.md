@@ -1430,3 +1430,16 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Prueba:** Ignacio guardó un cambio con el botón «¿Se mandó a medios?» y funcionó. Es la primera prueba de punta a punta del botón (PR #180).
 - **Pendiente:** borrar `GEMINI_API_KEY` en Cloudflare, que ya no se usa.
 
+## 2026-12-01 — Las notas de «Documentos» quedan fuera del porcentaje solas (Claude, dato de Ignacio)
+
+- **Dato de Ignacio:** las notas de la categoría «Documentos» de WordPress no se mandaron ni se van a mandar a medios.
+- **Cómo funciona:**
+  - `scripts/actualizar.py` pide también las categorías de cada nota y guarda `documentos: true` en las de «Documentos» (id 417).
+  - El tablero las deja fuera del porcentaje, igual que las marcadas con el botón, que puede cambiarlas.
+  - Vale para las notas anteriores y las futuras, desde la próxima actualización.
+- **Datos del 01/12:**
+  - Hay 39 notas en «Documentos», y 32 ya estaban en `data/no_enviadas.json`.
+  - Entran 2 nuevas sin medios: «Repositorio de Contenidos Institucional» (08/10) y «Juzgados Laborales de Madryn se sumaron al Octubre Rosa» (16/10).
+  - Otras 5 tienen medios y siguen contando (regla 9: toda difusión cuenta). Son el Informe Anual de la OM-OVG, el Informe Anual de la Presidencia, la ley de la Cámara, la diplomatura en criminología y la despedida en los ETIs de Trelew.
+- **Pruebas:** dos nuevas en `tests/test_no_enviadas.py`, una para la regla del tablero con «Documentos» y otra para la marca en `actualizar.py`. Todas OK.
+
