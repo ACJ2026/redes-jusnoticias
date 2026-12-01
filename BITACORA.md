@@ -1420,5 +1420,6 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Si se cambia la clave en Cloudflare:** la guardada da «clave incorrecta» (401), se borra y se vuelve a pedir.
 - **Clave:** Ignacio pidió cambiarla. Se cambia en Cloudflare (`REVISIONES_CLAVE`); no está ni va en el repositorio.
 - **Se decidió no sacarla:** el tablero es público y sin clave cualquiera podría cambiar el porcentaje.
+- **Codex (PR #182):** observó que `docs/CLOUDFLARE_PAGES.md` seguía diciendo que la clave dura solo la sesión del navegador, y que en una compu compartida el siguiente usuario la hereda. Es correcto: se actualizó el paso 6 con cómo borrarla.
 - **Pruebas:** una nueva en `tests/test_no_enviadas.py`; todas OK.
 
