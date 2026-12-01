@@ -70,11 +70,13 @@
       return (d > 0 ? '+' : '') + nf.format(d) + (unidad || '');
     };
     const filas = [
-      ['Notas publicadas', fmt(c.notas), p ? fmt(p.c.notas) : '—', p ? comp(c.notas, p.c.notas) : '—'],
+      ['Notas publicadas', fmt(c.notasPublicadas), p ? fmt(p.c.notasPublicadas) : '—', p ? comp(c.notasPublicadas, p.c.notasPublicadas) : '—'],
+      // Solo las mandadas a medios cuentan para el porcentaje (pedido de Ignacio, 01/12/2026).
+      ['Notas mandadas a medios', fmt(c.notas), p ? fmt(p.c.notas) : '—', p ? comp(c.notas, p.c.notas) : '—'],
       ['Notas que salieron en otro medio', fmt(c.notasConRepercusion) + ' (' + pctTxt(c.notas ? c.pct : null) + ')', p ? fmt(p.c.notasConRepercusion) + ' (' + pctTxt(p.c.notas ? p.c.pct : null) + ')' : '—', p && c.notas && p.c.notas ? comp(c.pct, p.c.pct, ' puntos') : '—'],
       ['Publicaciones en medios', fmt(c.publicacionesDetectadas), p ? fmt(p.c.publicacionesDetectadas) : '—', p ? comp(c.publicacionesDetectadas, p.c.publicacionesDetectadas) : '—'],
       ['Medios distintos', fmt(c.mediosDetectados), p ? fmt(p.c.mediosDetectados) : '—', p ? comp(c.mediosDetectados, p.c.mediosDetectados) : '—'],
-      ['Medios por nota (promedio)', fmt(a.mediosPorNota), p ? fmt(p.mediosPorNota) : '—', p ? comp(a.mediosPorNota, p.mediosPorNota) : '—'],
+      ['Medios por nota mandada (promedio)', fmt(a.mediosPorNota), p ? fmt(p.mediosPorNota) : '—', p ? comp(a.mediosPorNota, p.mediosPorNota) : '—'],
       ['Publicaciones que nombran a JusNoticias', pctTxt(a.atribucion), p ? pctTxt(p.atribucion) : '—', p ? comp(a.atribucion, p.atribucion, ' puntos') : '—'],
       ['Publicaciones con copia textual', pctTxt(c.publicaciones ? c.pct_copia : null), p ? pctTxt(p.c.publicaciones ? p.c.pct_copia : null) : '—', p && c.publicaciones && p.c.publicaciones ? comp(c.pct_copia, p.c.pct_copia, ' puntos') : '—']
     ];

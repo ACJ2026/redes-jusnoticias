@@ -9,10 +9,11 @@
 **Última actualización:** 01/12/2026 (Claude).
 
 - **Etapa:** congelado desde el 01/12/2026. Solo arreglos de fallas comprobadas, cada uno con su prueba. Algo nuevo solo si lo pide Ignacio.
-- **En curso:** nada. El esquema de trabajo quedó unido con el PR #179 (01/12/2026); Codex lo revisó sin observaciones.
+- **En curso:** nada. El 01/12 se unieron el esquema de trabajo (PR #179) y las notas no enviadas a medios fuera del porcentaje (PR #180, excepción pedida por Ignacio).
 - **Racha para «Listo»:** se cuenta desde el 01/12/2026. Necesita 30 días seguidos de actualizaciones sin fallas y Visitas con datos.
 - **Codex:** está conectado al repositorio. En los PR #174, #175 y #178 no tenía cupo; en el #179 sí revisó. Si no tiene cupo, alcanza con las comprobaciones en verde y se anota.
 - **Pendiente de Ignacio:**
+  - Revisar en Notas → «Solo sin repercusión» las 63 notas marcadas como no enviadas y destildar las que sí se mandaron. También marcar las convocatorias de adopción que no se mandaron: quedaron adentro por duda.
   - Activar Cloudflare Web Analytics (proyecto jusnoticias → Metrics → Web Analytics → Enable).
   - Borrar el secreto `GEMINI_API_KEY` de Cloudflare: ya no se usa.
   - Decidir si se pide el permiso de alcance de Facebook o de comentarios de Instagram. Como el tablero está congelado, entrarían como excepción.
@@ -1385,3 +1386,21 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Históricos:** `REGLAS.md` (habla de Vercel y permitía escribir datos directo en `main`) y `CONTINUIDAD_IA.md` (del 20/10, apunta a otro repositorio) llevan un aviso al principio. No se borró nada. La regla de conservar las filas halladas por otro método pasó a `docs/REGLAS_IA.md`.
 - **Sin cambios** en qué se cuenta, cómo se detecta ni en los datos.
 - **Resultado:** PR #179. `validar`, `pruebas-historial` y Cloudflare Pages en verde; Codex revisó el commit `7508eee` y no encontró nada.
+
+## 2026-12-01 — Notas no enviadas a medios fuera del porcentaje (Claude, pedido y «sí» de Ignacio)
+
+- **Pedido:** las notas que no se mandan a medios no tienen que bajar el porcentaje de repercusión. Las que se mandaron y nadie levantó siguen contando como cero.
+- **Por qué no se detecta solo:** las notas se mandan por el canal de WhatsApp, que no deja leer los mensajes (la página pública solo muestra nombre y seguidores). WordPress no tiene ningún dato de envío. Una etiqueta en WordPress se descartó porque queda visible en la página `/tag/…` de JusNoticias.
+- **Cómo funciona:**
+  - `data/no_enviadas.json` tiene la lista de entrada: 63 notas sin ningún medio cuyo tema es de servicio o agenda interna, elegidas por Claude. Son informes anuales por área, avisos de feria, resoluciones y acuerdos, cursos y jornadas, subastas y listados, y dossiers de la Biblioteca.
+  - Las convocatorias de adopción quedaron adentro: algunas sí salieron en medios. Ante la duda, gana la opción más segura.
+  - En la tabla de Notas, la columna «¿Se mandó a medios?» tiene un botón que pide la clave de revisión. Sirve para destildar las que sí se mandaron o marcar otras. El cambio se guarda en la base de Cloudflare (tabla `envios_medios`, `functions/api/envios.js`) y manda sobre la lista de entrada.
+  - Una nota con al menos un medio nunca queda afuera.
+- **Qué cambia en pantalla:**
+  - El porcentaje, la portada, la oración de arriba, el resumen con filtros, el reporte mensual y la infografía se calculan sobre las notas mandadas a medios.
+  - La portada sigue mostrando todas las notas publicadas y aclara cuántas quedan afuera.
+- **Efecto con los datos del 01/12:** en todo el período, 321 notas publicadas y 258 mandadas. El porcentaje pasa del 67 % al 83 %. En noviembre queda 1 afuera (91 %).
+- **Pruebas:** `tests/test_no_enviadas.py` ejecuta la regla con datos inventados: una marcada y sin medios queda afuera; con un medio, nunca; el botón manda sobre la lista en los dos sentidos. También prueba la validación de la API y que guardar pida la clave. Se ajustaron `test_x_manual.py` y `test_tablero_publico.py` a la carga nueva. Total: 248 OK.
+- **Probado en el navegador** en 1280 y 375 px, sin errores y sin desbordes. El botón no se pudo probar guardando de verdad: necesita la base de Cloudflare y la clave.
+- **Codex (PR #180):** observó que el resumen llamaba «Notas publicadas» a la cifra de las mandadas a medios. Es correcto: se cambió la etiqueta a «Notas mandadas a medios» y se sumó la prueba.
+- **Resultado:** PR #180. `validar`, `pruebas-historial` y Cloudflare Pages en verde; en la segunda vuelta (commit `0e03a0d`) Codex no encontró nada. Pendiente: que Ignacio pruebe guardar con el botón (necesita la clave).

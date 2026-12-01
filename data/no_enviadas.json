@@ -1,0 +1,259 @@
+{
+ "_que_es": "Notas que no se mandan a medios y quedan fuera del porcentaje de repercusión. Marcadas de entrada por Claude el 01/12/2026 a pedido de Ignacio: notas sin ningún medio cuyo tema es de servicio o agenda interna. Se destildan (o se marcan otras) con el botón de la tabla de Notas; ese cambio se guarda en la base de Cloudflare y manda sobre esta lista. Una nota con al menos un medio nunca queda afuera.",
+ "fecha": "2026-12-01",
+ "marcado_por": "Claude, a pedido de Ignacio",
+ "notas": [
+  {
+   "nota_id": 12257,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12281,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12286,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12289,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12291,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12297,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12306,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12318,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12321,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12324,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12326,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12329,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12467,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12469,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12483,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12514,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12517,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12524,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12527,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12529,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12532,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12535,
+   "motivo": "Aviso de servicio: subastas, listados, novedades legislativas, herramientas y licencias"
+  },
+  {
+   "nota_id": 12566,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12569,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12578,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12582,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 12876,
+   "motivo": "Informe anual de gestión de un área"
+  },
+  {
+   "nota_id": 13177,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13286,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13292,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13298,
+   "motivo": "Aviso de feria judicial"
+  },
+  {
+   "nota_id": 13324,
+   "motivo": "Aviso de feria judicial"
+  },
+  {
+   "nota_id": 13352,
+   "motivo": "Resolución o acuerdo administrativo"
+  },
+  {
+   "nota_id": 13380,
+   "motivo": "Resolución o acuerdo administrativo"
+  },
+  {
+   "nota_id": 13383,
+   "motivo": "Resolución o acuerdo administrativo"
+  },
+  {
+   "nota_id": 13460,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13464,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13476,
+   "motivo": "Resolución o acuerdo administrativo"
+  },
+  {
+   "nota_id": 13492,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13501,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13521,
+   "motivo": "Aviso de servicio: subastas, listados, novedades legislativas, herramientas y licencias"
+  },
+  {
+   "nota_id": 13535,
+   "motivo": "Resolución o acuerdo administrativo"
+  },
+  {
+   "nota_id": 13557,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13560,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13564,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13567,
+   "motivo": "Resolución o acuerdo administrativo"
+  },
+  {
+   "nota_id": 13601,
+   "motivo": "Aviso de servicio: subastas, listados, novedades legislativas, herramientas y licencias"
+  },
+  {
+   "nota_id": 13606,
+   "motivo": "Aviso de servicio: subastas, listados, novedades legislativas, herramientas y licencias"
+  },
+  {
+   "nota_id": 13611,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13623,
+   "motivo": "Resolución o acuerdo administrativo"
+  },
+  {
+   "nota_id": 13648,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13660,
+   "motivo": "Aviso de feria judicial"
+  },
+  {
+   "nota_id": 13663,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 13666,
+   "motivo": "Aviso de servicio: subastas, listados, novedades legislativas, herramientas y licencias"
+  },
+  {
+   "nota_id": 13669,
+   "motivo": "Aviso de feria judicial"
+  },
+  {
+   "nota_id": 13977,
+   "motivo": "Aviso de feria judicial"
+  },
+  {
+   "nota_id": 14513,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 14516,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 14604,
+   "motivo": "Agenda de capacitación: curso, jornada, taller, conferencia o inscripción"
+  },
+  {
+   "nota_id": 14641,
+   "motivo": "Publicación de la Biblioteca Judicial"
+  },
+  {
+   "nota_id": 14864,
+   "motivo": "Aviso de feria judicial"
+  },
+  {
+   "nota_id": 14931,
+   "motivo": "Aviso de servicio: subastas, listados, novedades legislativas, herramientas y licencias"
+  },
+  {
+   "nota_id": 15002,
+   "motivo": "Publicación de la Biblioteca Judicial"
+  }
+ ]
+}

@@ -71,7 +71,8 @@
   // Cifras del rango de fechas [a, b] con el filtro activo. Sin filtro coinciden con calc().
   const cifras = (a, b) => {
     const enP = f => Boolean(f) && f >= a && f <= b;
-    const ns0 = notas.filter(n => enP(n.fecha));
+    // Las notas que no se mandaron a medios no cuentan (mismo criterio que calc(), 01/12/2026).
+    const ns0 = notas.filter(n => enP(n.fecha) && !(T.fueraDeMedios && T.fueraDeMedios(n.id)));
     const filas = filasTodas.filter(r => enP(r.fecha) && aplicaFiltro(r));
     let ns = ns0;
     if (filtro && ['medio', 'ciudad', 'region'].includes(filtro.tipo)) { const ids = new Set(filas.map(r => Number(r.nota_id))); ns = ns0.filter(n => ids.has(Number(n.id))); }
@@ -134,7 +135,7 @@
   raiz.replaceChildren(kpisCaja, compCaja, grafCaja, avisoCaja, grilla);
 
   const KPIS = [
-    { k: 'notas', nombre: 'Notas publicadas' },
+    { k: 'notas', nombre: 'Notas mandadas a medios' },
     { k: 'pct', nombre: '% con repercusión', suf: '%' },
     { k: 'publicaciones', nombre: 'Publicaciones en medios' },
     { k: 'medios', nombre: 'Medios distintos' },
@@ -198,7 +199,7 @@
   const pintarGrafico = act => {
     const m = KPIS.find(x => x.k === metrica);
     grafCaja.replaceChildren(el('h2', 'pl-card-titulo', m.nombre + ' por día'));
-    const nota = { publicaciones: 'Por fecha de la nota de JusNoticias.', medios: 'Medios distintos por fecha de la nota.', pct: 'Notas de cada día que salieron en al menos un medio.', notas: 'Notas publicadas cada día.', interacciones: 'Reacciones, comentarios y compartidos de las publicaciones propias registradas, por fecha de publicación.' }[metrica];
+    const nota = { publicaciones: 'Por fecha de la nota de JusNoticias.', medios: 'Medios distintos por fecha de la nota.', pct: 'Notas de cada día que salieron en al menos un medio.', notas: 'Notas mandadas a medios cada día (las que no se mandaron no cuentan).', interacciones: 'Reacciones, comentarios y compartidos de las publicaciones propias registradas, por fecha de publicación.' }[metrica];
     if (metrica === 'visitas') {
       const texto = filtro ? 'Las visitas no se filtran por ' + ETIQUETA_FILTRO[filtro.tipo].toLowerCase() + '.'
         : visitas.estado === 'cargando' ? 'Consultando Google Analytics…'
@@ -406,7 +407,7 @@
     const pub = act.publicaciones, med = act.medios;
     takeFiltrado = `Con el filtro ${ETIQUETA_FILTRO[filtro.tipo].toLowerCase()} «${filtro.etiqueta}»: ` + (filtro.tipo === 'red'
       ? (typeof act.interacciones === 'number' ? `${fmt(act.posts.length)} publicaciones propias con ${fmt(act.interacciones)} interacciones registradas.` : `${fmt(act.posts.length)} publicaciones propias, sin dato de interacciones.`)
-      : `${fmt(pub)} ${pub === 1 ? 'publicación' : 'publicaciones'} en ${fmt(med)} ${med === 1 ? 'medio' : 'medios'}, sobre ${fmt(act.notas)} ${act.notas === 1 ? 'nota' : 'notas'} del período.`);
+      : `${fmt(pub)} ${pub === 1 ? 'publicación' : 'publicaciones'} en ${fmt(med)} ${med === 1 ? 'medio' : 'medios'}, sobre ${fmt(act.notas)} ${act.notas === 1 ? 'nota mandada' : 'notas mandadas'} a medios en el período.`);
     take.textContent = takeFiltrado;
   };
 

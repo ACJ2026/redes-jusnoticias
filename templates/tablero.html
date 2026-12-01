@@ -91,6 +91,8 @@ th button{all:unset;cursor:pointer}th button:focus-visible{outline:2px solid var
 td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
 td.num{text-align:right;font-variant-numeric:tabular-nums}
 .zero{color:var(--bad);font-weight:600}
+.envio-btn{font:inherit;font-size:.85em;padding:2px 8px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit;cursor:pointer;white-space:nowrap}
+.envio-btn.no-enviada{color:var(--bad);border-color:currentColor}
 .dim{color:var(--muted)}
 #t-notas tbody tr{cursor:pointer}
 #b-medios .bar-row,#b-top .bar-row,#b-origen .bar-row,#b-cadena .bar-row,#b-top5m .bar-row,#b-top5n .bar-row,#b-territorio .bar-row{cursor:pointer}
@@ -281,9 +283,10 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
     <p class="landing-arriba"><button class="landing-enter landing-enter-arriba" id="entrar-tablero-arriba" type="button">Ingresar al tablero completo <span aria-hidden="true">→</span></button></p>
     <div class="landing-visual" aria-label="Indicadores principales del período">
       <article class="landing-stat"><div class="symbol" aria-hidden="true">▤</div><strong id="portada-notas">—</strong><span>notas publicadas en Juschubut Noticias durante este período</span></article>
-      <article class="landing-stat"><div class="symbol" aria-hidden="true">◎</div><strong id="portada-notas-repercusion">—</strong><span>de esas notas tuvieron al menos una publicación relacionada en otros medios</span></article>
-      <article class="landing-stat"><div class="symbol" aria-hidden="true">↗</div><strong id="portada-repercusion">—</strong><span>porcentaje de notas con al menos una publicación relacionada</span></article>
+      <article class="landing-stat"><div class="symbol" aria-hidden="true">◎</div><strong id="portada-notas-repercusion">—</strong><span>notas mandadas a medios tuvieron al menos una publicación relacionada en otros medios</span></article>
+      <article class="landing-stat"><div class="symbol" aria-hidden="true">↗</div><strong id="portada-repercusion">—</strong><span>porcentaje de las notas mandadas a medios con al menos una publicación relacionada</span></article>
     </div>
+    <p class="landing-period" id="portada-fuera" hidden></p>
     <section class="pv" id="panel-vivo" aria-label="Panel en vivo: última nota, repercusiones en medios y redes" hidden></section>
     <div class="landing-bottom">
       <div class="landing-points">
@@ -469,7 +472,7 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
       <div class="tbox">
         <table id="t-notas"><thead><tr>
           <th><button data-k="fecha">Fecha</button></th><th><button data-k="titulo">Nota</button></th><th><button data-k="tipo">Tipo</button></th>
-          <th><button data-k="n_medios">Medios</button></th><th><button data-k="copias">Textos muy similares</button></th><th>Medios verificados</th><th><button data-k="posibles">Pendientes</button></th>
+          <th><button data-k="n_medios">Medios</button></th><th><button data-k="copias">Textos muy similares</button></th><th>Medios verificados</th><th><button data-k="posibles">Pendientes</button></th><th>¿Se mandó a medios?</th>
         </tr></thead><tbody></tbody></table>
       </div>
     </div>
@@ -745,6 +748,26 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
 
   // Base: notas y publicaciones confirmadas
   const notas = D.notas;
+  // Notas que no se mandaron a medios (pedido de Ignacio, 01/12/2026): quedan fuera del porcentaje.
+  // La lista de entrada está en data/no_enviadas.json; el botón de la tabla de Notas manda sobre ella.
+  // Una nota con al menos un medio nunca queda afuera: si salió en un medio, se difundió.
+  const NO_ENVIADAS = new Set((D.no_enviadas || []).map(x => Number(x.nota_id)));
+  const envioManual = new Map();
+  let conAlgunMedio = null;
+  const marcadaNoEnviada = id => envioManual.has(Number(id)) ? !envioManual.get(Number(id)) : NO_ENVIADAS.has(Number(id));
+  const fueraDeMedios = id => {
+    if (!conAlgunMedio) conAlgunMedio = new Set(D.repercusion.filter(r => r.confianza !== 'Baja' && Boolean(r.url)).map(r => Number(r.nota_id)));
+    return marcadaNoEnviada(id) && !conAlgunMedio.has(Number(id));
+  };
+  async function cargarEnvios() {
+    const corte = new AbortController();
+    const espera = setTimeout(() => corte.abort(), 3500);
+    try {
+      const response = await fetch('/api/envios', { headers: { Accept: 'application/json' }, cache: 'no-store', signal: corte.signal });
+      const payload = await response.json();
+      if (response.ok) (payload.envios || []).forEach(e => envioManual.set(Number(e.nota_id), Boolean(e.enviada)));
+    } catch {} finally { clearTimeout(espera); }
+  }
   const mesDe = new Map(notas.map(n => [Number(n.id), n.mes]));
   // Una URL por sí sola no confirma una relación: las coincidencias solo por título quedan "A verificar".
   // Si además consta una búsqueda por frase de la nota, no se clasifica como solo título.
@@ -816,7 +839,7 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
   const lista = xs => xs.length ? xs.join(', ') : 'ninguna red';
 
   const calc = () => {
-    const ns = notas.filter(n => en(n.mes)), rs = repOk.filter(r => en(r.mes));
+    const nsTodas = notas.filter(n => en(n.mes)), ns = nsTodas.filter(n => !fueraDeMedios(n.id)), rs = repOk.filter(r => en(r.mes));
     // Cada URL cuenta una vez; si tiene al menos un registro verificado, prevalece ese estado.
     const rsTodas = D.repercusion.filter(r => r.confianza !== 'Baja' && Boolean(r.url)).map(r => ({ ...r, medio: canonMedio(r.medio), mes: mesDe.get(Number(r.nota_id)) })).filter(r => en(r.mes));
     const todasPorUrl = new Map();
@@ -854,7 +877,10 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
     });
     const cad = new Map(); rsUnicas.forEach(r => (r.cita_otro_medio || '').split(', ').filter(Boolean).forEach(m => cad.set(m, (cad.get(m) || 0) + 1)));
     return {
+      // notas = las mandadas a medios (base del porcentaje); notasPublicadas = todas las del período.
       notas: ns.length,
+      notasPublicadas: nsTodas.length,
+      noEnviadas: nsTodas.length - ns.length,
       notasConRepercusion: ns.filter(n => con.has(Number(n.id))).length,
       pct: ns.length ? Math.round(ns.filter(n => con.has(Number(n.id))).length / ns.length * 100) : 0,
       publicaciones: rsUnicas.length,
@@ -1153,15 +1179,47 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
       hacerSeleccionable(e, 'Ver registros de fuente mencionada: ' + r.fuente, () => mostrarReferenciasMedios(r.fuente, 'Registros en cuyo texto se detectó esta mención. La mención no demuestra que haya sido la fuente de la información.', registros));
     });
   };
+  // «¿Se mandó a medios?»: una nota con medios se mandó; en las demás, el botón cambia la marca (pide la clave).
+  const botonEnvio = r => {
+    if (r.n_medios > 0) { const s = document.createElement('span'); s.textContent = 'Sí'; return s; }
+    const fuera = fueraDeMedios(r.id);
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'envio-btn' + (fuera ? ' no-enviada' : '');
+    b.textContent = fuera ? 'No (fuera del %)' : 'Sí';
+    b.title = fuera ? 'No se mandó a medios: no cuenta en el porcentaje. Tocá para marcarla como mandada.' : 'Se mandó a medios: cuenta en el porcentaje. Tocá si no se mandó.';
+    b.addEventListener('click', e => { e.stopPropagation(); cambiarEnvio(r.id, fuera, b); });
+    return b;
+  };
+  const cambiarEnvio = async (id, enviada, boton) => {
+    if (!claveRevision) {
+      claveRevision = window.prompt('Ingresá la clave autorizada por el administrador del tablero:') || '';
+      if (!claveRevision) return;
+      try { sessionStorage.setItem('jusnoticias_revision_key', claveRevision); } catch {}
+    }
+    boton.disabled = true;
+    try {
+      const response = await fetch('/api/envios', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + claveRevision }, body: JSON.stringify({ nota_id: Number(id), enviada }) });
+      const result = await response.json();
+      if (!response.ok) {
+        if (response.status === 401) { claveRevision = ''; try { sessionStorage.removeItem('jusnoticias_revision_key'); } catch {} }
+        throw new Error(result.error || 'No se pudo guardar el cambio.');
+      }
+      envioManual.set(Number(id), enviada);
+      updateLanding(calc()); draw();
+    } catch (error) {
+      alert(error.message || 'No se pudo guardar el cambio.');
+      boton.disabled = false;
+    }
+  };
   const drawNotas = (c) => {
     c = c || calc();
     const q = $('q').value.trim().toLowerCase(), ft = $('ftipo').value, fs = $('fsin').value;
     let rows = c.notasP.filter(r => (!ft || r.tipo === ft) && (!fs || (fs === 'sin' ? r.n_medios === 0 : r.n_medios > 0)) && (!q || (r.titulo + ' ' + r.medios).toLowerCase().includes(q)));
     rows.sort((a, b) => { const x = a[st.sort], y = b[st.sort]; return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y))) * st.dir; });
     $('cuenta-notas').textContent = fmt(rows.length) + ' notas';
-    tbl('#t-notas', rows, [[r => ddmm(r.fecha)], [r => r.titulo], [r => r.tipo], [r => ({ t: fmt(r.n_medios), c: r.n_medios ? '' : 'zero' }), 'num'], [r => fmt(r.copias), 'num'], [r => ({ t: r.medios || 'Ningún medio', c: r.medios ? '' : 'zero' })], [r => r.posibles ? fmt(r.posibles) : '', 'num dim']]);
-    [...document.querySelectorAll('#t-notas tbody tr')].forEach((tr, i) => { tr.dataset.id = rows[i].id; tr.classList.toggle('sel', rows[i].id === st.sel); });
-    if (!rows.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 7; td.className = 'dim'; td.textContent = 'Ninguna nota coincide con la búsqueda o los filtros elegidos.'; tr.append(td); document.querySelector('#t-notas tbody').append(tr); }
+    tbl('#t-notas', rows, [[r => ddmm(r.fecha)], [r => r.titulo], [r => r.tipo], [r => ({ t: fmt(r.n_medios), c: r.n_medios ? '' : 'zero' }), 'num'], [r => fmt(r.copias), 'num'], [r => ({ t: r.medios || 'Ningún medio', c: r.medios ? '' : 'zero' })], [r => r.posibles ? fmt(r.posibles) : '', 'num dim'], [r => '', 'envio']]);
+    [...document.querySelectorAll('#t-notas tbody tr')].forEach((tr, i) => { tr.dataset.id = rows[i].id; tr.classList.toggle('sel', rows[i].id === st.sel); if (tr.cells[7]) tr.cells[7].replaceChildren(botonEnvio(rows[i])); });
+    if (!rows.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 8; td.className = 'dim'; td.textContent = 'Ninguna nota coincide con la búsqueda o los filtros elegidos.'; tr.append(td); document.querySelector('#t-notas tbody').append(tr); }
     document.querySelectorAll('#t-notas th').forEach(th => { const b = th.querySelector('button'); th.setAttribute('aria-sort', b && b.dataset.k === st.sort ? (st.dir > 0 ? 'ascending' : 'descending') : 'none'); });
   };
   // ---------- Quién compartió nuestras notas en redes ----------
@@ -1439,9 +1497,11 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
     const yd = st.desde.slice(0, 4), yh = st.hasta.slice(0, 4);
     const per = st.desde === st.hasta ? mesLargo(st.desde) + ' de ' + yd : mesLargo(st.desde) + (yd !== yh ? ' de ' + yd : '') + ' a ' + mesLargo(st.hasta) + ' de ' + yh;
     $('portada-periodo').textContent = 'Indicadores del período: ' + cap(per);
-    $('portada-notas').textContent = fmt(c.notas);
+    $('portada-notas').textContent = fmt(c.notasPublicadas);
     $('portada-notas-repercusion').textContent = fmt(c.notasConRepercusion);
     $('portada-repercusion').textContent = c.pct + '%';
+    $('portada-fuera').hidden = !c.noEnviadas;
+    $('portada-fuera').textContent = c.noEnviadas ? 'El porcentaje se calcula sobre las ' + fmt(c.notas) + ' notas mandadas a medios: ' + fmt(c.noEnviadas) + (c.noEnviadas === 1 ? ' nota que no se mandó queda afuera.' : ' notas que no se mandaron quedan afuera.') : '';
   };
   const drawHeader = (c) => {
     const yd = st.desde.slice(0, 4), yh = st.hasta.slice(0, 4);
@@ -1449,11 +1509,11 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
     const ultima = notas.filter(n => en(n.mes)).map(n => n.fecha).sort().pop();
     $('periodo').textContent = cap(per) + (ultima ? ' · última nota del período: ' + ultima.split('-').reverse().join('/') : ' · sin notas en el período seleccionado') + (st.invertido ? ' · «Desde» era posterior a «Hasta»: se ordenaron los meses elegidos' : '');
     const tp = c.tipo.filter(x => x.notas).sort((a, b) => b.pct - a.pct), hi = tp[0], lo = tp[tp.length - 1];
-    let t = 'Publicamos ' + fmt(c.notas) + ' notas y el ' + c.pct + '% salió en otros medios: ' + fmt(c.publicacionesDetectadas) + ' publicaciones en ' + fmt(c.mediosDetectados) + ' medios.';
+    let t = 'Publicamos ' + fmt(c.notasPublicadas) + ' notas' + (c.noEnviadas ? ', mandamos ' + fmt(c.notas) + ' a medios' : '') + ' y el ' + c.pct + '% ' + (c.noEnviadas ? 'de esas ' : '') + 'salió en otros medios: ' + fmt(c.publicacionesDetectadas) + ' publicaciones en ' + fmt(c.mediosDetectados) + ' medios.';
     if (hi && lo && hi !== lo) t += ' Lo que más salió: ' + hi.tipo + ' (' + hi.levantadas + ' de ' + hi.notas + ' notas). Lo que menos: ' + lo.tipo + ' (' + lo.levantadas + ' de ' + lo.notas + ').';
     if (c.medioTop) t += ' El medio que más notas publicó fue ' + c.medioTop + '.';
     if (c.pct_copia >= 50) t += ' En el ' + c.pct_copia + '% de las que pudimos comparar, el medio usó un texto casi igual al nuestro.';
-    $('take').textContent = c.notas ? t : 'No hay notas en este período.';
+    $('take').textContent = c.notasPublicadas ? t : 'No hay notas en este período.';
     $('ftodo').disabled = st.desde === meses[0] && st.hasta === meses[meses.length - 1];
     $('fdesde').value = st.desde; $('fhasta').value = st.hasta;
   };
@@ -1883,7 +1943,7 @@ const draw = () => {
       return t + '. Datos al ' + d.corte + '.';
     }
     const c = d.c, ch = d.regiones.find(r => r.nombre === 'Medios de Chubut');
-    let t = 'Infografía «' + d.titulo + '» de Juschubut Noticias (' + d.periodo + '). El ' + c.pct + '% de las notas (' + fmt(c.notasConRepercusion) + ' de ' + fmt(c.notas) + ') tuvo al menos una publicación relacionada en otros medios. Se encontraron ' + fmt(c.publicaciones) + ' publicaciones en ' + fmt(c.medios) + ' medios';
+    let t = 'Infografía «' + d.titulo + '» de Juschubut Noticias (' + d.periodo + '). El ' + c.pct + '% de las notas' + (c.noEnviadas ? ' mandadas a medios' : '') + ' (' + fmt(c.notasConRepercusion) + ' de ' + fmt(c.notas) + ') tuvo al menos una publicación relacionada en otros medios. Se encontraron ' + fmt(c.publicaciones) + ' publicaciones en ' + fmt(c.medios) + ' medios';
     if (ch) t += '; el ' + ch.pct + '% en medios de Chubut';
     if (d.ciudades.length) t += ', sobre todo de ' + d.ciudades.slice(0, 2).map(x => x.localidad + ' (' + fmt(x.publicaciones) + ')').join(' y ');
     t += '.';
@@ -2110,7 +2170,7 @@ const draw = () => {
     }
   });
   // Vista de resumen con el esquema de Plausible (publico/tablero-plausible.js): usa los mismos cálculos del tablero.
-  window.__tablero = { D, st, meses, notas, porNota, TIPOS, calc, setRango, show, draw, drawGuia, detalle, abrirEnMedios, esConfirmada, canonMedio, localidadDe, regionMedio, nf, mesLargo, cap };
+  window.__tablero = { D, st, meses, notas, porNota, TIPOS, calc, fueraDeMedios, setRango, show, draw, drawGuia, detalle, abrirEnMedios, esConfirmada, canonMedio, localidadDe, regionMedio, nf, mesLargo, cap };
   window.__tableroHashPedido = h;
   // Si se toca «?», «Filtro» o «Infografía» antes de que termine de cargar tablero-plausible.js,
   // el pedido queda guardado y se atiende apenas carga (así el primer toque no se pierde).
@@ -2170,6 +2230,6 @@ const draw = () => {
     dibujarNotasEnRedes();
     return j.fila;
   };
-  Promise.all([cargarRevisiones(), cargarXManual(), cargarPosteosManuales()]).then(() => { quitarDuplicados(D.repercusion); updateLanding(calc()); draw(); });
+  Promise.all([cargarRevisiones(), cargarXManual(), cargarPosteosManuales(), cargarEnvios()]).then(() => { conAlgunMedio = null; quitarDuplicados(D.repercusion); updateLanding(calc()); draw(); });
 })();
 </script>
