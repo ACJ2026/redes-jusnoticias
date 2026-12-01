@@ -9,15 +9,15 @@
 **Última actualización:** 01/12/2026 (Claude).
 
 - **Etapa:** congelado desde el 01/12/2026. Solo arreglos de fallas comprobadas, cada uno con su prueba. Algo nuevo solo si lo pide Ignacio.
-- **En curso:** PR «Esquema de trabajo» (rama `claude/esquema-trabajo`): reglas en `AGENTS.md`/`CLAUDE.md`, esta sección, muestra de control, `REGLAS.md` y `CONTINUIDAD_IA.md` marcados como históricos.
+- **En curso:** nada. El esquema de trabajo quedó unido con el PR #179 (01/12/2026); Codex lo revisó sin observaciones.
 - **Racha para «Listo»:** se cuenta desde el 01/12/2026. Necesita 30 días seguidos de actualizaciones sin fallas y Visitas con datos.
-- **Codex:** está conectado al repositorio, pero en los PR #174, #175 y #178 contestó que no tenía cupo. Se revisa si tiene cupo; si no, alcanza con las comprobaciones en verde y se anota.
+- **Codex:** está conectado al repositorio. En los PR #174, #175 y #178 no tenía cupo; en el #179 sí revisó. Si no tiene cupo, alcanza con las comprobaciones en verde y se anota.
 - **Pendiente de Ignacio:**
   - Activar Cloudflare Web Analytics (proyecto jusnoticias → Metrics → Web Analytics → Enable).
   - Borrar el secreto `GEMINI_API_KEY` de Cloudflare: ya no se usa.
   - Decidir si se pide el permiso de alcance de Facebook o de comentarios de Instagram. Como el tablero está congelado, entrarían como excepción.
   - Avisar cuando esté todo ok para el informe final para Planificación y Gestión. Incluye el comparativo de los poderes judiciales de la Patagonia y la auditoría de redes.
-- **Siguiente paso:** unir el PR del esquema y revisar cada pocos días que las actualizaciones sigan sin fallas.
+- **Siguiente paso:** revisar cada pocos días que las actualizaciones sigan sin fallas (racha para «Listo»).
 
 ## Objetivo y reglas de trabajo
 
@@ -1384,3 +1384,4 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
   - No lee `data/*.json` ni la red, así que respeta la regla 3.
 - **Históricos:** `REGLAS.md` (habla de Vercel y permitía escribir datos directo en `main`) y `CONTINUIDAD_IA.md` (del 20/10, apunta a otro repositorio) llevan un aviso al principio. No se borró nada. La regla de conservar las filas halladas por otro método pasó a `docs/REGLAS_IA.md`.
 - **Sin cambios** en qué se cuenta, cómo se detecta ni en los datos.
+- **Resultado:** PR #179. `validar`, `pruebas-historial` y Cloudflare Pages en verde; Codex revisó el commit `7508eee` y no encontró nada.
