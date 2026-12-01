@@ -1196,14 +1196,14 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
     if (!claveRevision) {
       claveRevision = window.prompt('Ingresá la clave autorizada por el administrador del tablero:') || '';
       if (!claveRevision) return;
-      try { sessionStorage.setItem('jusnoticias_revision_key', claveRevision); } catch {}
+      try { localStorage.setItem('jusnoticias_revision_key', claveRevision); } catch {}
     }
     boton.disabled = true;
     try {
       const response = await fetch('/api/envios', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + claveRevision }, body: JSON.stringify({ nota_id: Number(id), enviada }) });
       const result = await response.json();
       if (!response.ok) {
-        if (response.status === 401) { claveRevision = ''; try { sessionStorage.removeItem('jusnoticias_revision_key'); } catch {} }
+        if (response.status === 401) { claveRevision = ''; try { localStorage.removeItem('jusnoticias_revision_key'); } catch {} }
         throw new Error(result.error || 'No se pudo guardar el cambio.');
       }
       envioManual.set(Number(id), enviada);
@@ -2001,7 +2001,7 @@ const draw = () => {
     if (!claveRevision) {
       claveRevision = window.prompt('Ingresá la clave de revisión autorizada por el administrador del tablero:') || '';
       if (!claveRevision) return;
-      try { sessionStorage.setItem('jusnoticias_revision_key', claveRevision); } catch {}
+      try { localStorage.setItem('jusnoticias_revision_key', claveRevision); } catch {}
     }
     let urlPublicacion = fila.url;
     if (decision === 'confirmar' && /news\.google\.com|(^|\.)bing\.com/i.test(new URL(fila.url).hostname)) {
@@ -2021,7 +2021,7 @@ const draw = () => {
       });
       const result = await response.json();
       if (!response.ok) {
-        if (response.status === 401) { claveRevision = ''; try { sessionStorage.removeItem('jusnoticias_revision_key'); } catch {} }
+        if (response.status === 401) { claveRevision = ''; try { localStorage.removeItem('jusnoticias_revision_key'); } catch {} }
         throw new Error(result.error || 'No se pudo guardar la decisión.');
       }
       window.location.reload();
@@ -2030,7 +2030,9 @@ const draw = () => {
       botones.forEach(b => { b.disabled = false; });
     }
   };
-  try { claveRevision = sessionStorage.getItem('jusnoticias_revision_key') || ''; } catch {}
+  // La clave se recuerda en cada computadora o celular: se pone una sola vez (pedido de Ignacio, 01/12/2026).
+  // Si se cambia en Cloudflare, la vieja da «clave incorrecta», se borra y se vuelve a pedir.
+  try { claveRevision = localStorage.getItem('jusnoticias_revision_key') || ''; } catch {}
   const detalle = (id) => {
     const n = porNota.find(x => x.id === id); if (!n) return;
     st.sel = id;
@@ -2220,12 +2222,12 @@ const draw = () => {
     if (!claveRevision) {
       claveRevision = window.prompt('Ingresá la clave autorizada por el administrador del tablero:') || '';
       if (!claveRevision) throw new Error('Sin la clave no se guarda el posteo.');
-      try { sessionStorage.setItem('jusnoticias_revision_key', claveRevision); } catch {}
+      try { localStorage.setItem('jusnoticias_revision_key', claveRevision); } catch {}
     }
     const r = await fetch('/api/posteo-manual', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + claveRevision }, body: JSON.stringify(datos) });
     const j = await r.json();
     if (!r.ok) {
-      if (r.status === 401) { claveRevision = ''; try { sessionStorage.removeItem('jusnoticias_revision_key'); } catch {} }
+      if (r.status === 401) { claveRevision = ''; try { localStorage.removeItem('jusnoticias_revision_key'); } catch {} }
       throw new Error(j.error || 'No se pudo guardar el posteo.');
     }
     postsManuales = [j.fila, ...postsManuales.filter(f => f.publicacion_url !== j.fila.publicacion_url)];

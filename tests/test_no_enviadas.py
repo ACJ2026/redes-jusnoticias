@@ -83,6 +83,12 @@ class NoEnviadasTest(unittest.TestCase):
         self.assertIn(".envio-btn.no-enviada{background:transparent;color:var(--bad)", PLANTILLA)
         self.assertIn("'✗ No se mandó' : '✓ Se mandó'", PLANTILLA)
 
+    def test_la_clave_se_recuerda_y_se_borra_si_es_incorrecta(self):
+        # Pedido de Ignacio (01/12/2026): la clave se pone una sola vez por dispositivo.
+        self.assertIn("claveRevision = localStorage.getItem('jusnoticias_revision_key')", PLANTILLA)
+        self.assertNotIn("sessionStorage.getItem('jusnoticias_revision_key')", PLANTILLA)
+        self.assertIn("if (response.status === 401) { claveRevision = ''; try { localStorage.removeItem('jusnoticias_revision_key'); } catch {} }", PLANTILLA)
+
     def test_lista_de_entrada_bien_formada(self):
         lista = json.loads((ROOT / "data/no_enviadas.json").read_text(encoding="utf-8"))["notas"]
         ids = [f["nota_id"] for f in lista]
