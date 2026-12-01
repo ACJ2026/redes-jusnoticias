@@ -1,0 +1,279 @@
+{
+ "_que_es": "Muestra de control del tablero (01/12/2026). Notas reales de JusNoticias y publicaciones de medios que el tablero ya detectó y quedaron confirmadas. El título de cada publicación sale de su dirección web. Las notas marcadas en la muestra deben seguir encontrándose; las demás notas compiten para comprobar que cada publicación va a su nota y no a otra. No se actualiza con los datos reales: si cambia, se anota en BITACORA.md.",
+ "muestra": [
+  11968,
+  12036,
+  12677,
+  13179,
+  13486,
+  13756,
+  14195,
+  14545,
+  14925,
+  15097
+ ],
+ "notas": [
+  {
+   "id": 11968,
+   "date": "2026-02-05",
+   "titulo": "Estafa electrónica: fallo judicial ordenó al Banco del Chubut a pagar indemnización a dos ancianos",
+   "cuerpo": "Una sentencia civil en Rawson ordenó a la entidad financiera provincial a resarcir a dos clientes, al considerar que falló en su deber de seguridad frente a un fraude electrónico. El 2 de agosto de 2022, dos clientes denunciaron que ingresaron a sus cajas de ahorro y descubrieron que el dinero ya no estaba en sus cuentas del Banco del Chubut. Según su relato, a través de diez transferencias sucesivas, realizadas sin autorización mediante el sistema de homebanking , les habían vaciado parcialmente los fondos de dos cuentas bancarias cuyos titulares eran integrantes de una pareja. El reclamo de ambas personas fue inmediato, ya que a la afectación económica se sumaba la sensación de desprotección frente a un sistema que debía ser seguro. Sin embargo, los planteos ante la entidad bancaria no tuvieron una respuesta efectiva. Desprotección y daño Un matrimonio de adultos mayores —él, médico jubilado; ella, docente pensionada— sufrió el vaciamiento parcial de sus cajas de ahorro mediante diez transferencias no autorizadas que sumaron un total de $442.100. Eran clientes de larga data de la institución y relataron haber sentido una “total desprotección” al ver desaparecer sus ahorros en pocos minutos. Según las pericias psicológicas, el suceso les provocó un “daño en el proyecto de vida” y un estado de hipervigilancia constante. La mujer manifestó cuadros de angustia y llanto recurrente, mientras que el hombre sufrió un deterioro en su salud física vinculado al estrés, con episodios d"
+  },
+  {
+   "id": 12036,
+   "date": "2026-02-11",
+   "titulo": "Comodoro: Cámara confirmó multa contra Despegar por no solucionar reclamo de tres viajeros",
+   "cuerpo": "Una línea aérea había cancelado los pasajes en la pandemia y la empresa intermediaria no se hacia responsable, después de una espera de 4 años. Los camaristas entendieron que la agencia virtual no podía desentenderse de su rol y deberá afrontar el costo final. La Sala III de la Cámara de Apelaciones de Comodoro Rivadavia ratificó una sanción de $800.000 aplicada originalmente por la Oficina de Defensa del Consumidor contra la empresa DESPEGAR S.A. por incumplir con una reprogramación de vuelos hacia Brasil que habían sido cancelados durante la pandemia. El fallo judicial -de septiembre de 2025- subraya que las agencias de viaje no son simples intermediarias, sino responsables directas de garantizar un trato digno y el cumplimiento de lo contratado ante los consumidores. El conflicto se remonta a abril de 2020, cuando tres pasajeros adquirieron pasajes hacia Natal (Brasil) que no pudieron utilizar por las restricciones sanitarias. A pesar de que la empresa les aseguró reiteradamente que los pasajes quedarían “abiertos”, primero hasta 2021 y luego hasta 2022, finalmente les informó que la única opción era el reembolso a valores de 2019. Los jueces consideraron que pretender devolver importes “históricos” cuatro años después, en un contexto de alta inflación, constituye un daño patrimonial evidente, ya que los usuarios no podrían volver a comprar los mismos tickets con ese dinero. Intermediarios En su defensa, Despegar argumentó que la responsabilidad era exclusivamente de la ae"
+  },
+  {
+   "id": 12677,
+   "date": "2026-03-13",
+   "titulo": "Polémica por el uso de IA: el STJ revocó un fallo de Cámara y validó lo actuado por Richeri",
+   "cuerpo": "La corte provincial dejó sin efecto la anulación de la Cámara Penal de Esquel al fallo de un juez de primera instancia, por la inclusión de una frase por error. “Se juzga el resultado final y no el proceso interno”, fue el fundamento de la decisión de los ministros En un fallo de enorme relevancia a nivel nacional, el Superior Tribunal de Justicia de la Provincia del Chubut revocó este viernes la decisión de la Cámara en lo Penal de Esquel que había anulado una sentencia condenatoria al detectar en su texto una frase residual indicativa del uso de una herramienta de inteligencia artificial (IA). La resolución establece un criterio vinculante sobre los límites del control judicial cuando se emplean estas tecnologías en la elaboración de sentencias. El proceso tuvo su punto de partida en un hecho ocurrido en noviembre de 2023 en la ciudad de Esquel: un hombre fue acusado, juzgado y condenado por robo simple a dos años y medio de prisión de cumplimiento efectivo. La defensa recurrió esa condena ante la Cámara en lo Penal de Esquel, cuestionando la valoración de las pruebas —en particular, imágenes de cámaras de seguridad y una pericia criminalística— y el modo de cumplimiento de la pena impuesta. El origen de la polémica Al analizar la sentencia de primera instancia, la Cámara descubrió que el texto contenía, inmediatamente antes de un capítulo clave, la siguiente oración: “Aquí tienes el punto IV reeditado, sin citas y listo para copiar y pegar”. Para el tribunal de segunda ins"
+  },
+  {
+   "id": 13179,
+   "date": "2026-04-27",
+   "titulo": "Perfiles truchos: firme condena contra Facebook en Chubut por hostigamiento digital y desobediencia judicial",
+   "cuerpo": "El caso ocurrió en Puerto Madryn y el fallo puso fin a un litigio de ocho años, redefiniendo los límites de la impunidad digital en el país. La Cámara de Apelaciones de Puerto Madryn ratificó de manera definitiva una sentencia histórica contra Facebook Argentina S.R.L., responsabilizando a la filial local por el daño causado a una abogada y a sus hijos menores de edad. El fallo -que lleva la firma de los camaristas Julián Jalil, Guillermo Hansen y Heraldo Fiordelisi- pone fin a un litigio que data de 8 años atrás y sienta un precedente sobre la responsabilidad de las plataformas transnacionales. El conflicto se remonta a 2018, cuando la víctima detectó una serie de perfiles falsos que usurpaban la identidad de sus hijos pequeños y difundían acusaciones gravísimas. En estas cuentas se publicaban fotografías de los niños y se denunciaba falsamente que la madre y su pareja los habían secuestrado, solicitando a los usuarios que realizaran denuncias penales. Oidos sordos Estas publicaciones se compartieron masivamente en grupos regionales con miles de integrantes, y diversos foros de compraventa, exponiendo incluso el domicilio familiar y el jardín de infantes de los menores. Ante la gravedad de los hechos, se ordenó en primera instancia -junio de 2018 -el cierre inmediato de las cuentas, pero la empresa incumplió la orden durante casi dos años, manteniendo los contenidos lesivos activos hasta enero de 2020. Para eludir su responsabilidad, Facebook Argentina S.R.L. sostuvo durante"
+  },
+  {
+   "id": 13486,
+   "date": "2026-05-26",
+   "titulo": "Fallo en Chubut ordenó a Fiat a pagar más de $ 47 millones por incumplimientos sistemáticos en un plan de ahorro",
+   "cuerpo": "La sentencia definitiva es de la Cámara de Apelaciones de Comodoro Rivadavia, e incluye reintegro del valor de cuotas pagas, daño punitivo y daño moral. Se culpó a la empresa por omitir información por demoras en las importaciones ante la falta de entrega de un vehículo. La Cámara de Apelaciones de Comodoro Rivadavia dictó una condena contra la administradora FCA S.A. de Ahorro para Fines Determinados y la concesionaria El Tenaz Automotores S.A., tras un litigio de cuatro años originado por la falta de entrega de un vehículo adjudicado. La causa tiene su génesis en marzo de 2016, cuando se suscribió originalmente un plan de ahorro de 84 cuotas para un Fiat Palio. En octubre de 2020, el cliente adquirió por cesión los derechos de dicho contrato, que para ese entonces ya contaba con 55 cuotas pagas. Apenas un mes después, el plan resultó adjudicado por sorteo. El demandante solicitó formalmente el vehículo el 27 de octubre de 2020, optando por un cambio de modelo a una versión superior (Fiat Argo HGT) y abonando de forma inmediata $188.742,12 en concepto de derecho de adjudicación y diferencia de valor. Sin embargo, pese a que el plazo máximo de entrega era de 120 días corridos (venciendo en abril de 2021), el automóvil nunca fue entregado. Durante el juicio, FCA S.A. intentó eludir su responsabilidad alegando “fuerza mayor” debido a las restricciones a las importaciones impuestas por el Gobierno Nacional. No obstante, la investigación judicial reveló, mediante informes de la I"
+  },
+  {
+   "id": 13756,
+   "date": "2026-06-17",
+   "titulo": "Pablo Korn fue absuelto en el juicio por negociaciones incompatibles",
+   "cuerpo": "Así lo resolvió un tribunal colegiado este miércoles en Rawson. Se trataba de un nuevo juicio ordenado por la Corte Suprema. El tribunal de juicio integrado por el Dr. Martín O’Connor (presidente), la Dra. María Laura Martini y el Dr. Jorge Novarino resolvió dictar el veredicto de absolución para el ex Subsecretario de Servicios Públicos, Pablo Korn. El exfuncionario provincial enfrentaba un proceso por el presunto delito de negociaciones incompatibles con la función pública. El juicio, que se llevó a cabo en la sala de audiencias de la Oficina Judicial de Rawson, representó el segundo proceso legal contra Korn por estos hechos. La defensa técnica, ejercida por el abogado Federico Ruffa, había iniciado el debate con un planteo de prescripción, argumentando que los plazos de la persecución penal ya se habían agotado. Rawson: comenzó un nuevo juicio contra ex funcionario de servicios públicos Aunque dicho planteo fue rechazado inicialmente para permitir el avance del proceso —contando con la oposición del Fiscal General Lucas Agustín Papini, de la Fiscalía de Estado y de la Oficina Anticorrupción en su carácter de querellantes—, finalmente el tribunal determinó que no se alcanzó el grado de certeza necesario para una condena. Antecedentes Este debate oral y público tuvo lugar luego de que la Corte Suprema de Justicia de la Nación (CSJN) interviniera en el caso en 2024. En aquella oportunidad, el máximo tribunal del país dejó sin efecto un sobreseimiento previo que beneficiaba a"
+  },
+  {
+   "id": 14195,
+   "date": "2026-08-15",
+   "titulo": "Exitoso balance de la IV Mesa Federal de Juicio por Jurados",
+   "cuerpo": "Concluyeron en Puerto Madryn las jornadas en las que intervinieron magistrados y funcionarios judiciales de distintas provincias del país. Tras dos días de actividades académicas y talleres, concluyó IV Mesa Federal de Organización y Administración de Juicio por Jurados, un evento de relevancia nacional que tuvo como sede a la Provincia del Chubut. El cierre fue con las conclusiones finales y lectura de las presentaciones de encuentros temáticos, en las que participaron Ministros de las cortes provinciales de Chubut, Neuquén, Mendoza, Santa Fe y funcionarios del Poder Judicial de la Ciudad Autónoma de Buenos Aires. Balance positivo A la hora de realizar un balance de las jornadas, Valeria Vázquez, Directora de la Oficina Judicial de Puerto Madryn, expresó que “este año era un año muy importante para nosotros como sede, porque se cumplen 20 años de un proceso de gestión que cambió el paradigma del procedimiento penal, a partir de la división de las tareas jurisdiccionales y administrativas” sostuvo Vázquez y afirmó que eso definió “el lema que se eligió en este trabajo de interacción entre jurisdicción y gestión era una combinación de resaltar toda esa experiencia que, como provincia, tenemos quienes estamos en la administración y en la gestión, puesta a disposición de la implementación del juicio por jurados en estos años que lo llevamos adelante” Gestión y litigación Daniel Erbetta, Ministro de la Corte Suprema de Justicia de la provincia de Santa Fe, afirmó que en el modelo"
+  },
+  {
+   "id": 14545,
+   "date": "2026-09-21",
+   "titulo": "Comodoro Rivadavia: condena contra Peugeot y una concesionaria por el vuelco de un auto provocado por una falla de fábrica",
+   "cuerpo": "Lo resolvió la Cámara de Apelaciones al confirmar un fallo de primera instancia que aplicó el criterio de responsabilidad solidaria de la Ley de Defensa del Consumidor. La automotriz y la concesionaria local deberán pagar una indemnización por daño moral y sesiones de terapia. La Cámara de Apelaciones de Comodoro Rivadavia confirmó la sentencia que declaró la responsabilidad solidaria de la empresa Peugeot Citroën Argentina S.A. y de la concesionaria Fiorasi e Hijos S.A . por los daños sufridos por una familia tras volcar en la ruta debido al desprendimiento de una rueda. El tribunal de alzada respaldó la decisión de primera instancia dictada por la jueza María Valeria Freile y además de la indemnización por daño moral, amplió la cobertura de los tratamientos psicológicos que las empresas deberán abonar a los afectados. El siniestro ocurrió el 2 de enero de 2018 , cuando un matrimonio y sus tres hijas se desplazaban por el kilómetro 1782 de la Ruta Nacional N° 3 a bordo de un automóvil cero kilómetro modelo Peugeot 2008 Feline , adquirido en la concesionaria oficial de Trelew. El vehículo contaba con apenas 2.465 kilómetros recorridos y se encontraba plenamente cubierto por la garantía de fábrica cuando sufrió el desprendimiento intempestivo de la rueda trasera izquierda en plena marcha. Las pericias técnicas mecánicas y metalográficas realizadas por profesionales del Laboratorio de Ensayos Industriales de la Universidad Nacional de la Patagonia San Juan Bosco (UNPSJB) determ"
+  },
+  {
+   "id": 14925,
+   "date": "2026-10-27",
+   "titulo": "Esquel: fallo sancionó a Plan Óvalo y Ford por ocultar información ante la suba desmedida de cuotas de un plan de ahorro",
+   "cuerpo": "La Cámara de Apelaciones de Esquel confirmó la responsabilidad solidaria de la administradora de autoahorro y de la fábrica automotriz, y elevó la multa por daño punitivo a $ 4 millones. Se comprobó que las firmas se beneficiaron con subas desmedidas de las cuotas en un vehículo cuyo valor subió más de un 900 %. La Cámara de Apelaciones de Esquel, integrada por los magistrados Günther Enrique Flass y Jorge Luis Früchtenicht , confirmó la sentencia que declaró el incumplimiento contractual de una administradora de planes de ahorro y elevó a 4 millones de pesos la condena por daño punitivo a favor de una consumidora. El fallo determinó que la administradora Plan Óvalo S.A. de Ahorro para Fines Determinados y la fábrica de vehículos Ford Argentina S.C.A. integran un mismo grupo económico conexo, lo que les impide ocultar información a los usuarios sobre las subas extraordinarias de las cuotas y los conflictos de intereses comerciales. El conflicto se originó en diciembre de 2019, cuando una suscriptora de Esquel inició una demanda de consumo tras sufrir incrementos exponenciales en el valor de las cuotas mensuales de su plan de ahorro. Durante el trámite judicial, las pericias contables demostraron que el valor del vehículo se había incrementado en un 952%, tornando insostenible el pago para la adquirente. En el sistema de ahorro previo, el precio de la unidad es fijado de manera unilateral por la fábrica automotriz (Ford Argentina S.C.A.). Dado que las cuotas mensuales (alícuot"
+  },
+  {
+   "id": 15097,
+   "date": "2026-11-17",
+   "titulo": "Comodoro: condena de 5 años de prisión por el asesinato de Jorge David Nieves",
+   "cuerpo": "Un jurado popular había declarado culpable a Mauro Pavei por el crimen ocurrido el 27 de febrero de 2025 en el barrio Quirno Costa de la ciudad petrolera. El juez penal Mariano Nicosia impuso una pena de 5 años de prisión de efectivo cumplimiento sobre Mauro Pavei, quien fuera declarado por un jurado popular como autor penalmente responsable del delito de “homicidio en estado de emoción violenta”. Pavei fue el único acusado por el crimen de Jorge David Nieves, ocurrido el 27 de febrero de 2025 en un domicilio del barrio Quirno Costa de Comodoro Rivadavia. Un jurado popular integrado por seis mujeres y seis hombres escuchó durante el debate realizado a fines de octubre de este año, la teoría del caso de cada una de las partes y también las pruebas recolectadas durante la investigación. Tras las instrucciones del magistrado, deliberaron a puertas cerradas y concluyeron un veredicto de culpabilidad sobre el único imputado. El juez Nicosia tuvo a su cargo la dirección del debate y tras la realización de la audiencia de cesura de pena y el plazo correspondiente, dio a conocer este mediodía su decisión respecto a la condena que deberá cumplir Pavei. En la causa, el Ministerio Público Fiscal fue representado por el fiscal general Martín Cárcamo, acompañado por Diana Guzmán, funcionaria de fiscalía; en tanto que la defensa del acusado fue ejercida por los defensores públicos Gustavo Oyarzun y Alejandro Varas. Crimen de Nieves: Pavei fue declarado culpable de homicidio atenuado en emo"
+  },
+  {
+   "id": 12016,
+   "date": "2026-02-10",
+   "titulo": "Comodoro: chocó a una moto con su camioneta y deberá pagar los gastos médicos de por vida",
+   "cuerpo": "La justicia civil determinó la responsabilidad de un conductor por las gravísimas secuelas sufridas por un motociclista. Debido a que la víctima requiere cuidados vitalicios, la indemnización total contempló todos los tratamientos que deberá hacer durante décadas. Durante la jornada del pasado 2 de febrero, la jueza María Valeria Freile, a cargo del Juzgado Civil de Comodoro Rivadavia, dictó sentencia definitiva en la causa iniciada por la madre de un joven de 19 años que sufrió lesiones gravísimas al ser embestido cuando circulaba en su motocicleta por una camioneta que realizó un giro intempestivo a la izquierda. Al finalizar el proceso, la magistrada informó a las partes que resolvió hacer lugar a la demanda y solicitar una reparación integral que asciende a una importante suma monetaria que además incluye los intereses acumulados desde el año 2012. El fallo destaca que el monto es el resultado de proyectar los costos de vida, salud y asistencia que el damnificado necesitará de forma permanente durante las próximas décadas. Hechos y fundamentos De acuerdo con la presentación judicial, el episodio ocurrió en julio de 2012 en la calle 10 de Noviembre, intersección con la calle Francisco de Asis. Un joven que se desplazaba en una motocicleta Honda fue embestido por una camioneta Ford Ranger que realizó un giro repentino a la izquierda, obstruyendo su paso. Producto del fuerte impacto, la víctima sufrió traumatismos severos que le provocaron una incapacidad total e irreversibl"
+  },
+  {
+   "id": 12451,
+   "date": "2026-03-06",
+   "titulo": "Falla en la Seguridad: le hackearon el Home Banking y el banco tuvo que hacerse cargo",
+   "cuerpo": "La sentencia contra el Banco Hipotecario fue confirmada por la Cámara de Apelaciones de Puerto Madryn. Los jueces entendieron que no se cumplieron normativas del BCRA. La Cámara de Apelaciones de Puerto Madryn ratificó una sentencia que condena al Banco Hipotecario S.A. a abonar la suma de 20 millones de pesos a una clienta víctima de un fraude bancario bajo la modalidad de “SIM Swapping”. El tribunal consideró que la entidad financiera incumplió con sus deberes de seguridad y verificación de identidad establecidos por la normativa del Banco Central. La demanda se originó tras una maniobra de hackeo tecnológico en la que terceros suplantaron la identidad de la usuaria. Mediante el duplicado de la tarjeta SIM de su teléfono, los delincuentes accedieron a su Home Banking, generaron un préstamo pre-aprobado por $547.944 y realizaron transferencias inmediatas que vaciaron los fondos. La víctima se encontró con una deuda por un préstamo que nunca solicitó y la modificación de sus datos personales en el sistema bancario. Responsabilidad profesional En su voto, el Juez Julián Jalil destacó que el banco incumplió una “obligación de resultado” referida a la seguridad de sus sistemas. El fallo subraya que la Comunicación “A” 7319 del BCRA exige que las entidades verifiquen fehacientemente la identidad de los usuarios antes de autorizar créditos pre-aprobados, especialmente si hubo cambios recientes en los puntos de contacto. La Cámara desestimó el argumento de la entidad bancaria que p"
+  },
+  {
+   "id": 13404,
+   "date": "2026-05-21",
+   "titulo": "Fallo judicial multó a una tarjeta de crédito y un banco por dejar sin cobertura médica a una pareja chubutense en el exterior",
+   "cuerpo": "La Cámara de Apelaciones de Comodoro Rivadavia confirmó una multa impuesta por la Oficina de Defensa del Consumidor, ante el planteo por una desprotección ante un evento de salud fuera del país que había sido pagado. La Sala 2 de la Cámara de Apelaciones de Comodoro Rivadavia confirmó una sanción millonaria contra la empresa Prisma Medios de Pago S.A.U. –perteneciente a la multinacional Visa- tras un dramático incidente de salud sufrido por un matrimonio de la ciudad mientras se encontraba fuera del país. De este modo, el fallo judicial dejó firme la penalidad impuesta por la Oficina de Defensa del Consumidor, subrayando la responsabilidad de las empresas de servicios financieros y asistencia al viajero ante el incumplimiento de sus prestaciones básicas. Los hechos se iniciaron cuando una pareja de comodorenses que contaba con un servicio de asistencia al viajero vinculado a su tarjeta de crédito, enfrentaron una urgencia médica durante su estadía en el exterior. A pesar de los desesperados requerimientos realizados a las prestadoras para activar la cobertura contratada, el matrimonio no recibió respuestas adecuadas ni oportunas. Esta falta de asistencia colocó a la pareja en un “estado de incertidumbre absoluta” e incompatible con las leyes de protección al consumidor. Sin el respaldo de las empresas, los damnificados se vieron obligados a asumir por sus propios medios “gastos médicos de elevada cuantía” para garantizar su atención de salud en un país ajeno, una situación qu"
+  },
+  {
+   "id": 14279,
+   "date": "2026-08-24",
+   "titulo": "Dura condena a un banco: un vecino madrynense apareció en el Veraz por una tarjeta que le habían “obsequiado” y nunca había utilizado",
+   "cuerpo": "Como no había pagado los gastos de mantenimiento de una tarjeta de crédito que ni sabía que tenía, un hombre fue catalogado como moroso incobrable. La Cámara de Apelaciones de Puerto Madryn condenó como responsable al emisor de la tarjeta, el Banco BBVA, que deberá pagar sesiones de terapia y 15 días de vacaciones en Brasil. A través de una sentencia de la Cámara de Apelaciones de Puerto Madryn , fue ratificada una condena de primera instancia contra el Banco BBVA Argentina S.A. por prácticas comerciales abusivas: el fallo sanciona a la entidad por emitir una tarjeta de crédito sin consentimiento y perseguir por una deuda inexistente a un ciudadano que ni siquiera mantenía un vínculo contractual con la institución. La condena apuntó a castigar una práctica comercial desleal que suele utilizarse con supuestas tarjetas de “obsequio” a personas que ni siquiera tienen vínculo con una entidad bancaria, y por esa razón, obligó al banco a pagar una multa millonaria, financiar un viaje al exterior y costear un tratamiento psicológico para la víctima. El conflicto se inició cuando un vecino de Puerto Madryn recibió por correo una tarjeta VISA-YPF SERVICE CLUB. El plástico venía acompañado de una nota donde el banco se la presentaba como un “obsequio”, pero el hombre, al no haber solicitado producto alguno, la desechó creyendo que era un error administrativo. A pesar de que la tarjeta nunca fue activada ni utilizada, el banco comenzó a generar de manera unilateral cargos por comisión a"
+  },
+  {
+   "id": 14431,
+   "date": "2026-09-07",
+   "titulo": "Condenan a una clínica a pagar indemnización a una paciente que sufrió quemaduras en el quirófano",
+   "cuerpo": "Ocurrió en Trelew, pero el fallo lo dictó la Cámara de Apelaciones de Puerto Madryn, que ratificó lo resuelto en primera instancia ante el reclamo de una paciente, que cobrará $ 20 millones. En la misma causa no prosperó una demanda por mala praxis contra el cirujano. La Cámara de Apelaciones de Puerto Madryn, integrada por los magistrados Heraldo Enrique Fiordelisi, Julián Emil Jalil y Diego Eduardo Ferreyra , dictó una sentencia definitiva que cerró un complejo litigio de responsabilidad médica, confirmando íntegramente un fallo de primera instancia, y obligando una clínica de Trelew y a su compañía de seguros a pagar $20.300.000 en concepto de gastos médicos y daño moral, además del pago de un tratamiento psicológico de 96 sesiones. El fallo –tanto de primera instancia como de la Cámara- determinó que la institución asistencial es la que debe garantizar de forma objetiva la total seguridad de los instrumentos y tecnologías que utiliza en sus quirófanos, eximiendo de culpa al cirujano que realizó la intervención de manera diligente. Los hechos se originaron en febrero de 2020, cuando la paciente ingresó al quirófano del centro médico con el objeto de someterse a una intervención programada de histerectomía. Si bien la cirugía principal en sí misma resultó un éxito y fue llevada a cabo con una correcta práctica profesional por parte de su médico cirujano, la paciente salió de la operación con una severa lesión por quemadura cutánea en su glúteo izquierdo. Durante el control "
+  },
+  {
+   "id": 14593,
+   "date": "2026-09-29",
+   "titulo": "Comodoro Rivadavia: fallo ordena a empresa de transporte pagar una millonaria indemnización a una pasajera que sufrió lesiones",
+   "cuerpo": "Ocurrió en 2022 y la víctima fue traslada al hospital por el mismo chofer que había frenado de forma brusca. La Cámara de Apelaciones recalculó la incapacidad física de la víctima con sus ingresos reales demostrados por la AFIP y elevó el monto fijado en primera instancia. La Cámara de Apelaciones de Comodoro Rivadavia , a través de su Sala 2 integrada por los magistrados María Marta Nieto y Ricardo Rubén Enrique Hayes , modificó un fallo de primera instancia y elevó a 27 millones de pesos el monto de condena a favor de una pasajera que sufrió severas lesiones al viajar en un colectivo de transporte urbano . El tribunal de alzada modificó la sentencia de primera instancia al recalcular la incapacidad física de la víctima con sus ingresos reales demostrados por la AFIP. Los jueces ratificaron la responsabilidad objetiva de la empresa de transporte por las lesiones provocadas por una frenada brusca. De este modo, el fallo ratifica que las empresas de transporte de pasajeros responden de manera objetiva por la seguridad de los usuarios y establece que las indemnizaciones por incapacidad deben calcularse sobre el salario real actualizado de la víctima cuando este se encuentra acreditado en la causa. Brusca maniobra Los hechos se desencadenaron el 27 de enero de 2022 , alrededor de las 14 horas, cuando una vecina de la ciudad viajaba a bordo de la unidad N° 14 de la empresa Transporte Patagonia Argentina S.R.L. en Comodoro Rivadavia. Mientras el colectivo circulaba por la avenida "
+  },
+  {
+   "id": 14817,
+   "date": "2026-10-13",
+   "titulo": "Esquel: ordenan a un banco pagar indemnización de 32 millones de pesos por el despido discriminatorio de un empleado",
+   "cuerpo": "La Cámara de Apelaciones ratificó el fallo que consideró arbitraria y sin causa la decisión de echar a un trabajador. La entidad bancaria cambió las causales de despido en sus comunicaciones y no logró probar que la sanción obedeció a motivos objetivos. La Cámara de Apelaciones de Esquel , integrada por los magistrados Jorge Luis Früchtenicht y Günther Enrique Flass , confirmó la sentencia de primera instancia que condena a una entidad bancaria a abonar más de 32 millones de pesos a un ex empleado. El fallo ratificó así el principio de invariabilidad de las causales de despido y confirmó que la extinción del contrato de un trabajador bajo licencia médica sin causa justificada, configura un acto discriminatorio tutelado por la ley . Los hechos se originaron cuando el empleado debió hacer uso de licencias médicas prescriptas por sus profesionales tratantes debido a un cuadro de afección psiquiátrica. A pesar de los certificados médicos presentados, la entidad financiera empleadora sometió al agente a controles médicos laborales y adujo que se encontraba apto para prestar tareas, procediendo a notificar el despido directo. Inconsistencias Sin embargo, en las distintas cartas documento enviadas al trabajador, la empresa modificó sucesivamente las razones de la cesantía: inicialmente alegó un supuesto abandono de trabajo, luego afirmó que se trataba de una “serie de situaciones” e imputó finalmente la negativa de la enfermedad. Ante el rechazo de las indemnizaciones de ley, el tra"
+  },
+  {
+   "id": 14213,
+   "date": "2026-08-18",
+   "titulo": "Fallo obliga a Seros a afrontar el costo total del cuidado de una mujer de 90 años en situación de “triple vulnerabilidad”",
+   "cuerpo": "El ISSyS argumentaba que la mitad del valor debía cubrirlo Pami por ser pensionada nacional. Pero el fallo de la Cámara en lo Contencioso Administrativo ratificó que debe afrontar el 100 % para una mujer cuya hija reside en otra ciudad y también tiene problemas de salud. Con una decisión que hace hincapié en el funcionamiento del sistema solidario de salud y la protección de los derechos humanos, la Cámara de Apelaciones en lo Contencioso Administrativo confirmó que el Instituto de Seguridad Social y Seguros (ISSyS) deberá cubrir el 100% de los cuidadores domiciliarios para una afiliada de 90 años. La sentencia ratifica de este modo la obligación de la obra social provincial Seros de brindar asistencia integral a los adultos mayores con discapacidad, descartando las derivaciones burocráticas a otros organismo -en este caso PAMI-, aunque fijando límites a los montos a pagar. El caso involucra a la anciana B. G., cuya situación económica se agravó cuando su salud se vio seriamente afectada por un cuadro de senilidad, con deterioro progresivo de sus facultades cognitivas y una marcada inestabilidad motriz que le impedía realizar actividades básicas de la vida diaria. El cuadro se complica aún más por la falta de apoyo, al no contar la mujer -que reside sola en Puerto Madryn- con una red de sostenimiento familiar en su ciudad: su única hija reside en Trelew y atraviesa sus propias complicaciones de salud, lo que le impide brindar el cuidado directo que su madre requiere. Ante est"
+  },
+  {
+   "id": 13614,
+   "date": "2026-06-04",
+   "titulo": "El STJ anuló la destitución de Mariel Suárez y vuelve a ser jueza de Comodoro Rivadavia",
+   "cuerpo": "La corte provincial hizo lugar al planteo de la defensa y dio marcha atrás a la decisión tomada en 2023 en el marco de un jury. En una decisión unánime que lleva la firma de dos ministros y tres jueces de Cámara que actuaron como subrogantes, el Superior Tribunal de Justicia de Chubut declaró la nulidad de la sentencia dictada por el Tribunal de Enjuiciamiento en noviembre de 2023, que en voto mayoritario – 3 a 2- había dispuesto la destitución de la jueza penal de Comodoro Rivadavia, Mariel Suárez. El efecto de esta decisión implica la inmediata restitución de Suárez en su puesto. La magistrada había sido denunciada en enero de 2023 ante la difusión pública de una grabación interna del Instituto Penitenciario Provincial, en la que se la veía visitando a un condenado y manteniendo contacto físico. La denuncia avanzó en el Consejo de la Magistratura, que analizó un sumario elaborado por el entonces ministro del STJ, Daniel Báez, quien posteriormente, ejerció como presidente del Tribunal de Enjuiciamiento. La sentencia del STJ fue firmada este jueves 4 de junio, y decretó la anulación de lo actuado: lleva la firma de los ministros Javier Raidan y Andrés Giacomone, y de los jueces de Cámara que actuaron como subrogantes, Carina Estefanía, Diego Trad y Adrián Barrios. Suarez-registrada Descarga"
+  },
+  {
+   "id": 15193,
+   "date": "2026-11-26",
+   "titulo": "Causa Pingüinos: El STJ declaró inadmisible la impugnación de La Regina y quedó ratificada la condena por maltrato animal y daño ambiental",
+   "cuerpo": "En su fallo, los ministros de la Corte consideraron insuficientes los argumentos de la defensa, y reiteraron la doctrina de que el STJ no es un “tercer escalón” para resolver discrepancias con anteriores decisiones tanto del tribunal de juicio como por la Cámara Penal. El Superior Tribunal de Justicia de Chubut declaró inadmisible la impugnación extraordinaria interpuesta por la defensa de Ricardo Adolfo La Regina , por lo que quedó firme la condena impuesta por el tribunal de juicio y luego ratificada por la Cámara Penal de Trelew , respecto a su responsabilidad por la destrucción de nidos y la muerte de ejemplares de Pingüino de Magallanes en inmediaciones de la Reserva Natural Punta Tombo. El fallo lleva la firma de los ministros Javier Raidan, Camila Banfi Saavedra, Mario Vivas, Silvia Bustos y Ricardo Napolitani . Con esta resolución, el máximo tribunal provincial ratificó lo actuado en primera y segunda instancia, consolidando el principio de doble conforme judicial y fijando además el rol institucional de la corte provincial frente a los recursos extraordinarios. La causa Ricardo Adolfo La Regina fue condenado en primera instancia por un tribunal colegiado en Rawson, el cual estuvo integrado por los jueces penales María Laura Martíni, Carlos Rogelio Richeri y Eve Anahí Ponce , quienes lo declararon penalmente responsable por una serie de hechos acaecidos a fines de 2021 en inmediaciones de la reserva natural de Punta Tombo. En noviembre de 2024, los jueces del tribunal"
+  }
+ ],
+ "publicaciones": [
+  {
+   "nota_id": 11968,
+   "medio": "FM Tropical",
+   "url": "https://fmtropicalradio.com/2026/02/fallo-judicial-ordeno-al-banco-del-chubut-a-pagar-indemnizacion-a-dos-ancianos/",
+   "titulo": "fallo judicial ordeno al banco del chubut a pagar indemnizacion a dos ancianos",
+   "fecha": "2026-02-05"
+  },
+  {
+   "nota_id": 11968,
+   "medio": "Radio 3 Cadena Patagonia",
+   "url": "https://radio3cadenapatagonia.com.ar/el-banco-del-chubut-debera-indemnizar-a-dos-ancianos-por-una-estafa-electronica/",
+   "titulo": "el banco del chubut debera indemnizar a dos ancianos por una estafa electronica",
+   "fecha": "2026-02-05"
+  },
+  {
+   "nota_id": 12036,
+   "medio": "Comodoro 24",
+   "url": "https://comodoro24.com.ar/multa-confirmada-despegar-fue-sancionada-por-incumplir-con-pasajeros-de-comodoro/",
+   "titulo": "multa confirmada despegar fue sancionada por incumplir con pasajeros de comodoro",
+   "fecha": "2026-02-11"
+  },
+  {
+   "nota_id": 12036,
+   "medio": "Radio 3 Cadena Patagonia",
+   "url": "https://radio3cadenapatagonia.com.ar/multaran-a-despegar-por-no-solucionar-reclamo-de-tres-viajeros-de-chubut/",
+   "titulo": "multaran a despegar por no solucionar reclamo de tres viajeros de chubut",
+   "fecha": "2026-02-11"
+  },
+  {
+   "nota_id": 12677,
+   "medio": "FM Tropical",
+   "url": "https://fmtropicalradio.com/2026/03/el-stj-revirtio-un-fallo-de-camara-y-valido-lo-actuado-por-richeri/",
+   "titulo": "el stj revirtio un fallo de camara y valido lo actuado por richeri",
+   "fecha": "2026-03-13"
+  },
+  {
+   "nota_id": 12677,
+   "medio": "Diario La Portada",
+   "url": "https://diariolaportada.com.ar/2026/03/14/polemica-por-el-uso-de-ia-el-stj-revirtio-un-fallo-de-camara-y-valido-lo-actuado-por-richeri/",
+   "titulo": "polemica por el uso de ia el stj revirtio un fallo de camara y valido lo actuado por richeri",
+   "fecha": "2026-03-14"
+  },
+  {
+   "nota_id": 13179,
+   "medio": "El Comodorense",
+   "url": "https://www.elcomodorense.net/perfiles-truchos-firme-condena-contra-facebook-por-hostigamiento-digital-y-desobediencia-judicial/",
+   "titulo": "perfiles truchos firme condena contra facebook por hostigamiento digital y desobediencia judicial",
+   "fecha": "2026-04-27"
+  },
+  {
+   "nota_id": 13179,
+   "medio": "Del Mar Digital",
+   "url": "https://delmardigital.net/perfiles-truchos-firme-condena-contra-facebook-por-hostigamiento-digital/",
+   "titulo": "perfiles truchos firme condena contra facebook por hostigamiento digital",
+   "fecha": "2026-04-27"
+  },
+  {
+   "nota_id": 13486,
+   "medio": "Diario La Portada",
+   "url": "https://diariolaportada.com.ar/2026/05/28/fallo-en-chubut-ordeno-a-fiat-a-pagar-mas-de-47-millones-por-incumplimientos-sistematicos-en-un-plan-de-ahorro/",
+   "titulo": "fallo en chubut ordeno a fiat a pagar mas de 47 millones por incumplimientos sistematicos en un plan de ahorro",
+   "fecha": "2026-05-28"
+  },
+  {
+   "nota_id": 13486,
+   "medio": "Del Mar Digital",
+   "url": "https://delmardigital.net/fallo-en-chubut-ordeno-a-fiat-a-pagar-mas-de-47-millones-por-incumplimientos-sistematicos-en-un-plan-de-ahorro/",
+   "titulo": "fallo en chubut ordeno a fiat a pagar mas de 47 millones por incumplimientos sistematicos en un plan de ahorro",
+   "fecha": "2026-05-26"
+  },
+  {
+   "nota_id": 13756,
+   "medio": "FM Tropical",
+   "url": "https://fmtropicalradio.com/2026/06/pablo-korn-fue-absuelto-en-el-juicio-por-negociaciones-incompatibles/",
+   "titulo": "pablo korn fue absuelto en el juicio por negociaciones incompatibles",
+   "fecha": "2026-06-17"
+  },
+  {
+   "nota_id": 13756,
+   "medio": "Del Mar Digital",
+   "url": "https://delmardigital.net/pablo-korn-fue-absuelto-en-el-juicio-por-negociaciones-incompatibles/",
+   "titulo": "pablo korn fue absuelto en el juicio por negociaciones incompatibles",
+   "fecha": "2026-06-17"
+  },
+  {
+   "nota_id": 14195,
+   "medio": "Del Mar Digital",
+   "url": "https://delmardigital.net/exitoso-balance-de-la-iv-mesa-federal-de-juicio-por-jurados-realizada-en-puerto-madryn/",
+   "titulo": "exitoso balance de la iv mesa federal de juicio por jurados realizada en puerto madryn",
+   "fecha": "2026-08-15"
+  },
+  {
+   "nota_id": 14195,
+   "medio": "Cholila Online",
+   "url": "https://cholilaonline.ar/2026/08/las-provincias-estan-a-la-vanguardia-positivo-balance-de-la-iv-mesa-federal-de-juicio-por-jurados-en-puerto-madryn.html",
+   "titulo": "las provincias estan a la vanguardia positivo balance de la iv mesa federal de juicio por jurados en puerto madryn",
+   "fecha": "2026-08-15"
+  },
+  {
+   "nota_id": 14545,
+   "medio": "Del Mar Digital",
+   "url": "https://delmardigital.net/condena-contra-peugeot-y-una-concesionaria-por-el-vuelco-de-un-auto-provocado-por-una-falla-de-fabrica/",
+   "titulo": "condena contra peugeot y una concesionaria por el vuelco de un auto provocado por una falla de fabrica",
+   "fecha": "2026-09-21"
+  },
+  {
+   "nota_id": 14545,
+   "medio": "Canal 12",
+   "url": "https://canal12web.com/chubut-condenaron-a-peugeot-y-una-concesionaria-por-el-vuelco-de-un-auto-por-una-falla-de-fabrica/",
+   "titulo": "chubut condenaron a peugeot y una concesionaria por el vuelco de un auto por una falla de fabrica",
+   "fecha": "2026-09-21"
+  },
+  {
+   "nota_id": 14925,
+   "medio": "Digital Chubut",
+   "url": "https://digitalchubut.com/esquel-la-justicia-sanciono-a-ford-y-plan-ovalo-con-una-multa-de-4-millones-por-las-subas-desmedidas-de-cuotas/",
+   "titulo": "esquel la justicia sanciono a ford y plan ovalo con una multa de 4 millones por las subas desmedidas de cuotas",
+   "fecha": "2026-10-27"
+  },
+  {
+   "nota_id": 14925,
+   "medio": "Chubut Hoy",
+   "url": "https://www.chubuthoy.com/2026/10/27/esquel-la-justicia-sanciono-a-plan-ovalo-y-ford-por-ocultar-informacion-de-un-plan-de-ahorro/",
+   "titulo": "esquel la justicia sanciono a plan ovalo y ford por ocultar informacion de un plan de ahorro",
+   "fecha": "2026-10-27"
+  },
+  {
+   "nota_id": 15097,
+   "medio": "El Comodorense",
+   "url": "https://www.elcomodorense.net/condenaron-a-mauro-pavei-a-cinco-anos-de-prision-por-el-asesinato-de-jorge-nieves/",
+   "titulo": "condenaron a mauro pavei a cinco anos de prision por el asesinato de jorge nieves",
+   "fecha": "2026-11-17"
+  },
+  {
+   "nota_id": 15097,
+   "medio": "Cholila Online",
+   "url": "https://cholilaonline.ar/2026/11/comodoro-condenaron-5-anos-prision-mauro-pavei-homicidio-jorge-david-nieves.html",
+   "titulo": "comodoro condenaron 5 anos prision mauro pavei homicidio jorge david nieves",
+   "fecha": "2026-11-17"
+  }
+ ]
+}

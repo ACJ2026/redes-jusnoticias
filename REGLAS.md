@@ -1,3 +1,7 @@
+> **Histórico (aviso del 01/12/2026).** Este archivo no se usa para trabajar. Las reglas vigentes están en `AGENTS.md` (igual a `CLAUDE.md`) y en `docs/REGLAS_IA.md`; el estado actual, en «Trabajo en curso» de `BITACORA.md`.
+> Ya no valen la regla 3 (hoy solo la actualización automática escribe datos en `main`), la descripción de carpetas (el tablero está en Cloudflare Pages y se actualiza cada 4 horas) ni los enlaces a tableros de Claude.
+> Siguen valiendo las reglas 1, 4, 5, 6 y 7 (la 1 y la 6 también están en `docs/REGLAS_IA.md`).
+
 # Reglas para trabajar en este tablero
 
 Este repo es **el único lugar** del código y los datos del Tablero de repercusión JusNoticias.

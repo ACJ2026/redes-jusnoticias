@@ -1,6 +1,8 @@
 # Instrucciones para Claude (mismo contenido que AGENTS.md)
 
-Este repositorio es el tablero de repercusión de Juschubut Noticias. Antes de cualquier cambio, leé `docs/REGLAS_IA.md`, `REGLAS.md` y la última entrada de `BITACORA.md`.
+Este repositorio es el tablero de repercusión de Juschubut Noticias (https://jusnoticias.pages.dev). Antes de cualquier cambio, leé este archivo, `docs/REGLAS_IA.md` y la sección «Trabajo en curso» al principio de `BITACORA.md`.
+
+`REGLAS.md` y `CONTINUIDAD_IA.md` son históricos: no se usan para trabajar (ver el aviso al principio de cada uno).
 
 Reglas obligatorias (detalle y errores ya cometidos en `docs/REGLAS_IA.md`):
 
@@ -18,6 +20,70 @@ Reglas obligatorias (detalle y errores ya cometidos en `docs/REGLAS_IA.md`):
 Comprobaciones antes de abrir un PR:
 - `python3 -m unittest discover -s tests -v`
 - Si cambia `templates/tablero.html`: `python3 scripts/armar_publico.py data/notas2.json data/rep2.json data/redes2.json data/canales.json data/medios.json publico/tablero_publico.html && cp publico/tablero_publico.html publico/index.html`
+
+## Esquema de trabajo (desde el 01/12/2026, pedido de Ignacio)
+
+En una frase: Claude escribe cada cambio con su prueba, Codex lo revisa por escrito en el PR si tiene cupo, nada se une sin pruebas en verde, y todo queda anotado en `BITACORA.md` para que cualquiera pueda retomarlo.
+
+### Etapa actual: congelado
+
+Mientras el tablero se estabiliza no se agregan funciones nuevas. Solo se corrigen fallas comprobadas, cada una con una prueba que la reproduce. Algo nuevo entra solo si Ignacio lo pide; se anota abajo, en «Excepciones autorizadas», con fecha.
+
+### Quién hace qué
+
+| Quién | Dónde | Qué hace | Qué no hace nunca |
+|---|---|---|---|
+| Ignacio | Chat «Tablero ·» con Claude; GitHub si quiere mirar | Pide, autoriza excepciones, decide los desacuerdos, da el «sí» | No tiene que escribir código ni comandos |
+| Claude | Sesión de Claude Code conectada a este repositorio | Escribe los cambios con sus pruebas, abre el PR, contesta a Codex, une el PR cuando todo pasa, actualiza la bitácora | No une sin pruebas en verde; no hace sin el «sí» lo que lo necesita |
+| Codex | Revisor automático de OpenAI en los PR de GitHub | Deja observaciones por escrito; vuelve a revisar con `@codex review` | No escribe en `main`; no aprueba solo |
+| GPT (relevo) | Chat de ChatGPT de Ignacio | Si Claude no tiene crédito, retoma desde «Trabajo en curso» con estas mismas reglas | No sabe nada que no esté escrito en el repositorio |
+
+### Circuito de cada cambio
+
+1. Rama + PR, con la prueba de la falla o del cambio.
+2. Comprobaciones en verde: `validar`, `pruebas-historial` (incluyen la muestra de control) y Cloudflare Pages.
+3. **Revisión de Codex, si tiene cupo.** Si Codex contesta que se quedó sin cupo («usage limits») o la revisión falla, alcanza con las comprobaciones en verde: se deja escrito en el PR y en la bitácora que se unió sin revisión de Codex. Si Codex revisa, sus observaciones se atienden antes de unir.
+4. Unir y anotar en `BITACORA.md` (qué, por qué, PR, resultado) y actualizar «Trabajo en curso».
+
+### Desacuerdos con Codex
+
+Claude verifica cada observación. Si es correcta, la corrige con una prueba y pide `@codex review`. Si no lo es, contesta en el PR con la evidencia, y esa parte no se une hasta que decida Ignacio. Ante la duda, gana la opción más segura.
+
+### Qué necesita el «sí» de Ignacio
+
+- Cambiar qué se cuenta, cómo se detecta una publicación o lo que muestra el tablero (incluye la regla 5).
+- Mandar algo afuera o publicarlo en otro lugar que no sea el tablero.
+- Tocar secretos o permisos (Cloudflare, Google, Meta).
+
+Los arreglos de fallas que no cambian lo que se ve ni lo que se cuenta los une Claude, con las comprobaciones en verde.
+
+### Excepciones autorizadas
+
+- **Siempre:** la actualización automática (`actualizar.yml`) y la reconstrucción del HTML público (`reconstruir-publico.yml`) escriben directo en `main`. Es lo único que entra a `main` sin PR.
+- **Siempre:** las confirmaciones y descartes que hace Ignacio con los botones del tablero.
+
+### Definición de «Listo»
+
+El tablero está listo cuando se cumplen las tres cosas:
+
+1. La **muestra de control** (`tests/muestra_control.json`, prueba `tests/test_muestra_control.py`) está en verde en cada PR: 10 notas reales con 2 publicaciones confirmadas cada una, que el tablero tiene que seguir encontrando sin asignarlas a otra nota.
+2. **30 días seguidos** de actualizaciones automáticas sin fallas, con la fecha al día en `data/actualizado.txt`. Se cuentan desde el 01/12/2026, en la pestaña Actions.
+3. **Visitas** responde con datos de Google durante ese período.
+
+Si una falla corta la racha, se anota en la bitácora y los 30 días vuelven a empezar.
+
+### Memoria compartida
+
+Ningún asistente recuerda conversaciones anteriores. La memoria está en el repositorio:
+
+| Archivo | Qué guarda | Quién lo actualiza |
+|---|---|---|
+| `CLAUDE.md` / `AGENTS.md` | Qué es el proyecto, reglas, etapa, roles, excepciones, «Listo» (mismo texto en los dos) | Claude, con autorización de Ignacio |
+| `BITACORA.md` | Arriba, «Trabajo en curso»; abajo, cada cambio con fecha y evidencia | Claude (o GPT de relevo), al terminar cada tarea |
+| `docs/REGLAS_IA.md` | Reglas con detalle y errores ya cometidos | Claude, cuando se agrega una regla |
+| `docs/MANUAL_TABLERO.md` | Cómo se lee el tablero y qué mide cada fuente | Claude, cuando se comprueba algo |
+
+**Relevo:** si Claude se queda sin crédito, GPT lee «Trabajo en curso» y sigue desde ahí. Al volver, Claude lee lo que hizo GPT antes de seguir. Por eso la bitácora se actualiza siempre, aunque la tarea sea chica.
 
 ## Orden de chats (regla de Ignacio, 04/11/2026)
 

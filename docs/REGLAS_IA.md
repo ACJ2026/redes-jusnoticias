@@ -1,6 +1,6 @@
 # Reglas para las IAs que trabajan en el tablero (Claude y GPT/Codex)
 
-Leer este archivo, `REGLAS.md` y la última entrada de `BITACORA.md` **antes de hacer cualquier cambio**.
+Leer `AGENTS.md`, este archivo y la sección «Trabajo en curso» de `BITACORA.md` **antes de hacer cualquier cambio**. El esquema de trabajo (roles, revisión de Codex, «Listo») está en `AGENTS.md`.
 
 ## Reglas
 
@@ -11,7 +11,7 @@ Leer este archivo, `REGLAS.md` y la última entrada de `BITACORA.md` **antes de 
 5. **Consultar con Ignacio antes de cambiar qué se cuenta o cómo se detecta** una publicación (incluye qué métodos cuentan como verificados y los umbrales de coincidencia).
 6. **Leer el motivo real del error antes de corregir.** No declarar nada resuelto sin una corrida terminada con éxito y la fecha nueva en `data/actualizado.txt`.
 7. **Coordinar:** revisar los PR abiertos y los últimos cambios de `main` antes de empezar, y anotar cada cambio en `BITACORA.md` (qué, por qué, PR y resultado).
-8. **No borrar filas de datos históricos** ni inventar resultados (ver `REGLAS.md`).
+8. **No borrar filas de datos históricos** ni inventar resultados. Las filas halladas por otro método (buscador, Google Noticias) se conservan aunque una corrida nueva no las vuelva a encontrar.
 9. **Toda difusión de una nota de JusNoticias cuenta**, sea copia textual, versión propia del medio o copia de otro medio (por ejemplo, Examedia que replica a El Chubut). Lo que importa es que la noticia es de JusNoticias (decisión de Ignacio, 27/10/2026).
 10. **Mejoras de detección hacia adelante.** Se aplican a las notas nuevas; no se completan notas anteriores salvo pedido expreso de Ignacio (27/10/2026).
 
