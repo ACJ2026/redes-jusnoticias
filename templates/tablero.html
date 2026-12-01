@@ -91,8 +91,9 @@ th button{all:unset;cursor:pointer}th button:focus-visible{outline:2px solid var
 td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
 td.num{text-align:right;font-variant-numeric:tabular-nums}
 .zero{color:var(--bad);font-weight:600}
-.envio-btn{font:inherit;font-size:.85em;padding:2px 8px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit;cursor:pointer;white-space:nowrap}
-.envio-btn.no-enviada{color:var(--bad);border-color:currentColor}
+.envio-btn{font:inherit;font-size:.85em;font-weight:600;padding:3px 10px;border:1px solid var(--accent);border-radius:6px;background:var(--accent);color:var(--panel);cursor:pointer;white-space:nowrap}
+.envio-btn.no-enviada{background:transparent;color:var(--bad);border-color:currentColor}
+.envio-fijo{color:var(--accent);font-weight:600;white-space:nowrap}
 .dim{color:var(--muted)}
 #t-notas tbody tr{cursor:pointer}
 #b-medios .bar-row,#b-top .bar-row,#b-origen .bar-row,#b-cadena .bar-row,#b-top5m .bar-row,#b-top5n .bar-row,#b-territorio .bar-row{cursor:pointer}
@@ -469,6 +470,7 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
       </div>
       <p class="note" id="cuenta-notas"></p>
       <p class="note">Tocá una nota para ver las publicaciones confirmadas y los casos pendientes de decisión.</p>
+      <p class="note">«¿Se mandó a medios?»: en <b style="color:var(--accent)">azul</b>, se mandó y cuenta en el porcentaje; en <b style="color:var(--bad)">rojo</b>, no se mandó y queda afuera. Tocá el botón para cambiarlo (pide la clave de revisión).</p>
       <div class="tbox">
         <table id="t-notas"><thead><tr>
           <th><button data-k="fecha">Fecha</button></th><th><button data-k="titulo">Nota</button></th><th><button data-k="tipo">Tipo</button></th>
@@ -1181,11 +1183,11 @@ footer.wrap{display:block;position:relative;clear:both;flex:none;margin:24px aut
   };
   // «¿Se mandó a medios?»: una nota con medios se mandó; en las demás, el botón cambia la marca (pide la clave).
   const botonEnvio = r => {
-    if (r.n_medios > 0) { const s = document.createElement('span'); s.textContent = 'Sí'; return s; }
+    if (r.n_medios > 0) { const s = document.createElement('span'); s.className = 'envio-fijo'; s.textContent = '✓ Se mandó'; s.title = 'Salió en al menos un medio: siempre cuenta en el porcentaje.'; return s; }
     const fuera = fueraDeMedios(r.id);
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'envio-btn' + (fuera ? ' no-enviada' : '');
-    b.textContent = fuera ? 'No (fuera del %)' : 'Sí';
+    b.textContent = fuera ? '✗ No se mandó' : '✓ Se mandó';
     b.title = fuera ? 'No se mandó a medios: no cuenta en el porcentaje. Tocá para marcarla como mandada.' : 'Se mandó a medios: cuenta en el porcentaje. Tocá si no se mandó.';
     b.addEventListener('click', e => { e.stopPropagation(); cambiarEnvio(r.id, fuera, b); });
     return b;
