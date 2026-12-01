@@ -4629,7 +4629,7 @@
     "fecha": "2026-11-27",
     "texto": "⚖️💜 Banfi participó de un",
     "nota_id": null,
-    "me_gusta": 54,
+    "me_gusta": 56,
     "comentarios": 0,
     "compartidos": null,
     "vistas": null,
@@ -4722,5 +4722,19 @@
     "propia": "Sí",
     "key": "fb-116101835114568_1809111977881056",
     "url": "https://www.facebook.com/1769483335177254/posts/1809111977881056"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-01",
+    "texto": "⚖️ Chubut participó del 15",
+    "nota_id": null,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1810491981076389",
+    "url": "https://www.facebook.com/1769483335177254/posts/1810491981076389"
   }
 ]
