@@ -9,7 +9,7 @@
 **Última actualización:** 01/12/2026 (Claude).
 
 - **Etapa:** congelado desde el 01/12/2026. Solo arreglos de fallas comprobadas, cada uno con su prueba. Algo nuevo solo si lo pide Ignacio.
-- **En curso:** PR «Notas no enviadas a medios fuera del porcentaje» (rama `claude/no-enviadas`), excepción al congelamiento pedida por Ignacio el 01/12. El esquema de trabajo quedó unido con el PR #179.
+- **En curso:** nada. El 01/12 se unieron el esquema de trabajo (PR #179) y las notas no enviadas a medios fuera del porcentaje (PR #180, excepción pedida por Ignacio).
 - **Racha para «Listo»:** se cuenta desde el 01/12/2026. Necesita 30 días seguidos de actualizaciones sin fallas y Visitas con datos.
 - **Codex:** está conectado al repositorio. En los PR #174, #175 y #178 no tenía cupo; en el #179 sí revisó. Si no tiene cupo, alcanza con las comprobaciones en verde y se anota.
 - **Pendiente de Ignacio:**
@@ -1403,3 +1403,4 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Pruebas:** `tests/test_no_enviadas.py` ejecuta la regla con datos inventados: una marcada y sin medios queda afuera; con un medio, nunca; el botón manda sobre la lista en los dos sentidos. También prueba la validación de la API y que guardar pida la clave. Se ajustaron `test_x_manual.py` y `test_tablero_publico.py` a la carga nueva. Total: 248 OK.
 - **Probado en el navegador** en 1280 y 375 px, sin errores y sin desbordes. El botón no se pudo probar guardando de verdad: necesita la base de Cloudflare y la clave.
 - **Codex (PR #180):** observó que el resumen llamaba «Notas publicadas» a la cifra de las mandadas a medios. Es correcto: se cambió la etiqueta a «Notas mandadas a medios» y se sumó la prueba.
+- **Resultado:** PR #180. `validar`, `pruebas-historial` y Cloudflare Pages en verde; en la segunda vuelta (commit `0e03a0d`) Codex no encontró nada. Pendiente: que Ignacio pruebe guardar con el botón (necesita la clave).
