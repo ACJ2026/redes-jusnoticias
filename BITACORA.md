@@ -1403,7 +1403,7 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Pruebas:** `tests/test_no_enviadas.py` ejecuta la regla con datos inventados: una marcada y sin medios queda afuera; con un medio, nunca; el botón manda sobre la lista en los dos sentidos. También prueba la validación de la API y que guardar pida la clave. Se ajustaron `test_x_manual.py` y `test_tablero_publico.py` a la carga nueva. Total: 248 OK.
 - **Probado en el navegador** en 1280 y 375 px, sin errores y sin desbordes. El botón no se pudo probar guardando de verdad: necesita la base de Cloudflare y la clave.
 - **Codex (PR #180):** observó que el resumen llamaba «Notas publicadas» a la cifra de las mandadas a medios. Es correcto: se cambió la etiqueta a «Notas mandadas a medios» y se sumó la prueba.
-- **Resultado:** PR #180. `validar`, `pruebas-historial` y Cloudflare Pages en verde; en la segunda vuelta (commit `0e03a0d`) Codex no encontró nada. Pendiente: que Ignacio pruebe guardar con el botón (necesita la clave).
+- **Resultado:** PR #180. `validar`, `pruebas-historial` y Cloudflare Pages en verde; en la segunda vuelta (commit `0e03a0d`) Codex no encontró nada. Ignacio probó guardar con el botón el 01/12 y funcionó.
 
 ## 2026-12-01 — «¿Se mandó a medios?» más claro (Claude, pedido de Ignacio)
 
@@ -1423,4 +1423,10 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Codex (PR #182):** observó que `docs/CLOUDFLARE_PAGES.md` seguía diciendo que la clave dura solo la sesión del navegador, y que en una compu compartida el siguiente usuario la hereda. Es correcto: se actualizó el paso 6 con cómo borrarla.
 - **Codex (PR #182, segunda vuelta):** observó que, por estar congelado el tablero, el pedido tenía que figurar en «Excepciones autorizadas» de `AGENTS.md`. Es correcto: se agregó, junto con los colores del PR #181.
 - **Pruebas:** una nueva en `tests/test_no_enviadas.py`; todas OK.
+
+## 2026-12-01 — Clave de revisión cambiada en Cloudflare (Ignacio)
+
+- **Qué:** Ignacio cambió el secreto `REVISIONES_CLAVE` en Cloudflare Pages (Producción) y se volvió a publicar el sitio (implementación `b04fab76`, 11:58). El valor no se anota acá: está solo en Cloudflare.
+- **Prueba:** Ignacio guardó un cambio con el botón «¿Se mandó a medios?» y funcionó. Es la primera prueba de punta a punta del botón (PR #180).
+- **Pendiente:** borrar `GEMINI_API_KEY` en Cloudflare, que ya no se usa.
 
