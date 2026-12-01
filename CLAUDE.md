@@ -62,6 +62,7 @@ Los arreglos de fallas que no cambian lo que se ve ni lo que se cuenta los une C
 - **Siempre:** la actualización automática (`actualizar.yml`) y la reconstrucción del HTML público (`reconstruir-publico.yml`) escriben directo en `main`. Es lo único que entra a `main` sin PR.
 - **Siempre:** las confirmaciones y descartes que hace Ignacio con los botones del tablero.
 - **01/12/2026 — Notas no enviadas a medios fuera del porcentaje** (pedido y «sí» de Ignacio). Lista de entrada en `data/no_enviadas.json`; botón «¿Se mandó a medios?» en la tabla de Notas (`functions/api/envios.js`). Una nota con al menos un medio nunca queda afuera. Botón en azul (se mandó) y rojo (no se mandó), PR #181.
+- **01/12/2026 — Notas de la categoría «Documentos» de WordPress fuera del porcentaje** (dato de Ignacio: no se mandan ni se van a mandar a medios). `scripts/actualizar.py` guarda `documentos: true` en cada nota de esa categoría (id 417) y el tablero la deja afuera sola; el botón puede cambiarla. Una nota con al menos un medio sigue contando.
 - **01/12/2026 — La clave de los botones se recuerda en cada dispositivo** (pedido de Ignacio, PR #182). Va en `localStorage`; si da «clave incorrecta» se borra y se vuelve a pedir. Cómo borrarla en una compu compartida: `docs/CLOUDFLARE_PAGES.md`, paso 6.
 
 ### Definición de «Listo»

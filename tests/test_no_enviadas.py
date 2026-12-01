@@ -23,13 +23,13 @@ def api(expr):
     return json.loads(salida.stdout)
 
 
-def fuera(no_enviadas, repercusion, manual, ids):
+def fuera(no_enviadas, repercusion, manual, ids, notas=()):
     """Ejecuta la regla del tablero (fueraDeMedios) con datos inventados."""
     inicio = PLANTILLA.index("  const NO_ENVIADAS = ")
     fin = PLANTILLA.index("  async function cargarEnvios()")
     regla = PLANTILLA[inicio:fin]
     codigo = (
-        "const D = " + json.dumps({"no_enviadas": no_enviadas, "repercusion": repercusion}) + ";\n"
+        "const D = " + json.dumps({"no_enviadas": no_enviadas, "repercusion": repercusion, "notas": list(notas)}) + ";\n"
         + regla
         + "for (const [id, enviada] of " + json.dumps(manual) + ") envioManual.set(id, enviada);\n"
         + "console.log(JSON.stringify(" + json.dumps(ids) + ".map(fueraDeMedios)));"
@@ -54,6 +54,23 @@ class NoEnviadasTest(unittest.TestCase):
     def test_el_boton_manda_sobre_la_lista(self):
         # Destildada: se mandó, cuenta. Marcada a mano una que no estaba en la lista: queda afuera.
         self.assertEqual(fuera([{"nota_id": 1}], [], [[1, True], [5, False]], [1, 5]), [False, True])
+
+    def test_documentos_queda_afuera_salvo_que_haya_salido_en_un_medio(self):
+        # Categoría «Documentos» de WordPress (dato de Ignacio, 01/12/2026).
+        notas = [{"id": 7, "documentos": True}, {"id": 2, "documentos": True}, {"id": 8}]
+        self.assertEqual(fuera([], CON_MEDIO, [], [7, 2, 8], notas), [True, False, False])
+        # El botón también manda sobre «Documentos».
+        self.assertEqual(fuera([], [], [[7, True]], [7], notas), [False])
+
+    def test_actualizar_marca_las_notas_de_documentos(self):
+        fuente = (ROOT / "scripts/actualizar.py").read_text(encoding="utf-8")
+        self.assertIn("&_fields=id,date,title,content,categories'", fuente)
+        ns = {}
+        exec(fuente[fuente.index("CATEGORIA_DOCUMENTOS = "):fuente.index("JN, notas = [], []")], ns)
+        self.assertTrue(ns["es_documento"]([2, 417]))
+        self.assertFalse(ns["es_documento"]([2, 69]))
+        self.assertFalse(ns["es_documento"](None))
+        self.assertIn("if es_documento(x.get('categories')): nota['documentos'] = True", fuente)
 
     def test_cambio_valido(self):
         self.assertEqual(api("m.leerCambio({nota_id: '15002', enviada: true})"), {"nota_id": 15002, "enviada": True})
