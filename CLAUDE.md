@@ -61,6 +61,7 @@ Los arreglos de fallas que no cambian lo que se ve ni lo que se cuenta los une C
 
 - **Siempre:** la actualización automática (`actualizar.yml`) y la reconstrucción del HTML público (`reconstruir-publico.yml`) escriben directo en `main`. Es lo único que entra a `main` sin PR.
 - **Siempre:** las confirmaciones y descartes que hace Ignacio con los botones del tablero.
+- **01/12/2026 — Notas no enviadas a medios fuera del porcentaje** (pedido y «sí» de Ignacio). Lista de entrada en `data/no_enviadas.json`; botón «¿Se mandó a medios?» en la tabla de Notas (`functions/api/envios.js`). Una nota con al menos un medio nunca queda afuera.
 
 ### Definición de «Listo»
 

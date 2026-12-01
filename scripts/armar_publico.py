@@ -42,6 +42,11 @@ try:
     d["seguidores_historial"] = L(ROOT / "data" / "seguidores_historial.json")
 except OSError:
     d["seguidores_historial"] = []
+# Notas que no se mandaron a medios (opcional): quedan fuera del porcentaje de repercusión.
+try:
+    d["no_enviadas"] = L(ROOT / "data" / "no_enviadas.json").get("notas", [])
+except OSError:
+    d["no_enviadas"] = []
 js = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 # Versión de los archivos de código: cambia cuando cambian, así el navegador no usa una copia vieja.
 import hashlib

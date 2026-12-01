@@ -43,6 +43,8 @@ jobs:
         run: node --check --input-type=module < functions/api/compartidos.js
       - name: Comprobar sintaxis de la API de revisiones
         run: node --check --input-type=module < functions/api/revisiones.js
+      - name: Comprobar sintaxis de la API de envíos a medios
+        run: node --check --input-type=module < functions/api/envios.js
       - name: Comprobar sintaxis de la API de Google
         run: node --check --input-type=module < functions/api/google-metrics.js
       - name: Comprobar sintaxis de la API de redes

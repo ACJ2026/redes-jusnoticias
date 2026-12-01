@@ -71,7 +71,8 @@
   // Cifras del rango de fechas [a, b] con el filtro activo. Sin filtro coinciden con calc().
   const cifras = (a, b) => {
     const enP = f => Boolean(f) && f >= a && f <= b;
-    const ns0 = notas.filter(n => enP(n.fecha));
+    // Las notas que no se mandaron a medios no cuentan (mismo criterio que calc(), 01/12/2026).
+    const ns0 = notas.filter(n => enP(n.fecha) && !(T.fueraDeMedios && T.fueraDeMedios(n.id)));
     const filas = filasTodas.filter(r => enP(r.fecha) && aplicaFiltro(r));
     let ns = ns0;
     if (filtro && ['medio', 'ciudad', 'region'].includes(filtro.tipo)) { const ids = new Set(filas.map(r => Number(r.nota_id))); ns = ns0.filter(n => ids.has(Number(n.id))); }
@@ -406,7 +407,7 @@
     const pub = act.publicaciones, med = act.medios;
     takeFiltrado = `Con el filtro ${ETIQUETA_FILTRO[filtro.tipo].toLowerCase()} «${filtro.etiqueta}»: ` + (filtro.tipo === 'red'
       ? (typeof act.interacciones === 'number' ? `${fmt(act.posts.length)} publicaciones propias con ${fmt(act.interacciones)} interacciones registradas.` : `${fmt(act.posts.length)} publicaciones propias, sin dato de interacciones.`)
-      : `${fmt(pub)} ${pub === 1 ? 'publicación' : 'publicaciones'} en ${fmt(med)} ${med === 1 ? 'medio' : 'medios'}, sobre ${fmt(act.notas)} ${act.notas === 1 ? 'nota' : 'notas'} del período.`);
+      : `${fmt(pub)} ${pub === 1 ? 'publicación' : 'publicaciones'} en ${fmt(med)} ${med === 1 ? 'medio' : 'medios'}, sobre ${fmt(act.notas)} ${act.notas === 1 ? 'nota mandada' : 'notas mandadas'} a medios en el período.`);
     take.textContent = takeFiltrado;
   };
 

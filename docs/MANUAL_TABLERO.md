@@ -104,3 +104,11 @@ En pantallas pequeñas, cada nota se muestra como una ficha con el título y sus
 ## Lectura móvil de todas las secciones
 
 La adaptación a celular se aplica a todas las tablas del tablero, no solo a la lista de notas. En pantallas pequeñas, las filas de las tablas se presentan como fichas con el nombre de cada dato; en escritorio se conserva la tabla completa. Las tablas que se actualizan dinámicamente también reciben sus etiquetas. Revisar ambas vistas al cambiar el diseño.
+
+## Notas que no se mandan a medios (desde el 01/12/2026)
+
+El porcentaje de notas con repercusión se calcula solo sobre las notas **mandadas a medios**. Las que no se mandan (informes por área, avisos de feria, resoluciones, cursos, etc.) quedan afuera, para no bajar el número con notas que nunca fueron para medios. Una nota que se mandó y nadie levantó sigue contando.
+
+- Hay una lista de entrada en `data/no_enviadas.json`.
+- En la tabla de Notas, la columna «¿Se mandó a medios?» muestra «No (fuera del %)» o «Sí». Tocando el botón, con la clave de revisión, se cambia.
+- Una nota con al menos un medio siempre cuenta.
