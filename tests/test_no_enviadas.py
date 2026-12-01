@@ -71,6 +71,9 @@ class NoEnviadasTest(unittest.TestCase):
         self.assertIn("notasPublicadas: nsTodas.length", PLANTILLA)
         self.assertIn("cargarEnvios()]).then(", PLANTILLA)
         self.assertIn("T.fueraDeMedios(n.id)", RESUMEN)
+        # El resumen nombra la serie como lo que cuenta: las mandadas, no todas las publicadas (Codex, PR #180).
+        self.assertIn("nombre: 'Notas mandadas a medios'", RESUMEN)
+        self.assertNotIn("nombre: 'Notas publicadas'", RESUMEN)
         self.assertIn("'Notas mandadas a medios'", REPORTE)
 
     def test_lista_de_entrada_bien_formada(self):

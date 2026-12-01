@@ -135,7 +135,7 @@
   raiz.replaceChildren(kpisCaja, compCaja, grafCaja, avisoCaja, grilla);
 
   const KPIS = [
-    { k: 'notas', nombre: 'Notas publicadas' },
+    { k: 'notas', nombre: 'Notas mandadas a medios' },
     { k: 'pct', nombre: '% con repercusión', suf: '%' },
     { k: 'publicaciones', nombre: 'Publicaciones en medios' },
     { k: 'medios', nombre: 'Medios distintos' },
@@ -199,7 +199,7 @@
   const pintarGrafico = act => {
     const m = KPIS.find(x => x.k === metrica);
     grafCaja.replaceChildren(el('h2', 'pl-card-titulo', m.nombre + ' por día'));
-    const nota = { publicaciones: 'Por fecha de la nota de JusNoticias.', medios: 'Medios distintos por fecha de la nota.', pct: 'Notas de cada día que salieron en al menos un medio.', notas: 'Notas publicadas cada día.', interacciones: 'Reacciones, comentarios y compartidos de las publicaciones propias registradas, por fecha de publicación.' }[metrica];
+    const nota = { publicaciones: 'Por fecha de la nota de JusNoticias.', medios: 'Medios distintos por fecha de la nota.', pct: 'Notas de cada día que salieron en al menos un medio.', notas: 'Notas mandadas a medios cada día (las que no se mandaron no cuentan).', interacciones: 'Reacciones, comentarios y compartidos de las publicaciones propias registradas, por fecha de publicación.' }[metrica];
     if (metrica === 'visitas') {
       const texto = filtro ? 'Las visitas no se filtran por ' + ETIQUETA_FILTRO[filtro.tipo].toLowerCase() + '.'
         : visitas.estado === 'cargando' ? 'Consultando Google Analytics…'

@@ -1402,3 +1402,4 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Efecto con los datos del 01/12:** en todo el período, 321 notas publicadas y 258 mandadas. El porcentaje pasa del 67 % al 83 %. En noviembre queda 1 afuera (91 %).
 - **Pruebas:** `tests/test_no_enviadas.py` ejecuta la regla con datos inventados: una marcada y sin medios queda afuera; con un medio, nunca; el botón manda sobre la lista en los dos sentidos. También prueba la validación de la API y que guardar pida la clave. Se ajustaron `test_x_manual.py` y `test_tablero_publico.py` a la carga nueva. Total: 248 OK.
 - **Probado en el navegador** en 1280 y 375 px, sin errores y sin desbordes. El botón no se pudo probar guardando de verdad: necesita la base de Cloudflare y la clave.
+- **Codex (PR #180):** observó que el resumen llamaba «Notas publicadas» a la cifra de las mandadas a medios. Es correcto: se cambió la etiqueta a «Notas mandadas a medios» y se sumó la prueba.
