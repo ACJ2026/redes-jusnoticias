@@ -1421,5 +1421,6 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Clave:** Ignacio pidió cambiarla. Se cambia en Cloudflare (`REVISIONES_CLAVE`); no está ni va en el repositorio.
 - **Se decidió no sacarla:** el tablero es público y sin clave cualquiera podría cambiar el porcentaje.
 - **Codex (PR #182):** observó que `docs/CLOUDFLARE_PAGES.md` seguía diciendo que la clave dura solo la sesión del navegador, y que en una compu compartida el siguiente usuario la hereda. Es correcto: se actualizó el paso 6 con cómo borrarla.
+- **Codex (PR #182, segunda vuelta):** observó que, por estar congelado el tablero, el pedido tenía que figurar en «Excepciones autorizadas» de `AGENTS.md`. Es correcto: se agregó, junto con los colores del PR #181.
 - **Pruebas:** una nueva en `tests/test_no_enviadas.py`; todas OK.
 
