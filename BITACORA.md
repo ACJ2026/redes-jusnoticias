@@ -9,7 +9,7 @@
 **Última actualización:** 01/12/2026 (Claude).
 
 - **Etapa:** congelado desde el 01/12/2026. Solo arreglos de fallas comprobadas, cada uno con su prueba. Algo nuevo solo si lo pide Ignacio.
-- **En curso:** nada. El 01/12 se unieron el esquema de trabajo (PR #179) y las notas no enviadas a medios fuera del porcentaje (PR #180, excepción pedida por Ignacio).
+- **En curso:** PR «Lo que excluyó el verificador no vuelve a contar» (rama `claude/respetar-exclusiones`), con el «sí» de Ignacio del 02/12. Antes, el 01/12, se unieron el esquema de trabajo (PR #179), las notas no enviadas a medios (PR #180) y las de «Documentos» (PR #185).
 - **Racha para «Listo»:** se cuenta desde el 01/12/2026. Necesita 30 días seguidos de actualizaciones sin fallas y Visitas con datos.
 - **Codex:** está conectado al repositorio. En los PR #174, #175 y #178 no tenía cupo; en el #179 sí revisó. Si no tiene cupo, alcanza con las comprobaciones en verde y se anota.
 - **Pendiente de Ignacio:**
@@ -1442,4 +1442,35 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
   - Entran 2 nuevas sin medios: «Repositorio de Contenidos Institucional» (08/10) y «Juzgados Laborales de Madryn se sumaron al Octubre Rosa» (16/10).
   - Otras 5 tienen medios y siguen contando (regla 9: toda difusión cuenta). Son el Informe Anual de la OM-OVG, el Informe Anual de la Presidencia, la ley de la Cámara, la diplomatura en criminología y la despedida en los ETIs de Trelew.
 - **Pruebas:** dos nuevas en `tests/test_no_enviadas.py`, una para la regla del tablero con «Documentos» y otra para la marca en `actualizar.py`. Todas OK.
+
+## 2026-12-02 — Lo que excluyó el verificador no vuelve a contar (Claude, «sí» de Ignacio)
+
+- **Falla:**
+  - `scripts/verificar_publicaciones.py` lee cada candidata y, si no es la misma nota, la deja en «Baja» con «Excluida del conteo».
+  - En la corrida siguiente, el recolector vuelve a encontrar el mismo enlace como coincidencia por tema o por título, con confianza «Media».
+  - Al juntar las dos filas (`_fusionar`, en `scripts/historial.py`), quedaba la confianza «Media» de la fila nueva, y la publicación volvía a contar.
+  - El verificador no la vuelve a leer porque ya figura como revisada.
+- **Efecto con los datos del 02/12:** 203 publicaciones excluidas contaban. Ejemplos: Sitio Andino sobre Alperovich y un artículo sobre el Día del Geólogo asignado a un curso.
+- **Arreglo:**
+  - `respetar_exclusion` deja en «Baja» toda fila con «Excluida del conteo», salvo que tenga una confirmación real: verificación de texto, revisión manual o confirmación con el botón.
+  - Se aplica al juntar filas y, en `scripts/actualizar.py`, a todas antes de las revisiones manuales.
+  - No se borra ninguna fila.
+- **Cifras simuladas sobre los datos del 02/12:**
+
+  | | Antes | Ahora |
+  |---|---|---|
+  | Todo el período | 88 % | 84 % |
+  | Noviembre | 94 % | 91 % |
+  | Publicaciones | 1.553 | 1.351 |
+  | Medios | 207 | 189 |
+
+  Se ve en el tablero después de la primera actualización automática, que dispara el mismo cambio de `actualizar.py`.
+- **Para revisar:**
+  - Unas 40 de las 203 repiten en la dirección web el título de la nota y pueden ser buenas. Por ejemplo, El Comodorense sobre Mariel Suárez y Comodoro 24 sobre el fallo Peugeot.
+  - Se recuperan con `data/revision_manual.json` («confirmar»), porque el detalle de la nota no muestra las excluidas.
+  - No se confirmaron a ojo.
+- **Pruebas:**
+  - `tests/test_respetar_exclusiones.py`, con filas inventadas: una coincidencia más débil no revive una exclusión; las filas ya guardadas se corrigen sin borrarse; una confirmación real manda; el orden en `actualizar.py` es el correcto.
+  - Falla sin el arreglo y pasa con él. Todas OK.
+- **Errores ya cometidos:** se sumó la fila 12 a `docs/REGLAS_IA.md`.
 

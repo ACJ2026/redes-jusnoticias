@@ -30,3 +30,4 @@ Leer `AGENTS.md`, este archivo y la sección «Trabajo en curso» de `BITACORA.m
 | 9 | `metodoVerificado` no incluía "Confirmada manualmente" (#120) | Lo confirmado con el botón Confirmar dejó de contar | #126 |
 | 10 | Cambios de conteo sin consultar: 49 publicaciones de buscador dejaron de contarse (#120) y criterio de "misma nota" más estricto (#122) | Cambian las cifras del tablero | Pendiente de decisión de Ignacio |
 | 11 | PR #88 contradice el criterio decidido (número principal = total de medios) | Confusión sobre qué se muestra | Cerrar o actualizar #88; revisar #94, #104, #117, #123 y #124 |
+| 12 | Al juntar filas repetidas, una coincidencia más débil del mismo enlace dejaba «Media» a una publicación que el verificador había excluido (hallado el 01/12/2026) | 203 publicaciones que no eran de la nota contaban: 88 % en vez de 84 % | `respetar_exclusion` en `scripts/historial.py`: lo excluido solo vuelve a contar con una confirmación real |
