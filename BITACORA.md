@@ -1473,4 +1473,5 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
   - `tests/test_respetar_exclusiones.py`, con filas inventadas: una coincidencia más débil no revive una exclusión; las filas ya guardadas se corrigen sin borrarse; una confirmación real manda; el orden en `actualizar.py` es el correcto.
   - Falla sin el arreglo y pasa con él. Todas OK.
 - **Errores ya cometidos:** se sumó la fila 12 a `docs/REGLAS_IA.md`.
+- **Codex:** no revisó este PR (#186) porque contestó que no tenía cupo («usage limits»). Según `AGENTS.md`, se une con las comprobaciones en verde.
 
