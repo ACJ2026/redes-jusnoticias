@@ -941,7 +941,7 @@ if os.environ.get('DIAG_TEXTO'):
 
 
 # ---------- Conservación del historial: una revisión nueva no borra hallazgos anteriores ----------
-from historial import conservar_historial, conservar_notas, deduplicar_publicaciones, marcar_secundarias, clave_publicacion, aplicar_revision_manual
+from historial import conservar_historial, conservar_notas, deduplicar_publicaciones, marcar_secundarias, clave_publicacion, aplicar_revision_manual, respetar_exclusiones
 # Las notas que la API dejó de devolver (p. ej., convocatorias despublicadas) siguen en el
 # historial, y con ellas sus publicaciones. El archivo de notas anterior está junto a PREV.
 NOTAS_PREV = os.path.join(os.path.dirname(PREV), 'notas2.json') if PREV else None
@@ -1022,6 +1022,8 @@ confirmadas_previas = set()
 if PREV and os.path.exists(PREV):
     confirmadas_previas = {clave_publicacion(r) for r in json.load(open(PREV, encoding='utf8')) if r.get('confianza') != 'Baja'}
 rep = marcar_secundarias(rep, confirmadas_previas)
+# Lo que el verificador excluyó no vuelve a contar (falla hallada el 01/12/2026, «sí» de Ignacio).
+print('Exclusiones del verificador respetadas:', respetar_exclusiones(rep))
 # Decisiones del equipo sobre «por revisar»: mandan sobre la detección automática.
 REVISION_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'revision_manual.json')
 if os.path.exists(REVISION_PATH):

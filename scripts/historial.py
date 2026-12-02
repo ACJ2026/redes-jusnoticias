@@ -52,6 +52,37 @@ def clave_publicacion(fila):
     return (fila.get("nota_id"), fila.get("medio"), normalizar_url(url) if es_enlace_directo(url) else "")
 
 
+# Una exclusión del verificador («Excluida del conteo») no se pierde al juntar la fila con otra
+# coincidencia más débil del mismo enlace. Falla hallada el 01/12/2026: 204 publicaciones que el
+# verificador había excluido volvían a contar porque la fusión dejaba la confianza «Media».
+# Solo una confirmación real (verificación de texto o revisión manual) la vuelve a contar.
+CONFIRMACIONES = (
+    "Verificada automáticamente", "Revisión completa (confirmado por texto)",
+    "Revisión de texto (coinciden los datos)", "Verificación manual de URL aportada",
+    "Revisión manual", "Confirmada manualmente", "confirmado en revisión manual",
+)
+
+
+def respetar_exclusion(fila):
+    """Baja a «Baja» una fila excluida por el verificador sin confirmación real. Devuelve si cambió."""
+    partes = [p.strip() for p in (fila.get("metodo") or "").split(" + ")]
+    if not any(p.startswith("Excluida del conteo") for p in partes):
+        return False
+    if (fila.get("revision_manual") or {}).get("decision") == "confirmar":
+        return False
+    if any(p.startswith(c) for p in partes for c in CONFIRMACIONES):
+        return False
+    if fila.get("confianza") == "Baja":
+        return False
+    fila["confianza"] = "Baja"
+    return True
+
+
+def respetar_exclusiones(filas):
+    """Aplica respetar_exclusion a todas las filas; nunca borra filas. Devuelve cuántas cambió."""
+    return sum(respetar_exclusion(f) for f in filas)
+
+
 def _fusionar(destino, origen, origen_manda=False):
     """Completa campos vacíos y combina métodos; guarda URLs alternativas sin borrar nada."""
     for campo, valor in origen.items():
@@ -69,6 +100,7 @@ def _fusionar(destino, origen, origen_manda=False):
                 metodos.append(parte)
     if metodos:
         destino["metodo"] = " + ".join(metodos)
+    respetar_exclusion(destino)
     if not destino.get("url") and origen.get("url"):
         destino["url"] = origen["url"]
     alternativas = list(destino.get("url_alternativas") or [])
