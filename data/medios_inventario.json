@@ -11,8 +11,8 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 190,
-      "notas": 146,
+      "publicaciones": 191,
+      "notas": 147,
       "ejemplo": "https://radio3cadenapatagonia.com.ar/lago-puelo-recibio-mas-de-seis-anos-de-prision-por-dos-robos/",
       "primera_deteccion": "2026-10-22",
       "ultima_deteccion": "2026-12-02",
@@ -41,9 +41,9 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (texto comparado)",
-      "publicaciones": 132,
-      "notas": 107,
-      "ejemplo": "https://canal12web.com/una-adolescente-de-16-anos-de-trelew-busca-una-familia-adopcion-o-referentes-afectivos/",
+      "publicaciones": 133,
+      "notas": 108,
+      "ejemplo": "https://canal12web.com/avanza-el-juicio-por-jurados-por-el-violento-robo-a-farmacia-gutierrez-en-trelew/",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-10-23",
       "redes": {
@@ -99,9 +99,9 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (texto comparado)",
-      "publicaciones": 116,
-      "notas": 107,
-      "ejemplo": "https://delmardigital.net/confirmaron-una-multa-de-223-millones-por-la-demora-en-entregar-un-0-km/",
+      "publicaciones": 118,
+      "notas": 109,
+      "ejemplo": "https://delmardigital.net/convocan-a-mujeres-interesadas-en-adoptar-o-acompanar-a-una-nina-de-11-anos/",
       "primera_deteccion": "",
       "ultima_deteccion": "",
       "redes": {
@@ -157,9 +157,9 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (texto comparado)",
-      "publicaciones": 90,
-      "notas": 75,
-      "ejemplo": "https://cholilaonline.ar/2026/12/copa-argentina-de-tiro-olimpico-representantes-chubut.html",
+      "publicaciones": 91,
+      "notas": 76,
+      "ejemplo": "https://cholilaonline.ar/2026/12/juicio-en-trelew-robo-farmacia-gutierrez.html",
       "primera_deteccion": "",
       "ultima_deteccion": "",
       "redes": {
@@ -250,7 +250,7 @@
       "cobertura": "Revisión completa (títulos; texto en casos dudosos)",
       "publicaciones": 69,
       "notas": 63,
-      "ejemplo": "https://www.eqsnotas.com/judiciales/lo-condenaron-a-seis-anos-y-ocho-meses-de-prision-por-dos-violentos-asaltos-en-el-hoyo-y-lago-puelo_a6b0f1a01f97fab160fb0fc10",
+      "ejemplo": "https://www.eqsnotas.com/judiciales/reves-para-la-cooperativa-16-de-octubre--la-justicia-fallo-a-favor-de-un-usuario-por-un-cargo-extra-en-la-factura_a69986c060ea49d5d7db934bf",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-02",
       "redes": {
@@ -399,7 +399,7 @@
       "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 49,
       "notas": 45,
-      "ejemplo": "https://argentarnoticias.com.ar/comodoro-recibio-13-anos-de-prision-por-seis-hechos-de-abuso-sexual-intrafamiliar/",
+      "ejemplo": "https://argentarnoticias.com.ar/causa-pinguinos-el-stj-rechazo-el-ultimo-recurso-de-la-regina-y-quedo-firme-su-condena-por-dano-ambiental-y-maltrato-animal/",
       "primera_deteccion": "2026-10-30",
       "ultima_deteccion": "2026-12-02",
       "redes": {
@@ -414,6 +414,33 @@
         ],
         "YouTube": [
           "Dudosa: Dudosa: @radiodelsur971"
+        ]
+      }
+    },
+    {
+      "nombre": "Flipr.news",
+      "alias": [],
+      "dominio": "flipr.com.ar",
+      "url": "https://flipr.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Cobertura nacional",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "publicaciones": 44,
+      "notas": 18,
+      "ejemplo": "https://flipr.com.ar/santa-cruz/tiemposur/condenaron-a-siete-anos-de-prision-a-un-hombre-por-abuso-sexual/",
+      "primera_deteccion": "2026-10-21",
+      "ultima_deteccion": "2026-11-18",
+      "redes": {
+        "Facebook": [
+          "/flipr.ar"
+        ],
+        "Instagram": [
+          "@flipr.news"
+        ],
+        "X": [
+          "@flipr_ar"
         ]
       }
     },
@@ -463,33 +490,6 @@
       }
     },
     {
-      "nombre": "Flipr.news",
-      "alias": [],
-      "dominio": "flipr.com.ar",
-      "url": "https://flipr.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Cobertura nacional",
-      "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
-      "publicaciones": 39,
-      "notas": 13,
-      "ejemplo": "https://flipr.com.ar/san-juan/jachal/popular/se-realizaron-actividades-de-sensibilizacion-por-el-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer/",
-      "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-11-18",
-      "redes": {
-        "Facebook": [
-          "/flipr.ar"
-        ],
-        "Instagram": [
-          "@flipr.news"
-        ],
-        "X": [
-          "@flipr_ar"
-        ]
-      }
-    },
-    {
       "nombre": "Vivo Trelew",
       "alias": [],
       "dominio": "vivotrelew.com",
@@ -499,9 +499,9 @@
       "metodo": "WordPress descubierto (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
-      "publicaciones": 38,
-      "notas": 36,
-      "ejemplo": "https://vivotrelew.com/caso-colihuinca-revocaron-el-arresto-domiciliario-del-imputado-y-permanecera-en-prision-preventiva-hasta-el-juicio/",
+      "publicaciones": 40,
+      "notas": 38,
+      "ejemplo": "https://vivotrelew.com/trelew-comenzo-la-etapa-de-prueba-en-el-juicio-por-el-robo-a-la-farmacia-gutierrez/",
       "primera_deteccion": "2026-11-10",
       "ultima_deteccion": "2026-11-10",
       "redes": {
@@ -738,6 +738,28 @@
       }
     },
     {
+      "nombre": "Justicia.ar",
+      "alias": [],
+      "dominio": "justicia.ar",
+      "url": "https://justicia.ar",
+      "tipo": "Portal digital",
+      "localidad": "Cobertura nacional",
+      "metodo": "Sin método automático",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por número)",
+      "publicaciones": 19,
+      "notas": 18,
+      "ejemplo": "https://www.justicia.ar/novedades/6621/2026/12/oficina-de-la-mujer-participo-del-15-encuentro-nacional-de-oficinas-de-la-mujer-y-de-genero",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {},
+      "observaciones": "Sitio del medio, leído el 13/11/2026: https://justicia.ar — «Sitio web desarrollado por la Corte Suprema de Justicia de la Nación»",
+      "_manual": {
+        "localidad": true,
+        "observaciones": true
+      }
+    },
+    {
       "nombre": "Diario Jornada",
       "alias": [],
       "dominio": "diariojornada.com.ar",
@@ -769,25 +791,60 @@
       }
     },
     {
-      "nombre": "Justicia.ar",
-      "alias": [],
-      "dominio": "justicia.ar",
-      "url": "https://justicia.ar",
+      "nombre": "Examedia",
+      "alias": [
+        "examedia.com.ar"
+      ],
+      "dominio": "examedia.com.ar",
+      "url": "https://examedia.com.ar",
       "tipo": "Portal digital",
-      "localidad": "Cobertura nacional",
+      "localidad": "Entre Ríos (localidad por verificar)",
       "metodo": "Sin método automático",
       "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por número)",
+      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
       "publicaciones": 17,
-      "notas": 16,
-      "ejemplo": "https://www.justicia.ar/novedades/6606/2026/11/convocatoria-publica-provincial",
+      "notas": 13,
+      "ejemplo": "https://examedia.com.ar/portada/post/88310116",
       "primera_deteccion": "",
       "ultima_deteccion": "",
-      "redes": {},
-      "observaciones": "Sitio del medio, leído el 13/11/2026: https://justicia.ar — «Sitio web desarrollado por la Corte Suprema de Justicia de la Nación»",
-      "_manual": {
-        "localidad": true,
-        "observaciones": true
+      "redes": {
+        "Facebook": [
+          "/examedia"
+        ],
+        "Instagram": [
+          "@examediaok"
+        ],
+        "X": [
+          "@ExamediaAR"
+        ]
+      }
+    },
+    {
+      "nombre": "Crónica",
+      "alias": [],
+      "dominio": "cronica.com.ar",
+      "url": "https://cronica.com.ar",
+      "tipo": "Prensa gráfica",
+      "localidad": "Comodoro Rivadavia",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Sin índice propio: se busca por Google Noticias (últimos 45 días)",
+      "publicaciones": 16,
+      "notas": 16,
+      "ejemplo": "https://www.cronica.com.ar/politica/dia-de-la-eliminacion-de-la-violencia-hacia-las-mujeres-advertencia-de-amnistia-internacional-por-el-recorte-en-politicas-de-genero/",
+      "primera_deteccion": "2026-10-28",
+      "ultima_deteccion": "2026-12-02",
+      "redes": {
+        "Facebook": [
+          "Crónica Comodoro Rivadavia",
+          "/diariocronicacomodoro"
+        ],
+        "Instagram": [
+          "@cronicacrd"
+        ],
+        "X": [
+          "@cronicacrd"
+        ]
       }
     },
     {
@@ -857,7 +914,7 @@
       "localidad": "Por verificar",
       "metodo": "WordPress descubierto (lectura directa)",
       "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 15,
       "notas": 14,
       "ejemplo": "https://agenciasanluis.com/2026/11/25/1235588-una-jornada-para-concientizar-sobre-la-violencia-contra-la-mujer/",
@@ -866,31 +923,25 @@
       "redes": {}
     },
     {
-      "nombre": "Crónica",
+      "nombre": "Aire Libre FM 96.3",
       "alias": [],
-      "dominio": "cronica.com.ar",
-      "url": "https://cronica.com.ar",
-      "tipo": "Prensa gráfica",
-      "localidad": "Comodoro Rivadavia",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Sin índice propio: se busca por Google Noticias (últimos 45 días)",
+      "dominio": "airelibre.com.ar",
+      "url": "https://airelibre.com.ar",
+      "tipo": "Radio",
+      "localidad": "Río Grande",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
       "publicaciones": 15,
-      "notas": 15,
-      "ejemplo": "https://www.cronica.com.ar/politica/dia-de-la-eliminacion-de-la-violencia-hacia-las-mujeres-advertencia-de-amnistia-internacional-por-el-recorte-en-politicas-de-genero/",
-      "primera_deteccion": "2026-10-28",
-      "ultima_deteccion": "2026-11-26",
-      "redes": {
-        "Facebook": [
-          "Crónica Comodoro Rivadavia",
-          "/diariocronicacomodoro"
-        ],
-        "Instagram": [
-          "@cronicacrd"
-        ],
-        "X": [
-          "@cronicacrd"
-        ]
+      "notas": 10,
+      "ejemplo": "https://www.airelibre.com.ar/el-stj-fue-sede-por-primera-vez-del-foro-de-directores-y-responsables-de-bibliotecas-judiciales-del-pais/",
+      "primera_deteccion": "2026-11-10",
+      "ultima_deteccion": "2026-12-02",
+      "redes": {},
+      "observaciones": "Sitio del medio, leído el 13/11/2026: https://www.airelibre.com.ar/contacto/ — «Antártida Argentina Nº 850 9420 Río Grande, Tierra del Fuego»",
+      "_manual": {
+        "localidad": true,
+        "observaciones": true
       }
     },
     {
@@ -922,28 +973,6 @@
         "YouTube": [
           "/channel/UCCE0crhUBmuuz4ZbxBIVqgg"
         ]
-      }
-    },
-    {
-      "nombre": "Aire Libre FM 96.3",
-      "alias": [],
-      "dominio": "airelibre.com.ar",
-      "url": "https://airelibre.com.ar",
-      "tipo": "Radio",
-      "localidad": "Río Grande",
-      "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 14,
-      "notas": 9,
-      "ejemplo": "https://www.airelibre.com.ar/el-stj-fue-sede-por-primera-vez-del-foro-de-directores-y-responsables-de-bibliotecas-judiciales-del-pais/",
-      "primera_deteccion": "2026-11-10",
-      "ultima_deteccion": "2026-12-01",
-      "redes": {},
-      "observaciones": "Sitio del medio, leído el 13/11/2026: https://www.airelibre.com.ar/contacto/ — «Antártida Argentina Nº 850 9420 Río Grande, Tierra del Fuego»",
-      "_manual": {
-        "localidad": true,
-        "observaciones": true
       }
     },
     {
@@ -1005,35 +1034,6 @@
       }
     },
     {
-      "nombre": "Examedia",
-      "alias": [
-        "www.examedia.com.ar"
-      ],
-      "dominio": "examedia.com.ar",
-      "url": "https://examedia.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Entre Ríos (localidad por verificar)",
-      "metodo": "Sin método automático",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 14,
-      "notas": 10,
-      "ejemplo": "https://examedia.com.ar/portada/post/88310116",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {
-        "Facebook": [
-          "/examedia"
-        ],
-        "Instagram": [
-          "@examediaok"
-        ],
-        "X": [
-          "@ExamediaAR"
-        ]
-      }
-    },
-    {
       "nombre": "Prensa Mercosur",
       "alias": [],
       "dominio": "prensamercosur.org",
@@ -1045,7 +1045,7 @@
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
       "publicaciones": 13,
       "notas": 11,
-      "ejemplo": "https://prensamercosur.org/2026/11/30/confirmaron-una-multa-de-223-millones-por-la-demora-en-entregar-un-0-km/",
+      "ejemplo": "https://prensamercosur.org/2026/11/26/el-stj-rechazo-la-impugnacion-de-la-regina-y-confirmo-su-condena-por-maltrato-animal-y-dano-ambiental/",
       "primera_deteccion": "2026-10-26",
       "ultima_deteccion": "2026-12-02",
       "redes": {}
@@ -1064,7 +1064,7 @@
       "notas": 9,
       "ejemplo": "https://diarioelnorte.com.ar/capacitaran-operadores-para-el-sistema-nacional-de-emergencias/",
       "primera_deteccion": "2026-11-18",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -1195,9 +1195,9 @@
       "url": "https://msn.com",
       "tipo": "Prensa gráfica",
       "localidad": "Por verificar",
-      "metodo": "Sin método automático",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 8,
       "notas": 7,
       "ejemplo": "https://www.msn.com/es-es/noticias/news/25n-en-directo-%C3%BAltima-hora-del-d%C3%ADa-internacional-de-la-eliminaci%C3%B3n-de-la-violencia-contra-la-mujer/ar-AA2icxsi",
@@ -1627,7 +1627,7 @@
       "notas": 5,
       "ejemplo": "https://www.mendoza.edu.ar/dge-brindo-una-formacion-sobre-erradicacion-de-la-violencia-contra-la-mujer/",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -1803,7 +1803,7 @@
       "notas": 3,
       "ejemplo": "https://www.elesquiu.com/nacionales/2026/11/28/confirman-la-condena-por-la-matanza-de-pinguinos-en-chubut-605107.html",
       "primera_deteccion": "2026-11-06",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -1839,7 +1839,7 @@
       "notas": 3,
       "ejemplo": "https://www.elonce.com/sociedad/dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer.htm",
       "primera_deteccion": "2026-11-10",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {
         "Facebook": [
           "/eloncecom"
@@ -1857,23 +1857,6 @@
           "@elonce.com"
         ]
       }
-    },
-    {
-      "nombre": "examedia.com.ar",
-      "alias": [],
-      "dominio": "",
-      "url": "",
-      "tipo": "Portal digital",
-      "localidad": "Entre Ríos (localidad por verificar)",
-      "metodo": "Sin método automático",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
-      "publicaciones": 3,
-      "notas": 3,
-      "ejemplo": "",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {}
     },
     {
       "nombre": "FM del Lago Esquel",
@@ -1972,6 +1955,23 @@
       "redes": {}
     },
     {
+      "nombre": "Actualidad TDF",
+      "alias": [],
+      "dominio": "actualidadtdf.com.ar",
+      "url": "https://actualidadtdf.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "publicaciones": 2,
+      "notas": 1,
+      "ejemplo": "https://www.actualidadtdf.com.ar/condenaron-a-16-anos-de-prision-a-un-hombre-por-abusar-sexualmente-de-dos-ninas-en-rio-grande/",
+      "primera_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
+      "redes": {}
+    },
+    {
       "nombre": "Ambito Financiero",
       "alias": [],
       "dominio": "ambito.com",
@@ -1985,7 +1985,7 @@
       "notas": 2,
       "ejemplo": "https://www.ambito.com/informacion-general/25-noviembre-dia-internacional-la-eliminacion-la-violencia-contra-la-mujer-que-se-conmemora-y-origen-la-fecha-n6349144",
       "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {
         "Facebook": [
           "/DiarioAmbitoFinanciero"
@@ -2056,7 +2056,7 @@
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
       "publicaciones": 2,
       "notas": 2,
-      "ejemplo": "https://www.clarin.com/policiales/confirman-condena-ex-gobernador-jose-alperovich-abuso-sexual-bajan-pena-16-14-anos_0_vIqLIBP61O.html",
+      "ejemplo": "https://www.clarin.com/policiales/trato-chorra-vecina-redes-sociales-condenaron-pagarle-indemnizacion_0_MNPIWZlcHv.html",
       "primera_deteccion": "2026-10-23",
       "ultima_deteccion": "2026-12-02",
       "redes": {
@@ -2134,8 +2134,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Temporalmente no disponible",
-      "cobertura": "Fuente temporalmente no disponible; se conserva el historial previo",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
       "publicaciones": 2,
       "notas": 2,
       "ejemplo": "https://bizkeliza.org/noticia/dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-queda-mucho-por-hacer/",
@@ -2189,31 +2189,12 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 2,
       "notas": 1,
       "ejemplo": "https://www.eluniversal.com.mx/tendencias/25n-en-mexico-claves-y-datos-sobre-el-dia-internacional-de-la-eliminacion-de-la-violencia-contra-las-mujeres/",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-01",
-      "redes": {}
-    },
-    {
-      "nombre": "ELHERALDO.CO",
-      "alias": [
-        "El Heraldo"
-      ],
-      "dominio": "elheraldo.co",
-      "url": "https://elheraldo.co",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
-      "publicaciones": 2,
-      "notas": 2,
-      "ejemplo": "",
-      "primera_deteccion": "2026-12-01",
       "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
@@ -2338,6 +2319,23 @@
       }
     },
     {
+      "nombre": "Novedades del Sur",
+      "alias": [],
+      "dominio": "novedadesdelsur.com.ar",
+      "url": "https://novedadesdelsur.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "publicaciones": 2,
+      "notas": 2,
+      "ejemplo": "https://novedadesdelsur.com.ar/contenido/95966/hombre-condenado-a-10-anos-por-abuso-sexual-en-san-martin",
+      "primera_deteccion": "2026-11-27",
+      "ultima_deteccion": "2026-12-02",
+      "redes": {}
+    },
+    {
       "nombre": "Periódico EL JAYA",
       "alias": [],
       "dominio": "eljaya.com",
@@ -2378,7 +2376,7 @@
       "notas": 2,
       "ejemplo": "https://www.rionegro.com.ar/sociedad/estudiantes-de-la-universidad-del-comahue-organizan-el-primer-congreso-patagonico-de-derecho-en-roca-4779536/",
       "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {
         "Facebook": [
           "/diariorionegro"
@@ -2433,7 +2431,7 @@
       "notas": 2,
       "ejemplo": "https://tn.com.ar/policiales/2026/10/28/pagaba-un-plan-de-ahorro-para-comprar-un-auto-el-precio-aumento-un-952-y-la-justicia-sanciono-a-las-empresas/",
       "primera_deteccion": "2026-10-28",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {},
       "observaciones": "Sitio del medio, leído el 13/11/2026: https://tn.com.ar — datos del sitio (addressLocality): «CABA»",
       "_manual": {
@@ -2527,7 +2525,7 @@
       "notas": 1,
       "ejemplo": "https://www.a24.com/actualidad/masacre-pinguinos-punta-tombo-confirmaron-la-condena-contra-el-productor-que-destruyo-nidos-una-topadora-n1620590",
       "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -2571,8 +2569,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -2595,23 +2593,6 @@
       "ejemplo": "",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-10-21",
-      "redes": {}
-    },
-    {
-      "nombre": "Actualidad TDF",
-      "alias": [],
-      "dominio": "actualidadtdf.com.ar",
-      "url": "https://actualidadtdf.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
-      "publicaciones": 1,
-      "notas": 1,
-      "ejemplo": "https://www.actualidadtdf.com.ar/pidieron-18-anos-de-prision-para-el-hombre-acusado-de-abuso-sexual-a-dos-menores/",
-      "primera_deteccion": "2026-12-01",
-      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -2778,13 +2759,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://www.argentina.gob.ar/noticias/25-de-noviembre-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-5",
       "primera_deteccion": "2026-11-28",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -2899,7 +2880,7 @@
       "notas": 1,
       "ejemplo": "https://www.bariloche2000.com/sociedad/25n-movilizacion-por-el-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-20261125-0020.html",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -3278,7 +3259,7 @@
       "notas": 1,
       "ejemplo": "https://www.diariolavanguardia.com/noticias/45458-condenaron-a-tres-anos-de-prision-en-suspenso-a-un-hombre-de-balcarce-por-abuso-sexual-contra-una-menor/",
       "primera_deteccion": "2026-11-28",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -3531,13 +3512,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-12-01",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -3637,6 +3618,23 @@
           "@eleditormendoza"
         ]
       }
+    },
+    {
+      "nombre": "El Heraldo",
+      "alias": [],
+      "dominio": "elheraldo.co",
+      "url": "https://elheraldo.co",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "https://www.elheraldo.co/colombia/2026/12/01/hombre-fue-condenado-a-50-anos-de-prision-por-abuso-sexual-a-menores-de-edad/",
+      "primera_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
+      "redes": {}
     },
     {
       "nombre": "El Liberal",
@@ -3880,6 +3878,23 @@
       "redes": {}
     },
     {
+      "nombre": "ELHERALDO.CO",
+      "alias": [],
+      "dominio": "",
+      "url": "",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Sin método automático",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {}
+    },
+    {
       "nombre": "elperiodic.com",
       "alias": [],
       "dominio": "elperiodic.com",
@@ -4114,7 +4129,7 @@
       "notas": 1,
       "ejemplo": "https://impactocastex.com.ar/la-pampa/19514/condena-por-abuso-sexual-no-ira-a-prision-en-santa-rosa",
       "primera_deteccion": "2026-11-22",
-      "ultima_deteccion": "2026-11-30",
+      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -4382,6 +4397,23 @@
       "redes": {}
     },
     {
+      "nombre": "La República",
+      "alias": [],
+      "dominio": "larepublica.pe",
+      "url": "https://larepublica.pe",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "https://larepublica.pe/judicialidad/del-santa/2026/12/02/corte-del-santa-participo-en-actividades-por-el-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-193046",
+      "primera_deteccion": "2026-12-02",
+      "ultima_deteccion": "2026-12-02",
+      "redes": {}
+    },
+    {
       "nombre": "La Rioja",
       "alias": [],
       "dominio": "larioja.com",
@@ -4491,8 +4523,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -4508,8 +4540,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -4638,6 +4670,40 @@
       }
     },
     {
+      "nombre": "Meteored",
+      "alias": [],
+      "dominio": "meteored.com.ar",
+      "url": "https://meteored.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "https://www.meteored.com.ar/noticias/actualidad/destruyo-175-nidos-y-mato-a-105-pinguinos-confirmaron-su-condena-pero-no-ira-preso.html",
+      "primera_deteccion": "2026-12-02",
+      "ultima_deteccion": "2026-12-02",
+      "redes": {}
+    },
+    {
+      "nombre": "Minuto Fueguino",
+      "alias": [],
+      "dominio": "minutofueguino.com.ar",
+      "url": "https://minutofueguino.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-12-02",
+      "ultima_deteccion": "2026-12-02",
+      "redes": {}
+    },
+    {
       "nombre": "Minuto Neuquen",
       "alias": [],
       "dominio": "minutoneuquen.com",
@@ -4668,7 +4734,7 @@
       "notas": 1,
       "ejemplo": "https://www.minutouno.com/sociedad/comunicado-amnistia-internacional-el-dia-internacional-la-eliminacion-la-violencia-contra-la-mujer-n6349183",
       "primera_deteccion": "2026-11-29",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -4679,8 +4745,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -4737,23 +4803,6 @@
       "ejemplo": "",
       "primera_deteccion": "2026-11-29",
       "ultima_deteccion": "2026-12-01",
-      "redes": {}
-    },
-    {
-      "nombre": "Novedades del Sur",
-      "alias": [],
-      "dominio": "novedadesdelsur.com.ar",
-      "url": "https://novedadesdelsur.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
-      "publicaciones": 1,
-      "notas": 1,
-      "ejemplo": "https://novedadesdelsur.com.ar/contenido/95415/hombre-condenado-a-mas-de-12-anos-por-abuso-en-vera",
-      "primera_deteccion": "2026-11-27",
-      "ultima_deteccion": "2026-11-27",
       "redes": {}
     },
     {
@@ -4833,13 +4882,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-02",
       "redes": {}
     },
     {
@@ -5172,6 +5221,23 @@
       "redes": {}
     },
     {
+      "nombre": "Tiempo Sur",
+      "alias": [],
+      "dominio": "tiemposur.com.ar",
+      "url": "https://tiemposur.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Río Gallegos",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Sin índice de notas: revisado por buscador, sin coincidencias",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "https://www.tiemposur.com.ar/policiales/condenaron-a-siete-anos-de-prision-a-un-hombre-por-abuso-sexual",
+      "primera_deteccion": "2026-12-02",
+      "ultima_deteccion": "2026-12-02",
+      "redes": {}
+    },
+    {
       "nombre": "TVPerú",
       "alias": [],
       "dominio": "tvperu.gob.pe",
@@ -5213,8 +5279,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -5359,6 +5425,23 @@
       "redes": {}
     },
     {
+      "nombre": "www.examedia.com.ar",
+      "alias": [],
+      "dominio": "",
+      "url": "",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Sin método automático",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {}
+    },
+    {
       "nombre": "zarautz.eus",
       "alias": [],
       "dominio": "zarautz.eus",
@@ -5402,23 +5485,6 @@
       "metodo": "Sin método automático",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (solo títulos)",
-      "publicaciones": 0,
-      "notas": 0,
-      "ejemplo": "",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {}
-    },
-    {
-      "nombre": "Tiempo Sur",
-      "alias": [],
-      "dominio": "",
-      "url": "",
-      "tipo": "Portal digital",
-      "localidad": "Río Gallegos",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Sin índice de notas: revisado por buscador, sin coincidencias",
       "publicaciones": 0,
       "notas": 0,
       "ejemplo": "",
