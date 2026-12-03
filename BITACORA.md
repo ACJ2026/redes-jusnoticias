@@ -1475,3 +1475,20 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Errores ya cometidos:** se sumó la fila 12 a `docs/REGLAS_IA.md`.
 - **Codex:** no revisó este PR (#186) porque contestó que no tenía cupo («usage limits»). Según `AGENTS.md`, se une con las comprobaciones en verde.
 
+## 2026-12-03 — «Mismo caso con redacción propia» cuenta como confirmación (Claude, observación de GPT en el PR #186)
+
+- **Observación de GPT:**
+  - Como Codex no tenía cupo, GPT hizo una revisión de respaldo del PR #186.
+  - Señaló que `respetar_exclusion` no reconocía como confirmación «Revisión completa (mismo caso con redacción propia)» ni su variante «…hallado por buscador».
+  - Esos métodos también se confirman leyendo el texto (`evidencia_misma_nota`, en `scripts/actualizar.py`).
+- **Arreglo:** se agregan a `CONFIRMACIONES` en `scripts/historial.py`.
+- **Efecto hoy:** ninguno. Ninguna fila combina hoy esos métodos con «Excluida del conteo».
+- **Lo que no se cambió:**
+  - GPT también planteó «Revisión completa (solo títulos)» y «Revisión completa» a secas. Son coincidencias por título, más débiles que la lectura del texto que hace el verificador, así que la exclusión sigue mandando.
+  - Hay una prueba que lo fija.
+  - Si Ignacio decide otra cosa, se cambia (regla 5).
+- **Pruebas:**
+  - En `tests/test_respetar_exclusiones.py` se suman los dos métodos de «mismo caso» y el caso de solo título.
+  - La de «mismo caso» falla sin el arreglo y pasa con él.
+- **Codex:** no revisó el PR #187 porque contestó que no tenía cupo («usage limits»). Se une con las comprobaciones en verde. La observación que lo originó vino de la revisión de respaldo de GPT en el PR #186.
+

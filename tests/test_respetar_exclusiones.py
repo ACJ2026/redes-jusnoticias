@@ -38,6 +38,8 @@ class RespetarExclusionesTest(unittest.TestCase):
     def test_una_confirmacion_real_manda(self):
         for metodo in ("Verificada automáticamente: título y contenido comparados con la nota oficial + " + EXCLUIDA,
                        "Revisión completa (confirmado por texto) + " + EXCLUIDA,
+                       "Revisión completa (mismo caso con redacción propia) + " + EXCLUIDA,
+                       "Revisión completa (mismo caso con redacción propia, hallado por buscador) + " + EXCLUIDA,
                        EXCLUIDA + " + confirmado en revisión manual"):
             with self.subTest(metodo=metodo):
                 f = fila(metodo, "Alta")
@@ -45,6 +47,14 @@ class RespetarExclusionesTest(unittest.TestCase):
                 self.assertEqual(f["confianza"], "Alta")
         manual = fila(EXCLUIDA, "Alta", revision_manual={"decision": "confirmar"})
         self.assertFalse(respetar_exclusion(manual))
+
+    def test_solo_titulo_no_alcanza_contra_el_verificador(self):
+        # Una coincidencia por título no confirma: lo que el verificador leyó y excluyó sigue afuera.
+        for metodo in ("Revisión completa (solo títulos) + " + EXCLUIDA, "Revisión completa + " + EXCLUIDA):
+            with self.subTest(metodo=metodo):
+                f = fila(metodo, "Media")
+                self.assertTrue(respetar_exclusion(f))
+                self.assertEqual(f["confianza"], "Baja")
 
     def test_actualizar_aplica_la_regla_antes_de_la_revision_manual(self):
         fuente = (ROOT / "scripts/actualizar.py").read_text(encoding="utf-8")
