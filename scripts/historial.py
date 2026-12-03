@@ -58,6 +58,8 @@ def clave_publicacion(fila):
 # Solo una confirmación real (verificación de texto o revisión manual) la vuelve a contar.
 CONFIRMACIONES = (
     "Verificada automáticamente", "Revisión completa (confirmado por texto)",
+    # «Mismo caso con redacción propia» también se confirma leyendo el texto (observación de GPT, PR #186).
+    "Revisión completa (mismo caso con redacción propia",
     "Revisión de texto (coinciden los datos)", "Verificación manual de URL aportada",
     "Revisión manual", "Confirmada manualmente", "confirmado en revisión manual",
 )
