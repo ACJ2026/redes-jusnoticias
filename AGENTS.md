@@ -43,6 +43,7 @@ Mientras el tablero se estabiliza no se agregan funciones nuevas. Solo se corrig
 1. Rama + PR, con la prueba de la falla o del cambio.
 2. Comprobaciones en verde: `validar`, `pruebas-historial` (incluyen la muestra de control) y Cloudflare Pages.
 3. **Revisión de Codex, si tiene cupo.** Si Codex contesta que se quedó sin cupo («usage limits») o la revisión falla, alcanza con las comprobaciones en verde: se deja escrito en el PR y en la bitácora que se unió sin revisión de Codex. Si Codex revisa, sus observaciones se atienden antes de unir.
+4. Unir y anotar en `BITACORA.md` (qué, por qué, PR, resultado) y actualizar «Trabajo en curso».
 
 ### Cupo de Codex (decisión de Ignacio, 03/12/2026)
 
@@ -53,7 +54,6 @@ Mientras el tablero se estabiliza no se agregan funciones nuevas. Solo se corrig
 - **Cuando vuelva el cupo:**
   - Codex queda en **«solo cuando se pide»**: Ignacio apaga la revisión automática en la configuración de Codex.
   - Claude escribe `@codex review` solo en los PR que cambian código (`scripts/`, `functions/`, `templates/`, `publico/*.js`, `tests/` o `.github/workflows/`). En los PR que solo cambian `BITACORA.md` o documentos no se pide.
-4. Unir y anotar en `BITACORA.md` (qué, por qué, PR, resultado) y actualizar «Trabajo en curso».
 
 ### Desacuerdos con Codex
 
