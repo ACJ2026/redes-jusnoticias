@@ -1490,4 +1490,5 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
 - **Pruebas:**
   - En `tests/test_respetar_exclusiones.py` se suman los dos métodos de «mismo caso» y el caso de solo título.
   - La de «mismo caso» falla sin el arreglo y pasa con él.
+- **Codex:** no revisó el PR #187 porque contestó que no tenía cupo («usage limits»). Se une con las comprobaciones en verde. La observación que lo originó vino de la revisión de respaldo de GPT en el PR #186.
 
