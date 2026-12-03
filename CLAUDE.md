@@ -43,6 +43,16 @@ Mientras el tablero se estabiliza no se agregan funciones nuevas. Solo se corrig
 1. Rama + PR, con la prueba de la falla o del cambio.
 2. Comprobaciones en verde: `validar`, `pruebas-historial` (incluyen la muestra de control) y Cloudflare Pages.
 3. **Revisión de Codex, si tiene cupo.** Si Codex contesta que se quedó sin cupo («usage limits») o la revisión falla, alcanza con las comprobaciones en verde: se deja escrito en el PR y en la bitácora que se unió sin revisión de Codex. Si Codex revisa, sus observaciones se atienden antes de unir.
+
+### Cupo de Codex (decisión de Ignacio, 03/12/2026)
+
+- **Situación:** Codex usa el plan gratis de ChatGPT, con un límite **mensual**. Se agotó a fines de noviembre y se renueva alrededor del **25/12/2026**: hasta entonces no revisa, ni solo ni con `@codex review`. Se eligió esperar, sin plan pago ni revisor propio con la API.
+- **Mientras no haya cupo:**
+  - Los cambios se unen con las comprobaciones en verde. Se anota en el PR y en la bitácora que no hubo revisión de Codex.
+  - Si el cambio toca qué se cuenta o cómo se detecta una publicación, Claude le pide a Ignacio una **revisión de respaldo de GPT** en el PR y la espera antes de unir. GPT lee el repositorio y comenta en el PR; las conversaciones del chat no gastan el cupo de Codex. Sus observaciones se tratan igual que las de Codex.
+- **Cuando vuelva el cupo:**
+  - Codex queda en **«solo cuando se pide»**: Ignacio apaga la revisión automática en la configuración de Codex.
+  - Claude escribe `@codex review` solo en los PR que cambian código (`scripts/`, `functions/`, `templates/`, `publico/*.js`, `tests/` o `.github/workflows/`). En los PR que solo cambian `BITACORA.md` o documentos no se pide.
 4. Unir y anotar en `BITACORA.md` (qué, por qué, PR, resultado) y actualizar «Trabajo en curso».
 
 ### Desacuerdos con Codex
