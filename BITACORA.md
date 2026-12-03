@@ -11,7 +11,7 @@
 - **Etapa:** congelado desde el 01/12/2026. Solo arreglos de fallas comprobadas, cada uno con su prueba. Algo nuevo solo si lo pide Ignacio.
 - **En curso:** PR «Lo que excluyó el verificador no vuelve a contar» (rama `claude/respetar-exclusiones`), con el «sí» de Ignacio del 02/12. Antes, el 01/12, se unieron el esquema de trabajo (PR #179), las notas no enviadas a medios (PR #180) y las de «Documentos» (PR #185).
 - **Racha para «Listo»:** se cuenta desde el 01/12/2026. Necesita 30 días seguidos de actualizaciones sin fallas y Visitas con datos.
-- **Codex:** está conectado al repositorio. En los PR #174, #175 y #178 no tenía cupo; en el #179 sí revisó. Si no tiene cupo, alcanza con las comprobaciones en verde y se anota.
+- **Codex:** sin cupo hasta alrededor del 25/12/2026 (plan gratis, límite mensual agotado). Mientras tanto se une con las pruebas en verde. En los cambios que tocan qué se cuenta, se pide revisión de respaldo de GPT antes de unir. Cuando vuelva, pasa a «solo cuando se pide» (ver `AGENTS.md`, «Cupo de Codex»).
 - **Pendiente de Ignacio:**
   - Revisar en Notas → «Solo sin repercusión» las 63 notas marcadas como no enviadas y destildar las que sí se mandaron. También marcar las convocatorias de adopción que no se mandaron: quedaron adentro por duda.
   - Activar Cloudflare Web Analytics (proyecto jusnoticias → Metrics → Web Analytics → Enable).
@@ -1491,4 +1491,13 @@ Cambio: el tablero ahora muestra, debajo del resumen, un desplegable «Ver qué 
   - En `tests/test_respetar_exclusiones.py` se suman los dos métodos de «mismo caso» y el caso de solo título.
   - La de «mismo caso» falla sin el arreglo y pasa con él.
 - **Codex:** no revisó el PR #187 porque contestó que no tenía cupo («usage limits»). Se une con las comprobaciones en verde. La observación que lo originó vino de la revisión de respaldo de GPT en el PR #186.
+
+## 2026-12-03 — Regla para el cupo de Codex (Claude, decisión de Ignacio)
+
+- **Dato:** el panel de uso de Codex muestra el plan gratis de ChatGPT, con un límite mensual al 0 %, que se renueva en 22 días (alrededor del 25/12). Por eso fallaron las revisiones de los PR #186 y #187.
+- **Decisión de Ignacio:** esperar (opción 1), sin plan pago ni revisor con la API.
+- **Regla nueva en `AGENTS.md` y `CLAUDE.md`, sección «Cupo de Codex»:**
+  - Sin cupo, se une con las pruebas en verde.
+  - Los cambios en qué se cuenta esperan una revisión de respaldo de GPT en el PR.
+  - Con cupo, Codex queda «solo cuando se pide», y `@codex review` se escribe únicamente en los PR que cambian código.
 
