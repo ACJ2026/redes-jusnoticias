@@ -4104,7 +4104,7 @@
     "me_gusta": 1,
     "comentarios": 0,
     "compartidos": 0,
-    "vistas": 214,
+    "vistas": 215,
     "propia": "Sí",
     "key": "tt-7704714839855271188",
     "url": "https://www.tiktok.com/@juschubut/video/7704714839855271188?utm_campaign=tt4d_open_api&utm_source=sbaw9943git83c8l01"
@@ -4188,7 +4188,7 @@
     "me_gusta": 0,
     "comentarios": 0,
     "compartidos": null,
-    "vistas": 32,
+    "vistas": 33,
     "propia": "Sí",
     "key": "yt-8T4oWyGXceg",
     "url": "https://www.youtube.com/watch?v=8T4oWyGXceg"
@@ -4785,10 +4785,10 @@
     "fecha": "2026-12-03",
     "texto": "La ministra del STJ Camila",
     "nota_id": null,
-    "me_gusta": 0,
+    "me_gusta": 1,
     "comentarios": 0,
     "compartidos": 0,
-    "vistas": 126,
+    "vistas": 146,
     "propia": "Sí",
     "key": "tt-7715072398843825429",
     "url": "https://www.tiktok.com/@juschubut/video/7715072398843825429?utm_campaign=tt4d_open_api&utm_source=sbaw9943git83c8l01"
@@ -4799,12 +4799,28 @@
     "fecha": "2026-12-03",
     "texto": "La ministra del STJ Camila",
     "nota_id": null,
-    "me_gusta": 11,
+    "me_gusta": 12,
     "comentarios": 0,
     "compartidos": null,
     "vistas": null,
     "propia": "Sí",
     "key": "ig-17878960128650073",
     "url": "https://www.instagram.com/reel/DgfN5kEBH1D/"
+  },
+  {
+    "red": "Instagram",
+    "cuenta": "@pmynoticias",
+    "fecha": "2026-12-03",
+    "texto": "JUEZA AUTORIZÓ QUE UN MENOR SE RADIQUE JUNTO A SU MADRE EN ESPAÑA A PESAR DE LA NEGATIVA DEL PADRE Un fallo dictado el 27 de noviembre por l",
+    "nota_id": 15285,
+    "me_gusta": null,
+    "comentarios": null,
+    "compartidos": null,
+    "vistas": null,
+    "propia": "No",
+    "key": "cp-f09780d261a48535",
+    "url": "https://www.instagram.com/p/DggEddYvw-h/",
+    "cuenta_url": "https://www.instagram.com/pmynoticias/",
+    "carga": "búsqueda en redes de otras cuentas (título de la nota identificado)"
   }
 ]
