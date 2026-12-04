@@ -4188,7 +4188,7 @@
     "me_gusta": 0,
     "comentarios": 0,
     "compartidos": null,
-    "vistas": 31,
+    "vistas": 32,
     "propia": "Sí",
     "key": "yt-8T4oWyGXceg",
     "url": "https://www.youtube.com/watch?v=8T4oWyGXceg"
@@ -4496,7 +4496,7 @@
     "me_gusta": 2,
     "comentarios": 0,
     "compartidos": null,
-    "vistas": 128,
+    "vistas": 129,
     "propia": "Sí",
     "key": "yt-XTX4uUVOH3c",
     "url": "https://www.youtube.com/watch?v=XTX4uUVOH3c"
@@ -4750,5 +4750,61 @@
     "propia": "Sí",
     "key": "fb-116101835114568_1811975150928072",
     "url": "https://www.facebook.com/1769483335177254/posts/1811975150928072"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-03",
+    "texto": "⚖️ Puerto Madryn: jueza au",
+    "nota_id": null,
+    "me_gusta": 3,
+    "comentarios": 0,
+    "compartidos": 1,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1813209500804637",
+    "url": "https://www.facebook.com/1769483335177254/posts/1813209500804637"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-03",
+    "texto": "La ministra del STJ Camila",
+    "nota_id": null,
+    "me_gusta": 4,
+    "comentarios": 1,
+    "compartidos": 0,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1813071790818408",
+    "url": "https://www.facebook.com/reel/2224895484732553/"
+  },
+  {
+    "red": "TikTok",
+    "cuenta": "JusChubut",
+    "fecha": "2026-12-03",
+    "texto": "La ministra del STJ Camila",
+    "nota_id": null,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "vistas": 126,
+    "propia": "Sí",
+    "key": "tt-7715072398843825429",
+    "url": "https://www.tiktok.com/@juschubut/video/7715072398843825429?utm_campaign=tt4d_open_api&utm_source=sbaw9943git83c8l01"
+  },
+  {
+    "red": "Instagram",
+    "cuenta": "jus_chubut",
+    "fecha": "2026-12-03",
+    "texto": "La ministra del STJ Camila",
+    "nota_id": null,
+    "me_gusta": 11,
+    "comentarios": 0,
+    "compartidos": null,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "ig-17878960128650073",
+    "url": "https://www.instagram.com/reel/DgfN5kEBH1D/"
   }
 ]
