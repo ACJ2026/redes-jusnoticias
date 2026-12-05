@@ -4629,7 +4629,7 @@
     "fecha": "2026-11-27",
     "texto": "⚖️💜 Banfi participó de un",
     "nota_id": null,
-    "me_gusta": 57,
+    "me_gusta": 58,
     "comentarios": 0,
     "compartidos": null,
     "vistas": null,
@@ -4788,7 +4788,7 @@
     "me_gusta": 1,
     "comentarios": 0,
     "compartidos": 0,
-    "vistas": 146,
+    "vistas": 164,
     "propia": "Sí",
     "key": "tt-7715072398843825429",
     "url": "https://www.tiktok.com/@juschubut/video/7715072398843825429?utm_campaign=tt4d_open_api&utm_source=sbaw9943git83c8l01"
@@ -4799,7 +4799,7 @@
     "fecha": "2026-12-03",
     "texto": "La ministra del STJ Camila",
     "nota_id": null,
-    "me_gusta": 12,
+    "me_gusta": 14,
     "comentarios": 0,
     "compartidos": null,
     "vistas": null,
@@ -4822,5 +4822,33 @@
     "url": "https://www.instagram.com/p/DggEddYvw-h/",
     "cuenta_url": "https://www.instagram.com/pmynoticias/",
     "carga": "búsqueda en redes de otras cuentas (título de la nota identificado)"
+  },
+  {
+    "red": "Instagram",
+    "cuenta": "jus_chubut",
+    "fecha": "2026-12-04",
+    "texto": "📍 Se realizó en el Instit",
+    "nota_id": null,
+    "me_gusta": 6,
+    "comentarios": 0,
+    "compartidos": null,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "ig-18144686119713209",
+    "url": "https://www.instagram.com/reel/DgifWtlhe0b/"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-04",
+    "texto": "📍 Se realizó en el Instit",
+    "nota_id": null,
+    "me_gusta": 1,
+    "comentarios": 0,
+    "compartidos": 0,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1814797830645804",
+    "url": "https://www.facebook.com/reel/1983300759744377/"
   }
 ]
