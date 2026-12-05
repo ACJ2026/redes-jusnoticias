@@ -372,7 +372,7 @@
       "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 50,
       "notas": 46,
-      "ejemplo": "https://argentarnoticias.com.ar/chubut-autorizaron-que-un-nino-de-11-anos-se-mude-con-su-madre-a-espana-pese-a-la-negativa-del-padre/",
+      "ejemplo": "https://argentarnoticias.com.ar/causa-pinguinos-el-stj-rechazo-el-ultimo-recurso-de-la-regina-y-quedo-firme-su-condena-por-dano-ambiental-y-maltrato-animal/",
       "primera_deteccion": "2026-10-30",
       "ultima_deteccion": "2026-12-05",
       "redes": {
@@ -603,6 +603,36 @@
       "redes": {}
     },
     {
+      "nombre": "Diario La Portada",
+      "alias": [],
+      "dominio": "diariolaportada.com.ar",
+      "url": "https://diariolaportada.com.ar",
+      "tipo": "Prensa gráfica",
+      "localidad": "Esquel",
+      "metodo": "WordPress (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (texto comparado)",
+      "publicaciones": 30,
+      "notas": 28,
+      "ejemplo": "https://diariolaportada.com.ar/2026/12/05/homicidio-de-olenik-el-jurado-popular-encontro-culpable-a-la-acusada-de-homicidio-doblemente-agravado/",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {
+        "Facebook": [
+          "/DiarioLaPortada"
+        ],
+        "Instagram": [
+          "@diario_laportada_esquel"
+        ],
+        "X": [
+          "@LaPortadaDiario"
+        ],
+        "YouTube": [
+          "@laportadadiario2895"
+        ]
+      }
+    },
+    {
       "nombre": "Chubut Hoy",
       "alias": [],
       "dominio": "chubuthoy.com",
@@ -626,36 +656,6 @@
         ],
         "X": [
           "@chubuthoy1"
-        ]
-      }
-    },
-    {
-      "nombre": "Diario La Portada",
-      "alias": [],
-      "dominio": "diariolaportada.com.ar",
-      "url": "https://diariolaportada.com.ar",
-      "tipo": "Prensa gráfica",
-      "localidad": "Esquel",
-      "metodo": "WordPress (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (texto comparado)",
-      "publicaciones": 29,
-      "notas": 27,
-      "ejemplo": "https://diariolaportada.com.ar/2026/12/02/gestionan-la-construccion-en-esquel-de-la-sede-del-ministerio-publico-fiscal-de-la-nacion/",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {
-        "Facebook": [
-          "/DiarioLaPortada"
-        ],
-        "Instagram": [
-          "@diario_laportada_esquel"
-        ],
-        "X": [
-          "@LaPortadaDiario"
-        ],
-        "YouTube": [
-          "@laportadadiario2895"
         ]
       }
     },
@@ -741,7 +741,7 @@
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
       "publicaciones": 19,
       "notas": 19,
-      "ejemplo": "https://www.elvalleonline.com.ar/la-justicia-dejo-firme-condena-contra-el-hombre-que-aplasto-a-los-pinguinos-en-punta-tombo/",
+      "ejemplo": "https://www.elvalleonline.com.ar/una-concesionaria-de-chubut-demoro-en-entregar-un-0-km-y-debera-pagar-una-multa-de-223-millones/",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-05",
       "redes": {
@@ -1081,7 +1081,7 @@
       "notas": 9,
       "ejemplo": "https://diarioelnorte.com.ar/capacitaran-operadores-para-el-sistema-nacional-de-emergencias/",
       "primera_deteccion": "2026-11-18",
-      "ultima_deteccion": "2026-12-04",
+      "ultima_deteccion": "2026-12-05",
       "redes": {}
     },
     {
@@ -1156,6 +1156,31 @@
       "redes": {}
     },
     {
+      "nombre": "Vía País on MSN",
+      "alias": [
+        "elDiario.es on MSN",
+        "A24 on MSN",
+        "BBC on MSN",
+        "El Tiempo on MSN",
+        "El Universal on MSN",
+        "Perfil on MSN",
+        "Publimetro on MSN"
+      ],
+      "dominio": "msn.com",
+      "url": "https://msn.com",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Sin método automático",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
+      "publicaciones": 10,
+      "notas": 8,
+      "ejemplo": "https://www.msn.com/es-ar/noticias/otras/arroyito-dijo-presente-en-el-d%C3%ADa-internacional-de-la-eliminaci%C3%B3n-de-la-violencia-contra-las-mujeres/ar-AA2izpzg",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {}
+    },
+    {
       "nombre": "Diario Judicial",
       "alias": [],
       "dominio": "diariojudicial.com",
@@ -1214,30 +1239,6 @@
           "@laopinionaustral"
         ]
       }
-    },
-    {
-      "nombre": "Vía País on MSN",
-      "alias": [
-        "elDiario.es on MSN",
-        "A24 on MSN",
-        "BBC on MSN",
-        "El Tiempo on MSN",
-        "El Universal on MSN",
-        "Perfil on MSN"
-      ],
-      "dominio": "msn.com",
-      "url": "https://msn.com",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
-      "publicaciones": 9,
-      "notas": 7,
-      "ejemplo": "https://www.msn.com/es-ar/noticias/otras/arroyito-dijo-presente-en-el-d%C3%ADa-internacional-de-la-eliminaci%C3%B3n-de-la-violencia-contra-las-mujeres/ar-AA2izpzg",
-      "primera_deteccion": "2026-10-23",
-      "ultima_deteccion": "2026-12-05",
-      "redes": {}
     },
     {
       "nombre": "desarrollozonal.com",
@@ -1824,8 +1825,8 @@
       "tipo": "Radio",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 3,
       "notas": 3,
       "ejemplo": "https://caracol.com.co/2026/12/05/ejemplar-condena-de-mas-de-56-anos-a-hombre-que-abuso-y-asesino-a-un-nino-en-bogota/",
@@ -1888,7 +1889,7 @@
       "notas": 3,
       "ejemplo": "https://www.elesquiu.com/nacionales/2026/11/28/confirman-la-condena-por-la-matanza-de-pinguinos-en-chubut-605107.html",
       "primera_deteccion": "2026-11-06",
-      "ultima_deteccion": "2026-12-02",
+      "ultima_deteccion": "2026-12-05",
       "redes": {}
     },
     {
@@ -2123,7 +2124,7 @@
       "notas": 2,
       "ejemplo": "https://www.ambito.com/informacion-general/25-noviembre-dia-internacional-la-eliminacion-la-violencia-contra-la-mujer-que-se-conmemora-y-origen-la-fecha-n6349144",
       "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-12-02",
+      "ultima_deteccion": "2026-12-05",
       "redes": {
         "Facebook": [
           "/DiarioAmbitoFinanciero"
@@ -2749,7 +2750,7 @@
       "notas": 1,
       "ejemplo": "https://www.a24.com/actualidad/masacre-pinguinos-punta-tombo-confirmaron-la-condena-contra-el-productor-que-destruyo-nidos-una-topadora-n1620590",
       "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-12-04",
+      "ultima_deteccion": "2026-12-05",
       "redes": {}
     },
     {
@@ -2953,13 +2954,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://www.argentina.gob.ar/noticias/25-de-noviembre-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-5",
       "primera_deteccion": "2026-11-28",
-      "ultima_deteccion": "2026-12-02",
+      "ultima_deteccion": "2026-12-05",
       "redes": {}
     },
     {
@@ -3068,8 +3069,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -3306,13 +3307,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-04",
+      "ultima_deteccion": "2026-12-05",
       "redes": {}
     },
     {
@@ -3928,6 +3929,23 @@
       "redes": {}
     },
     {
+      "nombre": "El Tiempo",
+      "alias": [],
+      "dominio": "eltiempo.com",
+      "url": "https://eltiempo.com",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "https://www.eltiempo.com/cultura/gente/que-se-conmemora-el-25-de-noviembre-el-origen-del-dia-de-la-eliminacion-de-la-violencia-contra-la-mujer-y-la-historia-detras-de-las-marchas-del-25n-3604085",
+      "primera_deteccion": "2026-12-05",
+      "ultima_deteccion": "2026-12-05",
+      "redes": {}
+    },
+    {
       "nombre": "El Tribuno",
       "alias": [],
       "dominio": "eltribuno.com",
@@ -4295,8 +4313,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -4814,13 +4832,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-05",
       "redes": {}
     },
     {
@@ -5025,7 +5043,7 @@
       "notas": 1,
       "ejemplo": "https://www.meteored.com.ar/noticias/actualidad/destruyo-175-nidos-y-mato-a-105-pinguinos-confirmaron-su-condena-pero-no-ira-preso.html",
       "primera_deteccion": "2026-12-02",
-      "ultima_deteccion": "2026-12-02",
+      "ultima_deteccion": "2026-12-05",
       "redes": {}
     },
     {
