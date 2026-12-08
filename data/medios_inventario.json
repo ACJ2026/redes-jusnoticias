@@ -192,7 +192,7 @@
       "cobertura": "Revisión completa (títulos; texto en casos dudosos)",
       "publicaciones": 89,
       "notas": 74,
-      "ejemplo": "https://www.adnsur.com.ar/policiales---judiciales/giacomone-asume-como-presidente-del-superior-tribunal---la-ciudadania-tiene-que-poder-acceder-a-todas-las-causas-judiciales-_a69cc47452dbe205db13e2fb8",
+      "ejemplo": "https://www.adnsur.com.ar/policiales---judiciales/fallo-historico-contra-despegar--debera-devolver-el-dinero-o-reprogramar-vuelos-que-cancelo-en-la-pandemia_a698c76adb1c82e7acc2c97dd",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-08",
       "redes": {
@@ -370,9 +370,9 @@
       "metodo": "WordPress descubierto (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
-      "publicaciones": 54,
+      "publicaciones": 55,
       "notas": 21,
-      "ejemplo": "https://flipr.com.ar/nacionales/ultimo-momento/infobae/principales-titulares-de-los-periodicos-para-el-martes-8-de-diciembre/",
+      "ejemplo": "https://flipr.com.ar/santa-cruz/tiemposur/la-universidad-del-chubut-participo-del-4o-encuentro-del-programa-puentes/",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-11-18",
       "redes": {
@@ -532,11 +532,11 @@
       "metodo": "Google Noticias y Bing Noticias",
       "estado": "Activo: solo por buscadores",
       "cobertura": "Sin índice propio: se busca por Google Noticias (últimos 45 días)",
-      "publicaciones": 38,
-      "notas": 36,
+      "publicaciones": 39,
+      "notas": 37,
       "ejemplo": "https://www.elchubut.com.ar/puerto-madryn/2026-11-27-19-31-0-francisco-marcelo-orlando-presto-juramento-de-ley-y-fue-puesto-en-funciones-por-el-vicepresidente-del-stj",
       "primera_deteccion": "2026-10-23",
-      "ultima_deteccion": "2026-12-05",
+      "ultima_deteccion": "2026-12-08",
       "redes": {
         "Facebook": [
           "/diarioelchubut"
@@ -2071,7 +2071,7 @@
       "notas": 2,
       "ejemplo": "https://www.perfil.com/sociedad/casacion-confirmo-la-condena-a-jorge-martinez-ex-dt-del-futbol-femenino-de-boca-por-abuso-sexual-aXCvH4S4XYei",
       "primera_deteccion": "2026-10-23",
-      "ultima_deteccion": "2026-12-07",
+      "ultima_deteccion": "2026-12-08",
       "redes": {
         "Facebook": [
           "/perfilcom"
@@ -2443,7 +2443,24 @@
       "notas": 2,
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-06",
+      "ultima_deteccion": "2026-12-08",
+      "redes": {}
+    },
+    {
+      "nombre": "Impacto Castex Diario Digital",
+      "alias": [],
+      "dominio": "impactocastex.com.ar",
+      "url": "https://impactocastex.com.ar",
+      "tipo": "Prensa gráfica",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
+      "publicaciones": 2,
+      "notas": 2,
+      "ejemplo": "https://impactocastex.com.ar/la-pampa/21496/la-pampa-condenan-a-10-anos-a-un-hombre-por-abuso-sexual",
+      "primera_deteccion": "2026-11-22",
+      "ultima_deteccion": "2026-12-08",
       "redes": {}
     },
     {
@@ -2785,7 +2802,7 @@
       "notas": 1,
       "ejemplo": "https://www.a24.com/actualidad/masacre-pinguinos-punta-tombo-confirmaron-la-condena-contra-el-productor-que-destruyo-nidos-una-topadora-n1620590",
       "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-12-05",
+      "ultima_deteccion": "2026-12-08",
       "redes": {}
     },
     {
@@ -2863,8 +2880,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -3704,13 +3721,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-11-29",
+      "ultima_deteccion": "2026-12-08",
       "redes": {}
     },
     {
@@ -3856,8 +3873,8 @@
       "tipo": "Prensa gráfica",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://www.ntrguadalajara.com/post.php?id_nota=253454",
@@ -4129,7 +4146,7 @@
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-12-05",
-      "ultima_deteccion": "2026-12-06",
+      "ultima_deteccion": "2026-12-08",
       "redes": {}
     },
     {
@@ -4450,8 +4467,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -4508,23 +4525,6 @@
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
       "ultima_deteccion": "2026-12-08",
-      "redes": {}
-    },
-    {
-      "nombre": "Impacto Castex Diario Digital",
-      "alias": [],
-      "dominio": "impactocastex.com.ar",
-      "url": "https://impactocastex.com.ar",
-      "tipo": "Prensa gráfica",
-      "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 1,
-      "notas": 1,
-      "ejemplo": "https://impactocastex.com.ar/la-pampa/19514/condena-por-abuso-sexual-no-ira-a-prision-en-santa-rosa",
-      "primera_deteccion": "2026-11-22",
-      "ultima_deteccion": "2026-12-05",
       "redes": {}
     },
     {
@@ -4918,13 +4918,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-12-04",
-      "ultima_deteccion": "2026-12-06",
+      "ultima_deteccion": "2026-12-08",
       "redes": {}
     },
     {
@@ -4969,13 +4969,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-07",
+      "ultima_deteccion": "2026-12-08",
       "redes": {}
     },
     {
@@ -5191,8 +5191,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
