@@ -4510,7 +4510,7 @@
     "me_gusta": 5,
     "comentarios": 0,
     "compartidos": null,
-    "vistas": 325,
+    "vistas": 326,
     "propia": "Sí",
     "key": "yt-jkV1hG70-4c",
     "url": "https://www.youtube.com/watch?v=jkV1hG70-4c"
@@ -4629,7 +4629,7 @@
     "fecha": "2026-11-27",
     "texto": "⚖️💜 Banfi participó de un",
     "nota_id": null,
-    "me_gusta": 59,
+    "me_gusta": 60,
     "comentarios": 0,
     "compartidos": null,
     "vistas": null,
@@ -4850,5 +4850,47 @@
     "propia": "Sí",
     "key": "fb-116101835114568_1814797830645804",
     "url": "https://www.facebook.com/reel/1983300759744377/"
+  },
+  {
+    "red": "Instagram",
+    "cuenta": "jus_chubut",
+    "fecha": "2026-12-10",
+    "texto": "Giacomone presidirá la cor",
+    "nota_id": null,
+    "me_gusta": 34,
+    "comentarios": 0,
+    "compartidos": null,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "ig-18212145301372405",
+    "url": "https://www.instagram.com/p/DgxfKkMhdlc/"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-10",
+    "texto": "STJ: Giacomone presidirá l",
+    "nota_id": null,
+    "me_gusta": 4,
+    "comentarios": 1,
+    "compartidos": 0,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1822613406530913",
+    "url": "https://www.facebook.com/1769483335177254/posts/1822613406530913"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-10",
+    "texto": "⚖️ Cierre anual del Progra",
+    "nota_id": null,
+    "me_gusta": 2,
+    "comentarios": 0,
+    "compartidos": 0,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1822423746549879",
+    "url": "https://www.facebook.com/1769483335177254/posts/1822423746549879"
   }
 ]
