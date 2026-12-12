@@ -128,8 +128,8 @@
       "tipo": "Portal digital",
       "localidad": "Comodoro Rivadavia",
       "metodo": "WordPress (lectura directa)",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 95,
       "notas": 81,
       "ejemplo": "https://lapostacomodorense.com.ar/2026/12/11/perpetua-para-beatriz-giorgi-por-el-crimen-de-ernesto-olenik-en-esquel/",
@@ -159,7 +159,7 @@
       "cobertura": "Revisión completa (títulos; texto en casos dudosos)",
       "publicaciones": 93,
       "notas": 77,
-      "ejemplo": "https://www.adnsur.com.ar/policiales---judiciales/fallo-historico-contra-despegar--debera-devolver-el-dinero-o-reprogramar-vuelos-que-cancelo-en-la-pandemia_a698c76adb1c82e7acc2c97dd",
+      "ejemplo": "https://www.adnsur.com.ar/policiales---judiciales/historico-fallo-en-chubut--obligan-a-seros-a-cubrir-fertilizacion-asistida-para-una-pareja-de-mujeres_a69f36b1f70a58a58f84eb25c",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-12",
       "redes": {
@@ -338,7 +338,7 @@
       "localidad": "Cobertura nacional",
       "metodo": "WordPress descubierto (lectura directa)",
       "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
       "publicaciones": 64,
       "notas": 26,
       "ejemplo": "https://flipr.com.ar/misiones/misiones-misiones/justiciamisiones/reunion-comision-directiva-ju-fe-jus/",
@@ -563,8 +563,8 @@
       "tipo": "Radio",
       "localidad": "Trelew",
       "metodo": "WordPress (lectura directa)",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 35,
       "notas": 33,
       "ejemplo": "https://radiochubut.com/chubut-mundo-trabajo/",
@@ -772,7 +772,7 @@
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
       "publicaciones": 19,
       "notas": 19,
-      "ejemplo": "https://www.elvalleonline.com.ar/la-justicia-dejo-firme-condena-contra-el-hombre-que-aplasto-a-los-pinguinos-en-punta-tombo/",
+      "ejemplo": "https://www.elvalleonline.com.ar/una-concesionaria-de-chubut-demoro-en-entregar-un-0-km-y-debera-pagar-una-multa-de-223-millones/",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-12",
       "redes": {
@@ -800,9 +800,9 @@
       "metodo": "Google Noticias y Bing Noticias",
       "estado": "Activo: solo por buscadores",
       "cobertura": "Sin índice propio: se busca por Google Noticias (últimos 45 días)",
-      "publicaciones": 18,
-      "notas": 18,
-      "ejemplo": "https://www.red43.com.ar/nota/2026-12-3-18-0-41-chubut-autorizaron-a-un-menor-a-radicarse-en-espana-junto-a-su-madre-pese-a-la-negativa-del-padre",
+      "publicaciones": 19,
+      "notas": 19,
+      "ejemplo": "https://www.red43.com.ar/nota/2026-12-12-14-59-37-el-stj-homologo-acuerdo-entre-municipios-de-esquel-y-trevelin-por-el-tratamiento-de-los-residuos",
       "primera_deteccion": "2026-10-27",
       "ultima_deteccion": "2026-12-12",
       "redes": {
@@ -846,6 +846,35 @@
         ],
         "X": [
           "@cronicacrd"
+        ]
+      }
+    },
+    {
+      "nombre": "Examedia",
+      "alias": [
+        "www.examedia.com.ar"
+      ],
+      "dominio": "examedia.com.ar",
+      "url": "https://examedia.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Entre Ríos (localidad por verificar)",
+      "metodo": "Sin método automático",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
+      "publicaciones": 16,
+      "notas": 12,
+      "ejemplo": "https://examedia.com.ar/portada/post/88310116",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {
+        "Facebook": [
+          "/examedia"
+        ],
+        "Instagram": [
+          "@examediaok"
+        ],
+        "X": [
+          "@ExamediaAR"
         ]
       }
     },
@@ -942,35 +971,6 @@
         ],
         "YouTube": [
           "/@ciudadtvcontenidosok"
-        ]
-      }
-    },
-    {
-      "nombre": "Examedia",
-      "alias": [
-        "www.examedia.com.ar"
-      ],
-      "dominio": "examedia.com.ar",
-      "url": "https://examedia.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Entre Ríos (localidad por verificar)",
-      "metodo": "Sin método automático",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 15,
-      "notas": 11,
-      "ejemplo": "https://examedia.com.ar/portada/post/88310116",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {
-        "Facebook": [
-          "/examedia"
-        ],
-        "Instagram": [
-          "@examediaok"
-        ],
-        "X": [
-          "@ExamediaAR"
         ]
       }
     },
@@ -1100,9 +1100,9 @@
       "url": "https://msn.com",
       "tipo": "Portal digital",
       "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "metodo": "Sin método automático",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 12,
       "notas": 9,
       "ejemplo": "https://www.msn.com/es-ar/autos/other/masacre-de-pingüinos-en-punta-tombo-confirmaron-la-condena-contra-el-productor-que-destruyó-nidos-con-una-topadora/ar-AA2in1AY",
@@ -1577,7 +1577,7 @@
       "localidad": "Por verificar",
       "metodo": "WordPress descubierto (lectura directa)",
       "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
       "publicaciones": 6,
       "notas": 6,
       "ejemplo": "https://www.lt9.com.ar/25-de-noviembre-origen-dia-contra-violencia-mujer/",
@@ -2793,18 +2793,18 @@
     {
       "nombre": "UAEM - Universidad Autónoma del Estado de Morelos",
       "alias": [],
-      "dominio": "uaem.mx",
-      "url": "https://uaem.mx",
+      "dominio": "",
+      "url": "",
       "tipo": "Portal digital",
       "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "metodo": "Sin método automático",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 2,
       "notas": 2,
       "ejemplo": "",
-      "primera_deteccion": "2026-12-04",
-      "ultima_deteccion": "2026-12-12",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
       "redes": {}
     },
     {
@@ -3494,8 +3494,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -3704,7 +3704,7 @@
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-09",
+      "ultima_deteccion": "2026-12-12",
       "redes": {}
     },
     {
@@ -4127,13 +4127,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-11",
+      "ultima_deteccion": "2026-12-12",
       "redes": {}
     },
     {
@@ -4310,8 +4310,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://www.eltiempo.com/cultura/gente/que-se-conmemora-el-25-de-noviembre-el-origen-del-dia-de-la-eliminacion-de-la-violencia-contra-la-mujer-y-la-historia-detras-de-las-marchas-del-25n-3604085",
@@ -5386,6 +5386,23 @@
       "redes": {}
     },
     {
+      "nombre": "López-Dóriga Digital",
+      "alias": [],
+      "dominio": "lopezdoriga.com",
+      "url": "https://lopezdoriga.com",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-12-12",
+      "ultima_deteccion": "2026-12-12",
+      "redes": {}
+    },
+    {
       "nombre": "MARCA",
       "alias": [],
       "dominio": "marca.com",
@@ -5581,13 +5598,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-05",
+      "ultima_deteccion": "2026-12-12",
       "redes": {}
     },
     {
@@ -5718,8 +5735,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://planoinformativo.com/1184267/25n-dia-internacional-de-la-eliminacion-de-la-violencia-contra-las-mujeres",
@@ -6142,6 +6159,23 @@
       "redes": {}
     },
     {
+      "nombre": "Uabjo",
+      "alias": [],
+      "dominio": "uabjo.mx",
+      "url": "https://uabjo.mx",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-12-12",
+      "ultima_deteccion": "2026-12-12",
+      "redes": {}
+    },
+    {
       "nombre": "United Nations Development Programme",
       "alias": [],
       "dominio": "undp.org",
@@ -6166,12 +6200,29 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-12",
+      "redes": {}
+    },
+    {
+      "nombre": "Universidad Autónoma del Estado de Morelos",
+      "alias": [],
+      "dominio": "uaem.mx",
+      "url": "https://uaem.mx",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
       "estado": "Activo: solo por buscadores",
       "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
-      "primera_deteccion": "2026-12-01",
+      "primera_deteccion": "2026-12-04",
       "ultima_deteccion": "2026-12-12",
       "redes": {}
     },
