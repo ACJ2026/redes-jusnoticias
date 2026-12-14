@@ -4915,7 +4915,7 @@
     "nota_id": null,
     "me_gusta": 4,
     "comentarios": 0,
-    "compartidos": 3,
+    "compartidos": 4,
     "vistas": null,
     "propia": "Sí",
     "key": "fb-116101835114568_1824360473022873",
@@ -4964,5 +4964,33 @@
     "url": "https://www.instagram.com/p/Dgx0SKqi3ic/",
     "cuenta_url": "https://www.instagram.com/pmynoticias/",
     "carga": "búsqueda en redes de otras cuentas (título de la nota identificado)"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-14",
+    "texto": "STJ ordena un nuevo juicio",
+    "nota_id": null,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1827634012695519",
+    "url": "https://www.facebook.com/1769483335177254/posts/1827634012695519"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-14",
+    "texto": "STJ de Chubut participó en",
+    "nota_id": null,
+    "me_gusta": 2,
+    "comentarios": 0,
+    "compartidos": 0,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1827520312706889",
+    "url": "https://www.facebook.com/1769483335177254/posts/1827520312706889"
   }
 ]

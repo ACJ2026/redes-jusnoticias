@@ -148,6 +148,39 @@
       }
     },
     {
+      "nombre": "Cholila Online",
+      "alias": [],
+      "dominio": "cholilaonline.ar",
+      "url": "https://cholilaonline.ar",
+      "tipo": "Portal digital",
+      "localidad": "Cholila",
+      "metodo": "WordPress (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (texto comparado)",
+      "publicaciones": 94,
+      "notas": 78,
+      "ejemplo": "https://cholilaonline.ar/2026/12/giro-impactante-en-trelew-absuelven-a-acusados-por-farmacia.html",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {
+        "Facebook": [
+          "/CholilaOnline"
+        ],
+        "Instagram": [
+          "@cholilaonline"
+        ],
+        "X": [
+          "@CholilaOnlive"
+        ],
+        "YouTube": [
+          "@CholilaOnlive"
+        ],
+        "TikTok": [
+          "@cholilaonlive"
+        ]
+      }
+    },
+    {
       "nombre": "ADN Sur",
       "alias": [],
       "dominio": "adnsur.com.ar",
@@ -175,39 +208,6 @@
         ],
         "YouTube": [
           "Dudosa: Dudosa: @ADNSURTV"
-        ]
-      }
-    },
-    {
-      "nombre": "Cholila Online",
-      "alias": [],
-      "dominio": "cholilaonline.ar",
-      "url": "https://cholilaonline.ar",
-      "tipo": "Portal digital",
-      "localidad": "Cholila",
-      "metodo": "WordPress (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (texto comparado)",
-      "publicaciones": 93,
-      "notas": 77,
-      "ejemplo": "https://cholilaonline.ar/2026/12/giro-impactante-en-trelew-absuelven-a-acusados-por-farmacia.html",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {
-        "Facebook": [
-          "/CholilaOnline"
-        ],
-        "Instagram": [
-          "@cholilaonline"
-        ],
-        "X": [
-          "@CholilaOnlive"
-        ],
-        "YouTube": [
-          "@CholilaOnlive"
-        ],
-        "TikTok": [
-          "@cholilaonlive"
         ]
       }
     },
@@ -278,9 +278,9 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por RSS)",
-      "publicaciones": 68,
-      "notas": 64,
-      "ejemplo": "https://www.eldiarioweb.com/2026/12/esquel-prision-perpetua-para-beatriz-giorgi-por-el-homicidio-de-ernesto-olenik/",
+      "publicaciones": 70,
+      "notas": 66,
+      "ejemplo": "https://www.eldiarioweb.com/2026/12/stj-ordena-un-nuevo-juicio-tras-anular-la-absolucion-de-un-docente-acusado-de-abuso-infantil/",
       "primera_deteccion": "2026-10-22",
       "ultima_deteccion": "2026-12-14",
       "redes": {
@@ -366,8 +366,8 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 58,
-      "notas": 53,
+      "publicaciones": 59,
+      "notas": 54,
       "ejemplo": "https://comodoro24.com.ar/causa-pinguinos-el-stj-rechazo-el-recurso-de-la-regina-y-quedo-firme-su-condena/",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-14",
@@ -487,9 +487,9 @@
       "metodo": "Google Noticias y Bing Noticias",
       "estado": "Activo: solo por buscadores",
       "cobertura": "Sin índice propio: se busca por Google Noticias (últimos 45 días)",
-      "publicaciones": 43,
-      "notas": 41,
-      "ejemplo": "https://www.elchubut.com.ar/regionales/2026-12-10-13-10-0-stj-giacomone-presidira-la-corte-provincial-en-el-periodo-2027-2028",
+      "publicaciones": 44,
+      "notas": 42,
+      "ejemplo": "https://www.elchubut.com.ar/regionales/2026-12-13-21-27-0-fin-del-conflicto-entre-esquel-y-trevelin-por-la-planta-de-tratamiento-de-residuos",
       "primera_deteccion": "2026-10-23",
       "ultima_deteccion": "2026-12-11",
       "redes": {
@@ -669,9 +669,9 @@
       "metodo": "Sin método automático",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por número)",
-      "publicaciones": 24,
-      "notas": 22,
-      "ejemplo": "https://www.justicia.ar/novedades/6739/2026/12/stj-giacomone-presidira-la-corte-provincial-en-el-periodo-2027-2028",
+      "publicaciones": 26,
+      "notas": 23,
+      "ejemplo": "https://www.justicia.ar/novedades/6749/2026/12/banfi-participa-de-actividades-de-jufejus-en-catamarca",
       "primera_deteccion": "",
       "ultima_deteccion": "",
       "redes": {},
@@ -691,11 +691,11 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por RSS)",
-      "publicaciones": 24,
-      "notas": 23,
+      "publicaciones": 25,
+      "notas": 24,
       "ejemplo": "https://radiodecamioneros.com.ar/scpl-lunes-9-de-noviembre-sin-atencion-al-publico/",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
+      "primera_deteccion": "2026-12-14",
+      "ultima_deteccion": "2026-12-14",
       "redes": {
         "Facebook": [
           "/Radio-de-Camioneros-Comodoro-Rivadavia-159892451208730"
@@ -1068,6 +1068,23 @@
       }
     },
     {
+      "nombre": "holasalta",
+      "alias": [],
+      "dominio": "holasalta.com",
+      "url": "https://holasalta.com",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "publicaciones": 13,
+      "notas": 13,
+      "ejemplo": "https://holasalta.com/post/metan-sera-sede-de-una-capacitacion-sobre-inteligencia-artificial-2/",
+      "primera_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-01",
+      "redes": {}
+    },
+    {
       "nombre": "Prensa Mercosur",
       "alias": [],
       "dominio": "prensamercosur.org",
@@ -1081,7 +1098,7 @@
       "notas": 11,
       "ejemplo": "https://prensamercosur.org/2026/11/30/confirmaron-una-multa-de-223-millones-por-la-demora-en-entregar-un-0-km/",
       "primera_deteccion": "2026-10-26",
-      "ultima_deteccion": "2026-12-12",
+      "ultima_deteccion": "2026-12-14",
       "redes": {}
     },
     {
@@ -1139,23 +1156,6 @@
           "Dudosa: Dudosa: @abcdiarioar"
         ]
       }
-    },
-    {
-      "nombre": "holasalta",
-      "alias": [],
-      "dominio": "holasalta.com",
-      "url": "https://holasalta.com",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
-      "publicaciones": 12,
-      "notas": 12,
-      "ejemplo": "https://holasalta.com/post/oran-una-mujer-ira-a-juicio-por-un-choque-fatal-ocurrido-en-2021/",
-      "primera_deteccion": "2026-12-01",
-      "ultima_deteccion": "2026-12-01",
-      "redes": {}
     },
     {
       "nombre": "Diario Judicial",
@@ -3317,6 +3317,23 @@
       "redes": {}
     },
     {
+      "nombre": "Ayuntamiento de Ponferrada",
+      "alias": [],
+      "dominio": "ponferrada.org",
+      "url": "https://ponferrada.org",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-12-14",
+      "ultima_deteccion": "2026-12-14",
+      "redes": {}
+    },
+    {
       "nombre": "Ayuntamiento de Utiel",
       "alias": [],
       "dominio": "utiel.es",
@@ -3494,8 +3511,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -4361,8 +4378,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://www.eltiempo.com/cultura/gente/que-se-conmemora-el-25-de-noviembre-el-origen-del-dia-de-la-eliminacion-de-la-violencia-contra-la-mujer-y-la-historia-detras-de-las-marchas-del-25n-3604085",
@@ -4856,8 +4873,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -5104,8 +5121,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -5376,8 +5393,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -5417,6 +5434,23 @@
       "ejemplo": "",
       "primera_deteccion": "",
       "ultima_deteccion": "",
+      "redes": {}
+    },
+    {
+      "nombre": "LO PRINCIPAL",
+      "alias": [],
+      "dominio": "loprincipal.com.ar",
+      "url": "https://loprincipal.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "https://loprincipal.com.ar/en-viedma-el-tribunal-de-impugnacion-confirmo-en-un-fallo-dividido-la-absolucion-de-un-docente-acusado-de-abuso-sexual/",
+      "primera_deteccion": "2026-12-14",
+      "ultima_deteccion": "2026-12-14",
       "redes": {}
     },
     {
@@ -5615,13 +5649,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-12-11",
-      "ultima_deteccion": "2026-12-13",
+      "ultima_deteccion": "2026-12-14",
       "redes": {}
     },
     {
@@ -5895,8 +5929,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
