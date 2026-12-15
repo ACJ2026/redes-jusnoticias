@@ -4757,7 +4757,7 @@
     "fecha": "2026-12-03",
     "texto": "⚖️ Puerto Madryn: jueza au",
     "nota_id": null,
-    "me_gusta": 3,
+    "me_gusta": 4,
     "comentarios": 0,
     "compartidos": 1,
     "vistas": null,
@@ -4829,7 +4829,7 @@
     "fecha": "2026-12-04",
     "texto": "📍 Se realizó en el Instit",
     "nota_id": null,
-    "me_gusta": 30,
+    "me_gusta": 31,
     "comentarios": 0,
     "compartidos": null,
     "vistas": null,
@@ -4899,7 +4899,7 @@
     "fecha": "2026-12-11",
     "texto": "Giacomone presidió una nue",
     "nota_id": null,
-    "me_gusta": 5,
+    "me_gusta": 7,
     "comentarios": 0,
     "compartidos": null,
     "vistas": null,
@@ -4992,5 +4992,19 @@
     "propia": "Sí",
     "key": "fb-116101835114568_1827520312706889",
     "url": "https://www.facebook.com/1769483335177254/posts/1827520312706889"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-15",
+    "texto": "El STJ homologó acuerdo en",
+    "nota_id": null,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "compartidos": 1,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1828751015917152",
+    "url": "https://www.facebook.com/1769483335177254/posts/1828751015917152"
   }
 ]
