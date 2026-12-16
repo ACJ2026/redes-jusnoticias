@@ -11,9 +11,9 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 196,
-      "notas": 152,
-      "ejemplo": "https://radio3cadenapatagonia.com.ar/esquel-y-trevelin-acordaron-el-pago-de-la-obra-del-modulo-ii-de-la-planta-de-residuos/",
+      "publicaciones": 197,
+      "notas": 153,
+      "ejemplo": "https://radio3cadenapatagonia.com.ar/rawson-avanza-el-juicio-por-jurados-en-una-causa-por-abuso-sexual/",
       "primera_deteccion": "2026-10-22",
       "ultima_deteccion": "2026-12-16",
       "redes": {
@@ -41,9 +41,9 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (texto comparado)",
-      "publicaciones": 139,
+      "publicaciones": 140,
       "notas": 113,
-      "ejemplo": "https://canal12web.com/esquel-y-trevelin-alcanzaron-un-acuerdo-definitivo-por-el-tratamiento-de-los-residuos-solidos-urbanos/",
+      "ejemplo": "https://canal12web.com/imputaron-por-homicidio-culposo-agravado-al-conductor-que-provoco-la-muerte-de-una-mujer-de-75-anos-en-esquel/",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-10-23",
       "redes": {
@@ -72,9 +72,9 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por RSS)",
-      "publicaciones": 124,
-      "notas": 124,
-      "ejemplo": "https://www.metadatanoticias.com.ar/2026/12/15/esquel-y-trevelin-acordaron-el-tratamiento-conjunto-de-residuos-y-pusieron-fin-a-un-conflicto-judicial/",
+      "publicaciones": 126,
+      "notas": 126,
+      "ejemplo": "https://www.metadatanoticias.com.ar/2026/12/16/aldea-epulef-tendra-su-primer-edificio-propio-para-el-funcionamiento-del-juzgado-de-paz/",
       "primera_deteccion": "",
       "ultima_deteccion": "",
       "redes": {
@@ -192,7 +192,7 @@
       "cobertura": "Revisión completa (títulos; texto en casos dudosos)",
       "publicaciones": 94,
       "notas": 78,
-      "ejemplo": "https://www.adnsur.com.ar/policiales---judiciales/giacomone-asume-como-presidente-del-superior-tribunal---la-ciudadania-tiene-que-poder-acceder-a-todas-las-causas-judiciales-_a69cc47452dbe205db13e2fb8",
+      "ejemplo": "https://www.adnsur.com.ar/policiales---judiciales/historico-fallo-en-chubut--obligan-a-seros-a-cubrir-fertilizacion-asistida-para-una-pareja-de-mujeres_a69f36b1f70a58a58f84eb25c",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-16",
       "redes": {
@@ -335,9 +335,9 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 65,
-      "notas": 57,
-      "ejemplo": "https://fmbahiaengano.com/jueza-autorizo-que-un-menor-se-radique-junto-a-su-madre-en-espana-pese-a-la-negativa-del-padre/?utm_source=rss&utm_medium=rss&utm_campaign=jueza-autorizo-que-un-menor-se-radique-junto-a-su-madre-en-espana-pese-a-la-negativa-del-padre",
+      "publicaciones": 66,
+      "notas": 58,
+      "ejemplo": "https://fmbahiaengano.com/el-stj-homologo-acuerdo-entre-municipios-de-esquel-y-trevelin-por-el-tratamiento-de-los-residuos/?utm_source=rss&utm_medium=rss&utm_campaign=el-stj-homologo-acuerdo-entre-municipios-de-esquel-y-trevelin-por-el-tratamiento-de-los-residuos",
       "primera_deteccion": "",
       "ultima_deteccion": "",
       "redes": {
@@ -478,6 +478,23 @@
       }
     },
     {
+      "nombre": "Chubutline",
+      "alias": [],
+      "dominio": "chubutline.com",
+      "url": "https://chubutline.com",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
+      "publicaciones": 45,
+      "notas": 44,
+      "ejemplo": "https://chubutline.com/inauguran-el-juzgado-de-paz-de-aldea-epulef/",
+      "primera_deteccion": "2026-10-27",
+      "ultima_deteccion": "2026-12-16",
+      "redes": {}
+    },
+    {
       "nombre": "El Chubut",
       "alias": [],
       "dominio": "elchubut.com.ar",
@@ -537,23 +554,6 @@
           "@elcomodorense"
         ]
       }
-    },
-    {
-      "nombre": "Chubutline",
-      "alias": [],
-      "dominio": "chubutline.com",
-      "url": "https://chubutline.com",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS)",
-      "publicaciones": 42,
-      "notas": 41,
-      "ejemplo": "https://chubutline.com/convocatoria-publica-provincial-de-adopcion-para-trelew-y-puerto-madryn/",
-      "primera_deteccion": "2026-10-27",
-      "ultima_deteccion": "2026-11-19",
-      "redes": {}
     },
     {
       "nombre": "Radio Chubut",
@@ -616,6 +616,28 @@
       }
     },
     {
+      "nombre": "Justicia.ar",
+      "alias": [],
+      "dominio": "justicia.ar",
+      "url": "https://justicia.ar",
+      "tipo": "Portal digital",
+      "localidad": "Cobertura nacional",
+      "metodo": "Sin método automático",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por número)",
+      "publicaciones": 31,
+      "notas": 26,
+      "ejemplo": "https://www.justicia.ar/novedades/6820/2026/12/inauguran-el-juzgado-de-paz-de-aldea-epulef",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {},
+      "observaciones": "Sitio del medio, leído el 13/11/2026: https://justicia.ar — «Sitio web desarrollado por la Corte Suprema de Justicia de la Nación»",
+      "_manual": {
+        "localidad": true,
+        "observaciones": true
+      }
+    },
+    {
       "nombre": "Chubut Hoy",
       "alias": [],
       "dominio": "chubuthoy.com",
@@ -658,28 +680,6 @@
       "primera_deteccion": "2026-11-11",
       "ultima_deteccion": "2026-11-18",
       "redes": {}
-    },
-    {
-      "nombre": "Justicia.ar",
-      "alias": [],
-      "dominio": "justicia.ar",
-      "url": "https://justicia.ar",
-      "tipo": "Portal digital",
-      "localidad": "Cobertura nacional",
-      "metodo": "Sin método automático",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por número)",
-      "publicaciones": 30,
-      "notas": 25,
-      "ejemplo": "https://www.justicia.ar/novedades/6782/2026/12/maria-eugenia-nieva-participo-de-la-ultima-reunion-del-ano-de-la-comision-directiva-de-jufejus",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {},
-      "observaciones": "Sitio del medio, leído el 13/11/2026: https://justicia.ar — «Sitio web desarrollado por la Corte Suprema de Justicia de la Nación»",
-      "_manual": {
-        "localidad": true,
-        "observaciones": true
-      }
     },
     {
       "nombre": "Radio de Camioneros",
@@ -770,9 +770,9 @@
       "metodo": "Google Noticias y Bing Noticias",
       "estado": "Activo: solo por buscadores",
       "cobertura": "Sin índice propio: se busca por Google Noticias (últimos 45 días)",
-      "publicaciones": 20,
-      "notas": 20,
-      "ejemplo": "https://www.red43.com.ar/nota/2026-12-14-16-27-58-un-docente-de-musica-volvera-a-ser-juzgado-por-una-causa-de-abuso-sexual-infantil",
+      "publicaciones": 21,
+      "notas": 21,
+      "ejemplo": "https://www.red43.com.ar/nota/2026-12-16-15-37-47-aldea-epulef-tendra-su-propio-edificio-del-juzgado-de-paz",
       "primera_deteccion": "2026-10-27",
       "ultima_deteccion": "2026-12-12",
       "redes": {
@@ -788,6 +788,35 @@
         ],
         "YouTube": [
           "/channel/UCU8Wfj82wQ-Eea7kx5lwU6g"
+        ]
+      }
+    },
+    {
+      "nombre": "Examedia",
+      "alias": [
+        "examedia.com.ar"
+      ],
+      "dominio": "examedia.com.ar",
+      "url": "https://examedia.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Entre Ríos (localidad por verificar)",
+      "metodo": "Sin método automático",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
+      "publicaciones": 20,
+      "notas": 16,
+      "ejemplo": "https://www.examedia.com.ar/portada/post/88434885",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {
+        "Facebook": [
+          "/examedia"
+        ],
+        "Instagram": [
+          "@examediaok"
+        ],
+        "X": [
+          "@ExamediaAR"
         ]
       }
     },
@@ -818,35 +847,6 @@
         ],
         "YouTube": [
           "/@elvalleonline"
-        ]
-      }
-    },
-    {
-      "nombre": "Examedia",
-      "alias": [
-        "examedia.com.ar"
-      ],
-      "dominio": "examedia.com.ar",
-      "url": "https://examedia.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Entre Ríos (localidad por verificar)",
-      "metodo": "Sin método automático",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 19,
-      "notas": 15,
-      "ejemplo": "https://www.examedia.com.ar/portada/post/88434885",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {
-        "Facebook": [
-          "/examedia"
-        ],
-        "Instagram": [
-          "@examediaok"
-        ],
-        "X": [
-          "@ExamediaAR"
         ]
       }
     },
@@ -992,6 +992,23 @@
       }
     },
     {
+      "nombre": "Diario EL NORTE",
+      "alias": [],
+      "dominio": "diarioelnorte.com.ar",
+      "url": "https://diarioelnorte.com.ar",
+      "tipo": "Prensa gráfica",
+      "localidad": "Por verificar",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "publicaciones": 15,
+      "notas": 12,
+      "ejemplo": "https://diarioelnorte.com.ar/quienes-cobraran-sus-haberes-este-jueves-17-de-diciembre/",
+      "primera_deteccion": "2026-11-18",
+      "ultima_deteccion": "2026-12-11",
+      "redes": {}
+    },
+    {
       "nombre": "El Patagónico",
       "alias": [],
       "dominio": "elpatagonico.com",
@@ -1051,20 +1068,20 @@
       }
     },
     {
-      "nombre": "Diario EL NORTE",
+      "nombre": "holasalta",
       "alias": [],
-      "dominio": "diarioelnorte.com.ar",
-      "url": "https://diarioelnorte.com.ar",
-      "tipo": "Prensa gráfica",
+      "dominio": "holasalta.com",
+      "url": "https://holasalta.com",
+      "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "WordPress descubierto (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
       "publicaciones": 14,
-      "notas": 11,
-      "ejemplo": "https://diarioelnorte.com.ar/un-hombre-de-76-anos-que-era-buscado-desde-esta-manana-fue-hallado-sin-vida-en-el-rio-parana/",
-      "primera_deteccion": "2026-11-18",
-      "ultima_deteccion": "2026-12-11",
+      "notas": 13,
+      "ejemplo": "https://holasalta.com/post/metan-sera-sede-de-una-capacitacion-sobre-inteligencia-artificial-2/",
+      "primera_deteccion": "2026-12-01",
+      "ultima_deteccion": "2026-12-01",
       "redes": {}
     },
     {
@@ -1091,23 +1108,6 @@
       "ejemplo": "https://www.msn.com/es-ar/autos/other/masacre-de-pingüinos-en-punta-tombo-confirmaron-la-condena-contra-el-productor-que-destruyó-nidos-con-una-topadora/ar-AA2in1AY",
       "primera_deteccion": "",
       "ultima_deteccion": "",
-      "redes": {}
-    },
-    {
-      "nombre": "holasalta",
-      "alias": [],
-      "dominio": "holasalta.com",
-      "url": "https://holasalta.com",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
-      "publicaciones": 13,
-      "notas": 13,
-      "ejemplo": "https://holasalta.com/post/metan-sera-sede-de-una-capacitacion-sobre-inteligencia-artificial-2/",
-      "primera_deteccion": "2026-12-01",
-      "ultima_deteccion": "2026-12-01",
       "redes": {}
     },
     {
@@ -2212,9 +2212,9 @@
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
       "publicaciones": 3,
       "notas": 2,
-      "ejemplo": "https://www.perfil.com/sociedad/casacion-confirmo-la-condena-a-jorge-martinez-ex-dt-del-futbol-femenino-de-boca-por-abuso-sexual-aXCvH4S4XYei",
+      "ejemplo": "https://www.perfil.com/sociedad/la-camara-de-casacion-le-redujo-de-16-a-14-anos-la-condena-a-jose-alperovich-por-abuso-sexual-ac20c6M23Xzn",
       "primera_deteccion": "2026-10-23",
-      "ultima_deteccion": "2026-12-08",
+      "ultima_deteccion": "2026-12-16",
       "redes": {
         "Facebook": [
           "/perfilcom"
@@ -2562,8 +2562,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 2,
       "notas": 1,
       "ejemplo": "https://www.eluniversal.com.mx/mundo/fotos-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-asi-se-vive-el-25n-en-el-mundo/",
@@ -2785,6 +2785,23 @@
           "@periodicoeljaya"
         ]
       }
+    },
+    {
+      "nombre": "Reporte Índigo",
+      "alias": [],
+      "dominio": "reporteindigo.com",
+      "url": "https://reporteindigo.com",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "publicaciones": 2,
+      "notas": 1,
+      "ejemplo": "https://www.reporteindigo.com/cdmx/marcha-25n-en-cdmx-colectivas-protestan-en-el-marco-del-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-20261125-0101.html",
+      "primera_deteccion": "2026-11-26",
+      "ultima_deteccion": "2026-12-16",
+      "redes": {}
     },
     {
       "nombre": "Rio Negro",
@@ -3341,13 +3358,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-11-28",
+      "ultima_deteccion": "2026-12-16",
       "redes": {}
     },
     {
@@ -3629,12 +3646,12 @@
       "url": "https://clubtalleres.com.ar",
       "tipo": "Portal digital",
       "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
       "publicaciones": 1,
       "notas": 1,
-      "ejemplo": "",
+      "ejemplo": "https://www.clubtalleres.com.ar/25-de-noviembre-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer/",
       "primera_deteccion": "2026-12-16",
       "ultima_deteccion": "2026-12-16",
       "redes": {}
@@ -5128,8 +5145,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -5145,8 +5162,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://junin24.com/locales/fue-absuelto-un-hombre-acusado-de-abuso-sexual-agravado-por-haber-sido-cometido-por-ascendiente/",
@@ -5785,8 +5802,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -6140,23 +6157,6 @@
       "ejemplo": "https://enperspectiva.uy/en-perspectiva-programa/la-mesa/en-el-dia-internacional-de-la-eliminacion-de-la-violencia-contra-las-mujeres-que-dicen-los-numeros-en-uruguay/",
       "primera_deteccion": "2026-11-27",
       "ultima_deteccion": "2026-11-27",
-      "redes": {}
-    },
-    {
-      "nombre": "Reporte Índigo",
-      "alias": [],
-      "dominio": "reporteindigo.com",
-      "url": "https://reporteindigo.com",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
-      "publicaciones": 1,
-      "notas": 1,
-      "ejemplo": "https://www.reporteindigo.com/entretenimiento/que-se-celebra-hoy-25-de-noviembre-dia-internacional-para-la-eliminacion-de-la-violencia-contra-la-mujer-efemerides-20261124-0076.html",
-      "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-11-26",
       "redes": {}
     },
     {
@@ -6557,8 +6557,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -6716,7 +6716,7 @@
       "notas": 1,
       "ejemplo": "https://www.ultimahora.com/25n-los-14-puntos-exigidos-durante-la-marcha-por-la-eliminacion-de-la-violencia-contra-la-mujer",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-11-26",
+      "ultima_deteccion": "2026-12-16",
       "redes": {}
     },
     {
