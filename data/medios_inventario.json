@@ -39,8 +39,8 @@
       "tipo": "TV",
       "localidad": "Puerto Madryn",
       "metodo": "WordPress (lectura directa)",
-      "estado": "Temporalmente no disponible",
-      "cobertura": "Fuente temporalmente no disponible; se conserva el historial previo",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (texto comparado)",
       "publicaciones": 140,
       "notas": 113,
       "ejemplo": "https://canal12web.com/imputaron-por-homicidio-culposo-agravado-al-conductor-que-provoco-la-muerte-de-una-mujer-de-75-anos-en-esquel/",
@@ -130,11 +130,11 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (texto comparado)",
-      "publicaciones": 98,
-      "notas": 80,
+      "publicaciones": 99,
+      "notas": 81,
       "ejemplo": "https://cholilaonline.ar/2026/12/acuerdo-entre-esquel-y-trevelin-por-los-residuos-stj.html",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
+      "primera_deteccion": "2026-12-17",
+      "ultima_deteccion": "2026-12-17",
       "redes": {
         "Facebook": [
           "/CholilaOnline"
@@ -445,6 +445,39 @@
       }
     },
     {
+      "nombre": "El Chubut",
+      "alias": [],
+      "dominio": "elchubut.com.ar",
+      "url": "https://elchubut.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Trelew",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Sin índice propio: se busca por Google Noticias (últimos 45 días)",
+      "publicaciones": 46,
+      "notas": 43,
+      "ejemplo": "https://www.elchubut.com.ar/regionales/2026-12-16-21-2-0-inauguran-juzgado-de-paz-de-aldea-epulef",
+      "primera_deteccion": "2026-10-23",
+      "ultima_deteccion": "2026-12-11",
+      "redes": {
+        "Facebook": [
+          "/diarioelchubut"
+        ],
+        "Instagram": [
+          "@diarioelchubut"
+        ],
+        "X": [
+          "@elchubut"
+        ],
+        "YouTube": [
+          "@DiarioELCHUBUTwebTV"
+        ],
+        "TikTok": [
+          "@diarioelchubut"
+        ]
+      }
+    },
+    {
       "nombre": "Vivo Trelew",
       "alias": [],
       "dominio": "vivotrelew.com",
@@ -493,39 +526,6 @@
       "primera_deteccion": "2026-10-27",
       "ultima_deteccion": "2026-12-16",
       "redes": {}
-    },
-    {
-      "nombre": "El Chubut",
-      "alias": [],
-      "dominio": "elchubut.com.ar",
-      "url": "https://elchubut.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Trelew",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Sin índice propio: se busca por Google Noticias (últimos 45 días)",
-      "publicaciones": 45,
-      "notas": 42,
-      "ejemplo": "https://www.elchubut.com.ar/regionales/2026-12-15-21-10-0-el-stj-homologo-acuerdo-entre-esquel-y-trevelin-por-el-tratamiento-de-residuos",
-      "primera_deteccion": "2026-10-23",
-      "ultima_deteccion": "2026-12-11",
-      "redes": {
-        "Facebook": [
-          "/diarioelchubut"
-        ],
-        "Instagram": [
-          "@diarioelchubut"
-        ],
-        "X": [
-          "@elchubut"
-        ],
-        "YouTube": [
-          "@DiarioELCHUBUTwebTV"
-        ],
-        "TikTok": [
-          "@diarioelchubut"
-        ]
-      }
     },
     {
       "nombre": "El Comodorense",
@@ -863,8 +863,8 @@
       "publicaciones": 17,
       "notas": 17,
       "ejemplo": "https://www.cronica.com.ar/politica/dia-de-la-eliminacion-de-la-violencia-hacia-las-mujeres-advertencia-de-amnistia-internacional-por-el-recorte-en-politicas-de-genero/",
-      "primera_deteccion": "2026-10-28",
-      "ultima_deteccion": "2026-12-12",
+      "primera_deteccion": "2026-11-26",
+      "ultima_deteccion": "2026-11-26",
       "redes": {
         "Facebook": [
           "Crónica Comodoro Rivadavia",
@@ -1353,7 +1353,7 @@
       "notas": 8,
       "ejemplo": "https://desarrollozonal.com/aprehendieron-a-un-hombre-por-hostigamiento-y-coaccion-en-contexto-de-violencia-de-genero/",
       "primera_deteccion": "2026-12-04",
-      "ultima_deteccion": "2026-12-16",
+      "ultima_deteccion": "2026-12-17",
       "redes": {}
     },
     {
@@ -1711,7 +1711,7 @@
       "notas": 4,
       "ejemplo": "https://www.mdzol.com/politica/2026/11/18/la-camara-de-casacion-redujo-a-14-anos-la-condena-a-jose-alperovich-por-abuso-sexual-1996360.html",
       "primera_deteccion": "2026-10-22",
-      "ultima_deteccion": "2026-12-16",
+      "ultima_deteccion": "2026-12-17",
       "redes": {
         "Facebook": [
           "/DiarioMDZOnline"
@@ -1939,6 +1939,23 @@
       "ejemplo": "https://www.sol915.com.ar/robaron-45-mil-dolares-8-mil-euros-y-5-millones-de-pesos-de-una-vivienda-en-santo-tome/",
       "primera_deteccion": "2026-11-26",
       "ultima_deteccion": "2026-11-26",
+      "redes": {}
+    },
+    {
+      "nombre": "www.examedia.com.ar",
+      "alias": [],
+      "dominio": "",
+      "url": "",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 4,
+      "notas": 4,
+      "ejemplo": "",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
       "redes": {}
     },
     {
@@ -2180,7 +2197,7 @@
       "notas": 3,
       "ejemplo": "https://litigio.com.ar/2026/10/09/la-camara-federal-ordeno-a-osde-cubrir-el-acompanante-terapeutico-de-un-nino-con-discapacidad/",
       "primera_deteccion": "2026-12-05",
-      "ultima_deteccion": "2026-12-14",
+      "ultima_deteccion": "2026-12-17",
       "redes": {}
     },
     {
@@ -2290,23 +2307,6 @@
         "localidad": true,
         "observaciones": true
       }
-    },
-    {
-      "nombre": "www.examedia.com.ar",
-      "alias": [],
-      "dominio": "",
-      "url": "",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
-      "publicaciones": 3,
-      "notas": 3,
-      "ejemplo": "",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {}
     },
     {
       "nombre": "Actualidad TDF",
@@ -2428,7 +2428,7 @@
       "notas": 2,
       "ejemplo": "https://www.clarin.com/policiales/confirman-condena-ex-gobernador-jose-alperovich-abuso-sexual-bajan-pena-16-14-anos_0_vIqLIBP61O.html",
       "primera_deteccion": "2026-10-23",
-      "ultima_deteccion": "2026-12-16",
+      "ultima_deteccion": "2026-12-17",
       "redes": {
         "Facebook": [
           "/clarincom"
@@ -2603,6 +2603,23 @@
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
       "ultima_deteccion": "2026-12-09",
+      "redes": {}
+    },
+    {
+      "nombre": "Fuego24",
+      "alias": [],
+      "dominio": "fuego24.com",
+      "url": "https://fuego24.com",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "publicaciones": 2,
+      "notas": 2,
+      "ejemplo": "https://fuego24.com/regionales/condenaron-a-prision-perpetua-al-responsable-del-transfemicidio-de-azul-semenenko/",
+      "primera_deteccion": "2026-11-26",
+      "ultima_deteccion": "2026-11-27",
       "redes": {}
     },
     {
@@ -3226,8 +3243,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -3260,8 +3277,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "WordPress (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://atentochubut.com/el-banco-del-chubut-y-el-superior-tribunal-de-justicia-firmaron-un-convenio-de-cooperacion-institucional/",
@@ -3494,8 +3511,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -3715,8 +3732,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -3739,6 +3756,23 @@
       "ejemplo": "",
       "primera_deteccion": "",
       "ultima_deteccion": "",
+      "redes": {}
+    },
+    {
+      "nombre": "Crónica, Comodoro Rivadavia",
+      "alias": [],
+      "dominio": "diariocronica.com.ar",
+      "url": "https://diariocronica.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-10-28",
+      "ultima_deteccion": "2026-12-17",
       "redes": {}
     },
     {
@@ -4331,8 +4365,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -4598,13 +4632,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Temporalmente no disponible",
-      "cobertura": "Fuente temporalmente no disponible; se conserva el historial previo",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-16",
+      "ultima_deteccion": "2026-12-17",
       "redes": {}
     },
     {
@@ -4748,6 +4782,23 @@
       "redes": {}
     },
     {
+      "nombre": "Excmo. Ayuntamiento de Almagro - Ciudad Conjunto Histórico-Artístico",
+      "alias": [],
+      "dominio": "almagro.es",
+      "url": "https://almagro.es",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-12-17",
+      "ultima_deteccion": "2026-12-17",
+      "redes": {}
+    },
+    {
       "nombre": "Exitosa Noticias",
       "alias": [],
       "dominio": "exitosanoticias.pe",
@@ -4813,23 +4864,6 @@
       "ejemplo": "https://www.filo.news/noticia/2026/11/18/se-confirmo-la-condena-a-jose-alperovich-por-abuso-sexual-pero-le-redujeron-la-pena-de-16-a-14-anos",
       "primera_deteccion": "2026-11-21",
       "ultima_deteccion": "2026-12-02",
-      "redes": {}
-    },
-    {
-      "nombre": "Fuego24",
-      "alias": [],
-      "dominio": "fuego24.com",
-      "url": "https://fuego24.com",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
-      "publicaciones": 1,
-      "notas": 1,
-      "ejemplo": "https://fuego24.com/locales/25n-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer/",
-      "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-11-27",
       "redes": {}
     },
     {
@@ -5829,6 +5863,23 @@
       "redes": {}
     },
     {
+      "nombre": "Municipalidad de Arica",
+      "alias": [],
+      "dominio": "muniarica.cl",
+      "url": "https://muniarica.cl",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-12-17",
+      "ultima_deteccion": "2026-12-17",
+      "redes": {}
+    },
+    {
       "nombre": "Municipalidad de Esperanza",
       "alias": [],
       "dominio": "esperanza.gob.ar",
@@ -6228,6 +6279,23 @@
       "redes": {}
     },
     {
+      "nombre": "Senado de la Republica",
+      "alias": [],
+      "dominio": "comunicacionsocial.senado.gob.mx",
+      "url": "https://comunicacionsocial.senado.gob.mx",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-12-17",
+      "ultima_deteccion": "2026-12-17",
+      "redes": {}
+    },
+    {
       "nombre": "Servicio Penitenciario Bonaerense",
       "alias": [],
       "dominio": "spb.gba.gob.ar",
@@ -6393,7 +6461,7 @@
       "notas": 1,
       "ejemplo": "https://www.tiemposur.com.ar/policiales/condenaron-a-siete-anos-de-prision-a-un-hombre-por-abuso-sexual",
       "primera_deteccion": "2026-12-02",
-      "ultima_deteccion": "2026-12-16",
+      "ultima_deteccion": "2026-12-17",
       "redes": {}
     },
     {
