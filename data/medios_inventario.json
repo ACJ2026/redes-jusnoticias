@@ -39,8 +39,8 @@
       "tipo": "TV",
       "localidad": "Puerto Madryn",
       "metodo": "WordPress (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (texto comparado)",
+      "estado": "Temporalmente no disponible",
+      "cobertura": "Fuente temporalmente no disponible; se conserva el historial previo",
       "publicaciones": 140,
       "notas": 113,
       "ejemplo": "https://canal12web.com/imputaron-por-homicidio-culposo-agravado-al-conductor-que-provoco-la-muerte-de-una-mujer-de-75-anos-en-esquel/",
@@ -556,6 +556,36 @@
       }
     },
     {
+      "nombre": "Diario La Portada",
+      "alias": [],
+      "dominio": "diariolaportada.com.ar",
+      "url": "https://diariolaportada.com.ar",
+      "tipo": "Prensa gráfica",
+      "localidad": "Esquel",
+      "metodo": "WordPress (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (texto comparado)",
+      "publicaciones": 35,
+      "notas": 31,
+      "ejemplo": "https://diariolaportada.com.ar/2026/12/17/se-desarrolla-juicio-por-jurados-por-multiples-hechos-de-violencia-de-genero/",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {
+        "Facebook": [
+          "/DiarioLaPortada"
+        ],
+        "Instagram": [
+          "@diario_laportada_esquel"
+        ],
+        "X": [
+          "@LaPortadaDiario"
+        ],
+        "YouTube": [
+          "@laportadadiario2895"
+        ]
+      }
+    },
+    {
       "nombre": "Radio Chubut",
       "alias": [],
       "dominio": "radiochubut.com",
@@ -582,36 +612,6 @@
         ],
         "YouTube": [
           "/channel/UC6js59w4zjafpwmxIPCilsg"
-        ]
-      }
-    },
-    {
-      "nombre": "Diario La Portada",
-      "alias": [],
-      "dominio": "diariolaportada.com.ar",
-      "url": "https://diariolaportada.com.ar",
-      "tipo": "Prensa gráfica",
-      "localidad": "Esquel",
-      "metodo": "WordPress (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (texto comparado)",
-      "publicaciones": 33,
-      "notas": 30,
-      "ejemplo": "https://diariolaportada.com.ar/2026/12/11/prision-perpetua-para-beatriz-del-valle-giorgi-por-el-crimen-de-alejandro-olenik/",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {
-        "Facebook": [
-          "/DiarioLaPortada"
-        ],
-        "Instagram": [
-          "@diario_laportada_esquel"
-        ],
-        "X": [
-          "@LaPortadaDiario"
-        ],
-        "YouTube": [
-          "@laportadadiario2895"
         ]
       }
     },
@@ -1709,7 +1709,7 @@
       "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
       "publicaciones": 5,
       "notas": 4,
-      "ejemplo": "https://www.mdzol.com/politica/2026/11/18/la-camara-de-casacion-redujo-a-14-anos-la-condena-a-jose-alperovich-por-abuso-sexual-1996360.html",
+      "ejemplo": "https://www.mdzol.com/policiales/2026/11/26/condenaron-al-hijo-de-nancy-godoy-a-14-anos-de-prision-por-el-abuso-sexual-de-dos-nenas-1998080.html",
       "primera_deteccion": "2026-10-22",
       "ultima_deteccion": "2026-12-17",
       "redes": {
@@ -2374,7 +2374,7 @@
       "notas": 2,
       "ejemplo": "https://www.anbariloche.com.ar/noticias/2026/12/03/124487-condenaron-a-seis-anos-y-ocho-meses-de-prision-a-un-hombre-por-violentos-asaltos-en-la-comarca-andina",
       "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-11-01",
+      "ultima_deteccion": "2026-12-17",
       "redes": {
         "Facebook": [
           "/ANBariloche"
@@ -2470,6 +2470,23 @@
       }
     },
     {
+      "nombre": "Crónica, Comodoro Rivadavia",
+      "alias": [],
+      "dominio": "diariocronica.com.ar",
+      "url": "https://diariocronica.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "publicaciones": 2,
+      "notas": 2,
+      "ejemplo": "",
+      "primera_deteccion": "2026-10-28",
+      "ultima_deteccion": "2026-12-17",
+      "redes": {}
+    },
+    {
       "nombre": "Diario Huarpe",
       "alias": [],
       "dominio": "diariohuarpe.com",
@@ -2562,8 +2579,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 2,
       "notas": 2,
       "ejemplo": "",
@@ -3630,8 +3647,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -3756,23 +3773,6 @@
       "ejemplo": "",
       "primera_deteccion": "",
       "ultima_deteccion": "",
-      "redes": {}
-    },
-    {
-      "nombre": "Crónica, Comodoro Rivadavia",
-      "alias": [],
-      "dominio": "diariocronica.com.ar",
-      "url": "https://diariocronica.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
-      "publicaciones": 1,
-      "notas": 1,
-      "ejemplo": "",
-      "primera_deteccion": "2026-10-28",
-      "ultima_deteccion": "2026-12-17",
       "redes": {}
     },
     {
@@ -4531,8 +4531,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -4604,7 +4604,7 @@
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-12-05",
-      "ultima_deteccion": "2026-12-08",
+      "ultima_deteccion": "2026-12-17",
       "redes": {}
     },
     {
@@ -4621,7 +4621,7 @@
       "notas": 1,
       "ejemplo": "https://www.diarioelzondasj.com.ar/policiales/condenan-a-un-hombre-a-5-anos-por-abuso-sexual-agravado",
       "primera_deteccion": "2026-12-09",
-      "ultima_deteccion": "2026-12-16",
+      "ultima_deteccion": "2026-12-17",
       "redes": {}
     },
     {
@@ -5478,13 +5478,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-12-04",
-      "ultima_deteccion": "2026-12-10",
+      "ultima_deteccion": "2026-12-17",
       "redes": {}
     },
     {
@@ -5972,8 +5972,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -6126,8 +6126,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://www.primerafuente.com.ar/noticias/133635/confirmaron-condena-alperovich-abuso-sexual-agravado-redujeron-dos-anos-pena",
