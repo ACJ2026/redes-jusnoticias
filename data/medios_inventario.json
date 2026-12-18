@@ -11,9 +11,9 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 199,
-      "notas": 155,
-      "ejemplo": "https://radio3cadenapatagonia.com.ar/aldea-epulef-inaugurara-su-nuevo-edificio-del-juzgado-de-paz/",
+      "publicaciones": 200,
+      "notas": 156,
+      "ejemplo": "https://radio3cadenapatagonia.com.ar/abuso-sexual-en-rawson-un-jurado-popular-no-logro-un-veredicto-y-habra-un-nuevo-juicio/",
       "primera_deteccion": "2026-10-22",
       "ultima_deteccion": "2026-12-18",
       "redes": {
@@ -445,6 +445,39 @@
       }
     },
     {
+      "nombre": "Vivo Trelew",
+      "alias": [],
+      "dominio": "vivotrelew.com",
+      "url": "https://vivotrelew.com",
+      "tipo": "Portal digital",
+      "localidad": "Trelew",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "publicaciones": 47,
+      "notas": 42,
+      "ejemplo": "https://vivotrelew.com/abuso-sexual-agravadado-en-rawson-un-jurado-popular-delibero-durante-siete-horas-no-se-puso-de-acuerdo-en-el-veredicto-y-debera-hacerse-un-nuevo-juicio/",
+      "primera_deteccion": "2026-11-10",
+      "ultima_deteccion": "2026-11-10",
+      "redes": {
+        "Facebook": [
+          "/VivoTrelew"
+        ],
+        "Instagram": [
+          "@vivotrelewok"
+        ],
+        "X": [
+          "@VivoTrelew"
+        ],
+        "YouTube": [
+          "@VivoTrelew"
+        ],
+        "TikTok": [
+          "@vivotrelew"
+        ]
+      }
+    },
+    {
       "nombre": "El Chubut",
       "alias": [],
       "dominio": "elchubut.com.ar",
@@ -474,39 +507,6 @@
         ],
         "TikTok": [
           "@diarioelchubut"
-        ]
-      }
-    },
-    {
-      "nombre": "Vivo Trelew",
-      "alias": [],
-      "dominio": "vivotrelew.com",
-      "url": "https://vivotrelew.com",
-      "tipo": "Portal digital",
-      "localidad": "Trelew",
-      "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
-      "publicaciones": 46,
-      "notas": 41,
-      "ejemplo": "https://vivotrelew.com/el-stj-anulo-la-absolucion-de-un-docente-acusado-de-abuso-infantil-y-ordeno-un-nuevo-juicio/",
-      "primera_deteccion": "2026-11-10",
-      "ultima_deteccion": "2026-11-10",
-      "redes": {
-        "Facebook": [
-          "/VivoTrelew"
-        ],
-        "Instagram": [
-          "@vivotrelewok"
-        ],
-        "X": [
-          "@VivoTrelew"
-        ],
-        "YouTube": [
-          "@VivoTrelew"
-        ],
-        "TikTok": [
-          "@vivotrelew"
         ]
       }
     },
@@ -713,23 +713,6 @@
       }
     },
     {
-      "nombre": "LU17",
-      "alias": [],
-      "dominio": "lu17.com",
-      "url": "https://lu17.com",
-      "tipo": "Radio",
-      "localidad": "Puerto Madryn",
-      "metodo": "Sitemap / índice propio",
-      "estado": "Sin datos en la última consulta",
-      "cobertura": "Sin datos: el índice del sitio no respondió; se conserva el historial previo",
-      "publicaciones": 23,
-      "notas": 23,
-      "ejemplo": "https://lu17.com/contenido/157894/trelew-limitan-el-tiempo-de-un-nino-con-su-abuela-durante-los-viajes-de-su-padre",
-      "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-12-18",
-      "redes": {}
-    },
-    {
       "nombre": "Diario Jornada",
       "alias": [],
       "dominio": "diariojornada.com.ar",
@@ -739,11 +722,11 @@
       "metodo": "Google Noticias y Bing Noticias",
       "estado": "Activo: solo por buscadores",
       "cobertura": "Sin índice propio: se busca por Google Noticias (últimos 45 días)",
-      "publicaciones": 21,
-      "notas": 20,
+      "publicaciones": 24,
+      "notas": 23,
       "ejemplo": "https://www.diariojornada.com.ar/428034/policiales/seis_anos_y_ocho_meses_de_prision__por_dos_robos_agravados",
       "primera_deteccion": "2026-10-30",
-      "ultima_deteccion": "2026-12-15",
+      "ultima_deteccion": "2026-12-18",
       "redes": {
         "Facebook": [
           "Diario Jornada",
@@ -759,6 +742,23 @@
           "/c/DiarioJornadaChubut"
         ]
       }
+    },
+    {
+      "nombre": "LU17",
+      "alias": [],
+      "dominio": "lu17.com",
+      "url": "https://lu17.com",
+      "tipo": "Radio",
+      "localidad": "Puerto Madryn",
+      "metodo": "Sitemap / índice propio",
+      "estado": "Sin datos en la última consulta",
+      "cobertura": "Sin datos: el índice del sitio no respondió; se conserva el historial previo",
+      "publicaciones": 23,
+      "notas": 23,
+      "ejemplo": "https://lu17.com/contenido/157894/trelew-limitan-el-tiempo-de-un-nino-con-su-abuela-durante-los-viajes-de-su-padre",
+      "primera_deteccion": "2026-10-21",
+      "ultima_deteccion": "2026-12-18",
+      "redes": {}
     },
     {
       "nombre": "Examedia",
@@ -896,6 +896,23 @@
       "redes": {}
     },
     {
+      "nombre": "Diario EL NORTE",
+      "alias": [],
+      "dominio": "diarioelnorte.com.ar",
+      "url": "https://diarioelnorte.com.ar",
+      "tipo": "Prensa gráfica",
+      "localidad": "Por verificar",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "publicaciones": 16,
+      "notas": 12,
+      "ejemplo": "https://diarioelnorte.com.ar/farmacias-de-turno-en-san-nicolas-viernes-19-de-diciembre-de-2026/",
+      "primera_deteccion": "2026-11-18",
+      "ultima_deteccion": "2026-12-11",
+      "redes": {}
+    },
+    {
       "nombre": "Madryn Urbana",
       "alias": [],
       "dominio": "madrynurbana.com",
@@ -990,23 +1007,6 @@
           "/@ciudadtvcontenidosok"
         ]
       }
-    },
-    {
-      "nombre": "Diario EL NORTE",
-      "alias": [],
-      "dominio": "diarioelnorte.com.ar",
-      "url": "https://diarioelnorte.com.ar",
-      "tipo": "Prensa gráfica",
-      "localidad": "Por verificar",
-      "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
-      "publicaciones": 15,
-      "notas": 12,
-      "ejemplo": "https://diarioelnorte.com.ar/quienes-cobraran-sus-haberes-este-jueves-17-de-diciembre/",
-      "primera_deteccion": "2026-11-18",
-      "ultima_deteccion": "2026-12-11",
-      "redes": {}
     },
     {
       "nombre": "El Patagónico",
@@ -1273,7 +1273,7 @@
       "notas": 8,
       "ejemplo": "https://laopinionaustral.com.ar/comodoro-rivadavia/caso-ivan-torres-ya-excavaron-ocho-tumbas-en-el-cementerio-oeste-660437.html",
       "primera_deteccion": "2026-11-18",
-      "ultima_deteccion": "2026-12-15",
+      "ultima_deteccion": "2026-12-18",
       "redes": {
         "Facebook": [
           "/opinionaustral"
@@ -2163,7 +2163,7 @@
       "notas": 3,
       "ejemplo": "https://labancaria.org/25-de-noviembre-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-7/",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-14",
+      "ultima_deteccion": "2026-12-18",
       "redes": {}
     },
     {
@@ -4531,13 +4531,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-12-15",
-      "ultima_deteccion": "2026-12-17",
+      "ultima_deteccion": "2026-12-18",
       "redes": {}
     },
     {
@@ -4776,7 +4776,7 @@
       "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
-      "ejemplo": "",
+      "ejemplo": "https://www.europapress.es/sociedad/noticia-celebra-25-noviembre-origen-dia-internacional-eliminacion-violencia-contra-mujer-20261125092213.html",
       "primera_deteccion": "2026-11-26",
       "ultima_deteccion": "2026-12-18",
       "redes": {}
@@ -4891,13 +4891,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-12-01",
-      "ultima_deteccion": "2026-12-17",
+      "ultima_deteccion": "2026-12-18",
       "redes": {}
     },
     {
@@ -4983,6 +4983,23 @@
       "ejemplo": "",
       "primera_deteccion": "2026-11-27",
       "ultima_deteccion": "2026-11-27",
+      "redes": {}
+    },
+    {
+      "nombre": "https://www.infocop.es/",
+      "alias": [],
+      "dominio": "infocop.es",
+      "url": "https://infocop.es",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-12-18",
+      "ultima_deteccion": "2026-12-18",
       "redes": {}
     },
     {
@@ -5174,18 +5191,18 @@
     {
       "nombre": "Junta de Andalucía",
       "alias": [],
-      "dominio": "juntadeandalucia.es",
-      "url": "https://juntadeandalucia.es",
+      "dominio": "sspa.juntadeandalucia.es",
+      "url": "https://sspa.juntadeandalucia.es",
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
-      "primera_deteccion": "2026-12-16",
-      "ultima_deteccion": "2026-12-16",
+      "primera_deteccion": "2026-12-18",
+      "ultima_deteccion": "2026-12-18",
       "redes": {}
     },
     {
