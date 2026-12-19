@@ -1781,17 +1781,6 @@
     "wp_revisado": "2026-11-22"
   },
   {
-    "nombre": "Ambito Financiero",
-    "dominio": "ambito.com",
-    "primera_deteccion": "2026-10-21",
-    "ultima_deteccion": "2026-12-10",
-    "detecciones": 51,
-    "ultima_url": "https://www.ambito.com/informacion-general/25-noviembre-dia-internacional-la-eliminacion-la-violencia-contra-la-mujer-que-se-conmemora-y-origen-la-fecha-n6349144",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-22"
-  },
-  {
     "nombre": "Argentina.gob.ar",
     "dominio": "argentina.gob.ar",
     "primera_deteccion": "2026-11-28",
@@ -2366,88 +2355,6 @@
     "wp_revisado": "2026-12-04"
   },
   {
-    "nombre": "0264Noticias",
-    "dominio": "0264noticias.com.ar",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 43,
-    "ultima_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcXJBRElWc2NRUkV2a05sSzhVMHpPd3JxdWZfaGo3Q0xBYmoteUctdmNKZ3Q2RUhnZmNzTVhJbzdGbzNMdDJ2ZDlaUnBncG5XQ0Jmano4T2FQdzE4aUlnX2V6MFpTWXRCSG1oUGdqaDN1QTdYcGM0bFlacHctUS1IcmUzcXYtSDVuUVpBaC1nOUFuTzdGQTRqQXRYelRrbXAyNHFqbU11aV9XWnBkWDY4Xy1vQWlrWW45elpvbTFJUmhLSGhjYmF0cXZUQlhCdjZQU25IT1RfX0hsdmNQZU1RbFFiWWhfZTRjNVpON05aLXhLVUc5dTg0UUJUWWJZSnVDT2ZXTzNOQdIBjAJBVV95cUxORnA4YWlHZmFsR2EzaWg5cFBLR0pOTnBackV3bVl4NmlxbFp0QUhMQ0IxX1AxaVpxVjV0OXdOQ0pReTNndWpKTlRqN1MtT2w0bWlZOUlCZExpZ2tMZFJ5REZoLVpVUHhOeENYZGVfd2VZQ19XaGhvUHktcTFzd0RZOHI2WHU3T3k1MFZfOWFUUnlPWGY2Z3E5VkRNSTM3QU83Wk94LVltNlhpYkFudE1wZ1c0a2p2dXBSM1ZJTVh1VDUzcVNaM1kxemFuMFBocHZWSUhJNE9ualZhTU5BalJZUXVRUnJ4THVGaTExSlZEWUtEaHllcDFmY1BYNXQ2ME9HdEFDdF91TVRnRDBO?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-26"
-  },
-  {
-    "nombre": "20 Minutos",
-    "dominio": "20minutos.es",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 39,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM3FoV3F0bG1QVTc2TWEwSzBnVkg0NkxtckJZX1RrUFZlOXB3UlNYS1BjdldpRm1HclV1TF9UM3AwT1VjQ1owdmRDdlJEY2Fob1dRMDYyckRnSHp5ZkItb3hJd3ZUVmJXVWE3MnBWMExnM00yN1I5SnhZV1pGWWdJUFExc2dESE4yUUw3Zm4xd1hYLVZlcy02a0FhaW9McUVNY0dwelJKN0NaQnRPTjAtQ1VaWUxlYXQ0RV9UWFNmVWo1WDdLNUdTdGYtSzcxbC02NDd6UVlWTmJjUFE?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "ABC",
-    "dominio": "abc.es",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 44,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ2N2MDdoTDVfTUc3Y210cWNqXy1fU3ljcGxNMDgxMGZnUGlITG9CeW5ES2kxR2VTUllGUXlQTE42YzJOZU50Y1Y3bU1SVFJKc0tyN2t3LXVmN2Y0ZjZDd0otTjR2NVRJaC02ckZJLXVLTmJzQ2xEOWtncFJYc1NYX3lJa05UbUlSWjJDcXhid2xVSDV0R1pPUDktYkpkZGsxMmZXYS1FZk5oclg5SEdvN3FpTUVhUDVn0gG-AUFVX3lxTE1uVUl1MUpxbHBZV1BEaGRBV2N1dlh3eEQ4TUw3dnV4cWFkUVVZR2NWNVF4NnRVMUNJRmpUY3kyZDRsZHlscVYyR0JDMU5WcXFQaTRvT3Q3WF9jcUFxZ2U1aXVrV1JaUm05V0VSenMzZ3hwUi1nUnFMMFg1UFdPNDJNQXluQnExVWNyeFRqWjhLR1NqYkFrUUdFcWlUOEpfSDRhcVFpcktDdWVwczBySThzOGk5N0VQWTd0bjgzQ2c?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "ABC Diario",
-    "dominio": "abcdiario.com.ar",
-    "primera_deteccion": "2026-10-21",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 234,
-    "ultima_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeURSQjZmU3NGZ2hETnVhRDJ5M2xuZW14RFFyN045VHJ5NDBDaVNHTS1qeEpaNl8tejcwcU9VRlRuMXpkSFlaOGdUbmM4Zk55TFVsNDN3eEl4Q3JGbGZyUDZuQlRjLVZYMnJEalNMdk5rMmVrTUpqX3VJX3pLYXl0dUhvbHhQVHExaDkwbmVrYzVlSmlfNmJ6UUw0YmJLX3NuMFFQOUhtbnkyVFZMVVdJX2std0vSAasBQVVfeXFMUHFpNUdBV1pKaW4weVN2NFZqQk9zdUhFc2ZCNFNvTFZjRTdudC1aTHM0VENrWC1tVkIxNG5WQ2tSeE53QXhFVlBrZjRGUW1iemRraWp1Q0I3d0dQak40ZVg1dG8talJYMjdiODZNNWZLQXREc0F1cUFXTWZpZmRMQTVtUFVhMXNWaGpZRUdDdWJRb1ItVVB3c3dOUFh1cW9KaGo2MWZkYTVHU3FJ?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-22"
-  },
-  {
-    "nombre": "ADN Sur",
-    "dominio": "adnsur.com.ar",
-    "primera_deteccion": "2026-10-21",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 283,
-    "ultima_url": "https://www.adnsur.com.ar/politica/andres-giacomone-sera-el-presidente-del-superior-tribunal-de-justicia-de-chubut-en-2027_a6b1ac27764a0ac6dc4bb6cfc",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-22"
-  },
-  {
-    "nombre": "Aire Libre FM 96.3",
-    "dominio": "airelibre.com.ar",
-    "primera_deteccion": "2026-11-10",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 51,
-    "ultima_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdndPUlJRX21hWVNyTEJtSFZ6bklJdmJQSVU0RzRzRWFMUUhSc1FfRG5CUThUdy1SV1lac21LaHFMYnJ0cmpFTTRtdUNzQnl6RGloSWVfRjhfOWFjX1dUTy1FRHkxYktCY09RWkRIWnZvYXVmY3dMRElTb0NyeWtxc2stWXdCZGl5RUJGLTY4VzY2Wjc1bGVLZzk5bWlVVjhBRmZXRDB1TQ?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": true,
-    "wp_revisado": "2026-12-11"
-  },
-  {
-    "nombre": "Ajuntament de Barcelona",
-    "dominio": "ajuntament.barcelona.cat",
-    "primera_deteccion": "2026-12-09",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 19,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjJCU0VWdUZmU1VKTjhLcEgzVVItUm5YR08yVTBsZDlsc2J2OW9BMzhkc1l5NVNiNTZJNzYzcTdZcW1qS2NEc3hjcnp5ZG50VWFKeUpBZkVkYzg0RGZSSk4tLXVIMVM5UTFkWnJTejhwbGlQeER2VlBtQVR0ZTZrY3RTMmxFOVh5THk0MzVLbXVGUlcwUUNTVW1wYnQ2T1VJS2dFQ1JuSHlpekp1Zlp1WnUtTF9YRml5SWRvd29VVzhBOEk3N1llb1BKMVlOdm9lZ3BOX1NRUQ?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-12-09"
-  },
-  {
-    "nombre": "Excmo. Ayuntamiento de Almagro - Ciudad Conjunto Histórico-Artístico",
-    "dominio": "almagro.es",
-    "primera_deteccion": "2026-12-17",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 6,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX3ZfV19QLWx2azVycHdMdFFCM0dOeU41TXlqUlNLLUxVcGFCZHBPYkVkMUhPTmdmTUc1MHNybmdobWs0N003V0tMT2RKWlBCSnY3dFlRaFZ3c0otQUNsOHR5eVdSNVRSVDhQa1ZqM0R3cE40UVFoU3ctV3VmWDVZaU9yZmE3UjdkWm9pWjBjNjdJT05DWl9qV3lINkxTRVFqa0Vqb3R4RjRrVElmLWw1d1A1V2wwRFpPc2JuV3cwMzJ5M0c4b01jMHRFdGdkM2Q2Y2c?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
     "nombre": "Análisis",
     "dominio": "analisisdigital.com.ar",
     "primera_deteccion": "2026-12-09",
@@ -2457,164 +2364,6 @@
     "estado": "seguimiento_google_news",
     "wp": false,
     "wp_revisado": "2026-12-10"
-  },
-  {
-    "nombre": "ANBariloche",
-    "dominio": "anbariloche.com.ar",
-    "primera_deteccion": "2026-10-21",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 104,
-    "ultima_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR2xkcGREcFcxMnRZSlcyandmNTN4Qndwa0pRWFZXZHdPUE1zS3RaMnlPQ1ppRHE1UlpidDhtdlBsSnB6SWtGUWVIUFNQNE5XNFFUUlU4Q2Q1RGVBbHA4ajZkaWNJZDlZXy1qazVKbGRKR1VNTXduTU0takZzUk5NcERuWHZZMnZLekZMU1dwSzk1Tjd0aVlUbER4clhsVDhaUmI2b3NoM3FNcExDY3g0S3BBRzhvTVJUZjZ0M3p0ZENQc09tSU5fdXpzNTPSAdIBQVVfeXFMT0lpU1pkTkpVVDM2UlhYU2QyU01VSTVta19mTUxwNFlPVmFncm9VVWhUVk0tYUF1SHE5M19XRE1yTGQ1WGpVZVQ3dTNIY21peHFfRldpTVlHVTIxT1FGcENZTXk2bDRTQndCdVZsYjF1YmpiMkd1bFdJLXZZVFhjcEtzMTFBMVk4aHFvZG55U1JyeUdKaG0zeFgtWHJvSHRoSDY1Y1V3VFNNQUhQV0UwSmdfUEFQTDZtMzRlV0szcklrNndidGg3SUxETE1KQ2dPdzZB?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-22"
-  },
-  {
-    "nombre": "Argentar Noticias",
-    "dominio": "argentarnoticias.com.ar",
-    "primera_deteccion": "2026-10-30",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 158,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2lpUkJYVWhKdXAtNndlQlZZLTk5RU04dUh1aE01YkFMTm9CRUFtNGpRZnhDSWp2SE15dGU1eTJVaV9TZW13SHc1Z0wtdmZiVng3aHhXU0I1a3NsV05QOHVSTWE0YTBZV192OTFYWXE3aEJHMDkydl9GdWU3a3JCZ3p5dGZVYVd3UVhYZDZhVmFqRkpZYVZmU08tQ3FHd1Q4UGM2T1ZFWXpEUlBibkxfYlJ6SmJrUEhFQURjdWVWMHUxbzA3WVFlSWVKeDI1XzJCZ2FFSlNDVFY2TGo4YzRaaThsTEMtQlRSQmFpMg?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Atresmedia",
-    "dominio": "atresmedia.com",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 40,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZGhBTFhYSnlkbDNLcWpYQ2JIdUEyRTZFbWJHR0lhSTlXdTlGSlpDTmJjUmRiVktyUUJ3YXFHdUx2NXZmRm02LWhXYlNITTRSTGJxdHBJWXVXdWFJMXRscF9WdWxLbzJwb2tsOEtFZV9OdHY4bGRiWmI4VWlWQVlZeWkxVTRWM3ZuUVJzNzdLVnNkT2dRc3NLVlRBWENLOVdqTWpSdk5rVU9fNkJVT2VqOXVFQ1Q4S0kybFJSUEFZdWV2Tzh5bldWRWN6TDd6TVB3RVdUaG01ZGlhR3k50gHcAUFVX3lxTE1oUU41SGNIb0FTU243SHEyOXlyRDFXOEhVY3U4YXRhNEdhV25qSEg2ekNXQ3NWOVhKeHpqTDFJTWRDOVFJSWpzaG5ZMXpzdVp4aWs5VEtVazROVVY2cXBtSlRtdFl1dXVjcEFEclhRaV9fS3djeTA1OFVNd1oxUVhfazVnR09xZHFXdGFDeVdsZFJZeFlCbjdERWlESW5UaW14WEI5NGhWbkxPdzFNX1dQVzdvTFNuVW9kYzYyWVc2dWVadTQza3k5RkhSYzRDbFV6azlRMk5QdF85OS0?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-27"
-  },
-  {
-    "nombre": "Ayuntamiento de Estepona",
-    "dominio": "ayuntamiento.estepona.es",
-    "primera_deteccion": "2026-12-16",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 9,
-    "ultima_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3NsaGpiTGtBb2V4cDZrdDRoazEtOGxpTE95UmNPRzBCamJaS3B2bzI3RGtLNVcxWjBzRnQ2UEJicV9DMG1YMlhLUXNSa0ktZ2pQNDBmWG1waGxkR0RONHphTWV3YjNTUmNxczlmc0l3LWpqZ044aVB4ckNUdUcxY1puVEV3dXZBdVIza1pmdXlFSXdDZTc4T2wxSHRzdThNenBkd1NZb2dyYnhwbEdGcXhB?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "STEC Cantabria",
-    "dominio": "cantabriastec.org",
-    "primera_deteccion": "2026-12-09",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 19,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVZFV19nYlY0YnJEN09LaUVJdHZGdTE5QnFWNEVnLUtUZnFWUXZncXFnVnZsMVZNV3ZnZ2VGUDdFN0dTeE1XZktrNUZRQWg1ZVZGWE5CM3F5RmxnUmZBRElhSW5WaFV6bGt6bnlMWWZiUXJwcWJqNDUwVXJLa2wtY09xeWdxUTR6MHJCVzBydHZ5RDJwbUhnbTlqX005cGRwUEk1RldTeEFfR205T0FXU0pIQkNsQ1c3ejFBN19WQlViUQ?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": true,
-    "wp_revisado": "2026-12-09"
-  },
-  {
-    "nombre": "caritas.org",
-    "dominio": "caritas.org",
-    "primera_deteccion": "2026-11-27",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 26,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0VobmNzVHVNZ243MnJQV09SbWhEcXNZQ1ZCY1Nkckl4TFpYN29yZWdDWTVVeWRKMDVfY3JqeURtS2FzQ1Q2XzRQZldqV0tlZU0wdGQ5UWNxR2xCZ0l6SlFZMk5JRXhqUG1vZTVkMnRkX0R0S095Q1VZek80aEMzMU9KMV8wWG9XWGNGUmNSWmNpWm0yelR3em9JUll3bWtRT28tUEljbXN3WTVkalFRbGRrblVpU3lN?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": true,
-    "wp_revisado": "2026-11-27"
-  },
-  {
-    "nombre": "Ayuntamiento de Caspe",
-    "dominio": "caspe.es",
-    "primera_deteccion": "2026-12-04",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 25,
-    "ultima_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1dpVGdaVEVMcWhfR0FOc192N01BcUZDVWxZM2dpQmZPTEZ4MmdsOE9PSk1Pb0VRTE9tVEJSS1l4ekFPSXNyVXVBSy1qVm1Fek55NFRpakxYQktCLWJhMGJfQ1EyRTNQUERXYTFjQVlOc0o5d20wcDgtSmJmWnhrV3RFQUFsUXc2Rkg5cnhuWXpZSDZ1R3liQg?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "CCOO Servicios",
-    "dominio": "ccooservicios.es",
-    "primera_deteccion": "2026-12-14",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 11,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlJQTXlMOXlhMWVadWVRUHE2ZmdtRjJ2WDZ6RTc3bUdnN08zLXJCbTB4bC1ZbUFPbFZhTXpuTk4yVDFlcXgtWHhoaG9uR1pyWXdIX1BFX1dUWlpNYlF6UHdQalI4cU9IbVVSUWljRXZhUXdybk9IeU9KZkllWTVFdFgzUmNTc1RyMlhNMVpMejdHOWFIV0VtY0pJTlRNenpZeG5ZQ0piQ19vVm5ublpYdWkwWk1OMWtldy1z?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Cholila Online",
-    "dominio": "cholilaonline.ar",
-    "primera_deteccion": "2026-12-17",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 6,
-    "ultima_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2dKUjlEUkpjTnRIQTJSQi16aElNdFpqUG5PY1RZSnMtMHBmeV85ZVNLYmdfT3JQYThvX2RfbE9RM0FIOGFicUZua0tZLTNkQW5KLTFBaExMOGdCdF8xSkRSeXlydlZBX0Z0c0p0WnFwQ2FsRjdBSmhONnZkYnpYSTJDNFpQdkhyTkhJTEpB?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "unmissions.org",
-    "dominio": "colombia.unmissions.org",
-    "primera_deteccion": "2026-12-16",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 9,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUxHU0k3N1NZWmcycVpqNVdjOXdGaG1PUnBrQkc1MWc1YWt2N3NrQ2ZDcVJOVnBYTi1odmNRLUxCejRwQ0cyeXowdjdKZHBNcE4yUkJzSnpvMXAweTJmTG5YY2NBMmcwTi1BZFFfeXd1QTdjeFFEcC0xT0F5bEpqb0UxRFFjdXFXMHJFRVRuLTJkMUtGUVI4a09HTDVYQmxNb3pxNUhvdHQtMGFpUXczQmxVamp2SGJCZVdv?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-12-16"
-  },
-  {
-    "nombre": "Comodoro 24",
-    "dominio": "comodoro24.com.ar",
-    "primera_deteccion": "2026-10-21",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 597,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVJDVEVQVXhwRUtkblJVTWxpYlBLbDg5WU0zM0UwcjhSRzRER0diX0ZpeFFjblZxZVRVNTFxRE9MMlpIYXljYTdraHpwRXBRNXAtOU1FNENYWXBRNTVWSFpCZlhDV25HMFJSallKZWhoTFlGNjUyZVRuSkF3YnJpdXZ5Tms0X21FZ2doRUJjVmwwUWZ6WExPTWRZT0tfbnlMNDR0MW1kQVp0d1U?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Senado de la Republica",
-    "dominio": "comunicacionsocial.senado.gob.mx",
-    "primera_deteccion": "2026-12-17",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 6,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTjRPS1lXNHFLNkNXN2ZYc0ZsUzJ2TExVSURyZkNwakZGZVVKLUxxeWJ5dlFIaDlWeHBwcldUY2NBNUFIazVia0xnNTR0VzNMLVA1Y1pGQXYzUlYxa2ZfRTFUN2hkaENrLW5XMGMtSjFCbXh5VzE0VzRUZkc2YkxZRHJqaHQ4ZkRsSHlscVdPZFpmSmtXY2dJMjcycnBKRmNWTWtKOS1SUlEtaVJZZXBLV2FINkl2eHdBY0R5NkotWGhwSENEejd3dE95UTROYTFTOVVBT2xnZFF2Q1E2RlVrN29LUndNNjNWNzNUYXhxZUdZa01hYzd2c2Zad1lVN2JnVjZoaVpvTV9JZlU?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Defensoria del Pueblo Peru",
-    "dominio": "defensoria.gob.pe",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 44,
-    "ultima_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWpfZjJCbUFxSnBsdlFGc1B3dFFJWTg0ODFTdF94Yk1tTklKQjduQ0h2dmtOUUxEVFdkM29XSWg1OXczOVBaRUZIVFRBTFhDdllqYzFQc0J5bDRWSXFTc2ZGS0Z6d2RkQTktdmppeno0WUlPYlB2a1oxYkNfbVBYSkFkRktTaHNDVkN5QlhIeEFrb2NuSmxydDFfYVhZVWs?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "desarrollozonal.com",
-    "dominio": "desarrollozonal.com",
-    "primera_deteccion": "2026-12-04",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 28,
-    "ultima_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdndIYndVVHlTMnUwY3g3QUpkSXB2WXFYa0RmOU8ycVFiejVla2RFVTZXcnc4ODRxS0dtU21OdVlmNGYyNDlLMWpFUGUtNlVKRFR1cHdqenF0Y0ZLUWU3N1VDMWx5MTB5LTZ2UHJySG1nRERVeEJCR2tlek82T1RMMGlNOHRGZDRKRjJmU3I2bkhZZw?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": true,
-    "wp_revisado": "2026-12-04"
-  },
-  {
-    "nombre": "Universidad Austral de Chile",
-    "dominio": "diario.uach.cl",
-    "primera_deteccion": "2026-12-01",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 15,
-    "ultima_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1BNS0c3N0hrd1R1OG5fMHhGQUJmU1F4dmxKUWV3anluVno3UTduaVYzdnJlbmtDTmpOSU1MenZOT3ctT2ZqTUVrR19WUDk0QldrdTFOSFRUU1E4MUhaMmQ5MU9DQThQbS15ZzJONF9ZS0Y4bUxNZlNBb2ZWSFU3MV9NVnRPamJ5TUhoMkZnNXhrRVlLWVlDQnRqOGJKX0NjbjJYZHh3?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Crónica, Comodoro Rivadavia",
-    "dominio": "diariocronica.com.ar",
-    "primera_deteccion": "2026-10-28",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 30,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeFlhNkNndTlWcHRmVEJqSU01d2FlRFhYSmZ0RmJOam5XRWliVGpfZ2NYVWVic2JZUFpDWUIzWnJQMjNnazZVeUV5WDJUYjJlSDR5NG11WlBYdk05Y0pSVmMtY2I3RURHM2VtTUpuTGV0SC1mSm42YjhpblF1VXRMOVJwMm1DQV83X1hUZlVydmo0Ujg5WWhRWUtRWmdVM2Q3VUVhUjdqeUlLRWpGS0EwUWQyR1R4VWp3S0hhUlVua2xveTDSAcMBQVVfeXFMTXhZYTZDZ3U5VnB0ZlRCaklNNXdhZURYWEpmdEZiTmpuV0VpYlRqX2djWFVlYnNiWVBaQ1lCM1pyUDIzZ2s2VXlFeVgyVGIyZUg0eTRtdVpQWHZNOWNKUlZjLWNiN0VERzNlbU1KbkxldEgtZkpuNmI4aW5RdVV0TDlScDJtQ0FfN19YVGZVcnZqNFI4OVloUVlLUVpnVTNkN1VFYVI3anlJS0VqRktBMFFkMkdUeFVqd0tIYVJVbmtsb3kw?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-28"
   },
   {
     "nombre": "El Zonda",
@@ -2628,127 +2377,12 @@
     "wp_revisado": "2026-12-10"
   },
   {
-    "nombre": "Diario Jornada",
-    "dominio": "diariojornada.com.ar",
-    "primera_deteccion": "2026-10-30",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 8,
-    "ultima_url": "https://www.diariojornada.com.ar/429025/magazine/aldea_epulef_ya_cuenta_con_nuevo_juzgado_de_paz",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-30"
-  },
-  {
-    "nombre": "Diario Judicial",
-    "dominio": "diariojudicial.com",
-    "primera_deteccion": "2026-10-21",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 583,
-    "ultima_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONDN2Y2tpZDZUMDNETk1vSEwyTXVuWnJmd0Zid1RFamJ4aGZMSDY2eDlYZ0I5T0FFa3FZMTVZY0huVmhhREdJRmlnWjBOTDNnSGVKMzBhei00SHM5S2NRdHFtLV9acmhCeXVZdGpHaTYxUUw1dzBCSF9leWttRzVGNmZteGQ1dHZSb2s5Vm8zR1dSMjNPSVE?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-24"
-  },
-  {
-    "nombre": "Diario Tiempo Digital - 9 de Julio",
-    "dominio": "diariotiempodigital.com",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 24,
-    "ultima_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWFFyVmF4WGE1Qjh1X0E5SEVZWkYyaWZ3M19WSFczNmtCVGRDYlJvT3RvWkh6Ykk1cE9pR3RWaFhxT0VqODZUX2M4NUxZOElmdDd1dE1raUVEbjljemI1YlRPdm1sdk5rRUN6MFBUNU40QlFKelNBTmw4dHhqWUttMzBydThhNmtjMFdwXzZjZF9nSkZFeXZJMnFiUFV5NHNPSmo4OHBwY0F0QXBKOG9GaDduRjY0bHJrcEVrUUp5MDB6cTg2bkE?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-26"
-  },
-  {
-    "nombre": "Diario UNO",
-    "dominio": "diariouno.com.ar",
-    "primera_deteccion": "2026-11-10",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 38,
-    "ultima_url": "https://www.diariouno.com.ar/politica/marcha-mendoza-el-dia-internacional-la-eliminacion-la-violencia-contra-la-mujer-n1620027",
-    "estado": "visto_en_historial",
-    "wp": false,
-    "wp_revisado": "2026-12-11"
-  },
-  {
-    "nombre": "Discapnet - El Portal de las Personas con Discapacidad",
-    "dominio": "discapnet.es",
-    "primera_deteccion": "2026-11-29",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 34,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkJ1N002WGhGbUFnaUJHR1Ywbk1GVzJBMWFVc2tsa0VtSDJaWlRUdEJuczhMMVNaTmpHRFVQYUVCMW9iTU5vNWJoTEZ5bG9lOE5CRmU2QWpJSHBGY21yM2J5MGd1WmdwTGVOSWRoYVo5X0E1R3AzdC1aNW9VZmdLZGNOSktRakVhUU1NUGg4VTMwZ3p0OTY5M3dIUld5eUhNMWc?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "DW.com",
-    "dominio": "dw.com",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 48,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONm42VVNtZ0lkejh0N203WTRoSlgzNGctUWEwY04zQmJLWnNvX291Wkx5ZllMbHFhTkZ2OGdTUlNaaWxhMEVRTHpVckxQMWlpRUkwMGU2bFN6Y3JHVG8wZUtqdlF6ckxITHduWXNLQ0p2OTJjVVFvQ2szcTFMOXpVRDJIZFpldG96ZU00Z1UzbVhMR2hkYnd6VWhyQ3ZNMjZfWUpMVGE5VHh5VDFiQ3ZNX016ZlR6WFc4cHZsVS1iOHNGTDFMTWlxNnFMa1Q5dkRtVXlCRTczNTRaZE3SAdsBQVVfeXFMUGZqX0tnWjhjcE1uR2cyc3FiTGlTc2c3OXlvel94cmFDekRoNjVpQTFiQ1hfR0FPREJBUnhSald5bmF0MlFabkwyZHJ6ekcwMkZacWlGM2dURnU1OGFkRlVZMHF0elVCZG83YWxwQWVZWEdNNWN6anp4eGstdzhzT2FmaHkydnVYMHpaZGF1MDk0V1ZkTVhka2ppR2xfREszMlhwOUt1MHJuVTlEVno4bEpGN2xKNnhLMFJ2NlR3dzdUNHlJMVJOWUw4NlAtZm1ONXdPSGUtLTVDQ1o4?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-26"
-  },
-  {
-    "nombre": "EAPN España",
-    "dominio": "eapn.es",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 26,
-    "ultima_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRU9CWmNJZzBodWxTNDRib2l1UGlWTERLYnI1ZUphM2ZhcC1ENjhTdVVYaWxhdVlfZUpETFRVeXhuV2l2RERKNFpSd1lnbWY0RGsxd0pXWUpiWk9ZRGxmWWRuVGNROGhTd0hpTnBRZEthU2tpZjVUWVZyM0pZREo2bGh4aHp5TEN4cHQ1TXBqZV9TVGhVV2lkcVRWdktfTDAzZmVVcklRNFR1ejhJ?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
     "nombre": "Ecuador 221",
     "dominio": "ecuador221.com.ec",
     "primera_deteccion": "2026-11-26",
     "ultima_deteccion": "2026-12-18",
     "detecciones": 41,
     "ultima_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1dfNnd3QVRqWUhRUW9reUhEcHA4Vm9UcGVLMU1KUS0xMTVQc2V4Y3lva0xZUlZfNFB0UXEzNVJSVVNVU0VTWGxyRjRCZHF2dFNqeWRiVFJGcWFNb2NjeFVUT2RFeG5zVV9ScEZ5ank3YnFUS3kzQVVaZ3ctbER3VHpYYTIyLUxIb3I5ZFYwb3R3VXFmVDhKNWd0MXU?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Universidad Nacional de Cuyo",
-    "dominio": "educacion.uncuyo.edu.ar",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 47,
-    "ultima_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHZwRm1KY2NFdXhnc0ZBdld2S3FjRDBzSk4yUHhTWUwtNDhJNFZ6SkNXV0hlWFY4a2t2RnNYeU04VjdWX0ZkVDN0bUV0bGVnWEI0YkN4cC1MdHVRRVgtLWZTeGxoUm9XUlJlT0RpRHo3VDNnUGJLdE5MWlk4RnFWbWlNcHFzT1FCY2d0cnNHMEI0cjhUTWlBTnFFQ3ZLMUxTN2xZY19R?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-26"
-  },
-  {
-    "nombre": "el1.com.ar",
-    "dominio": "el1.com.ar",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 44,
-    "ultima_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZGV0YWYyb2NTeDAzV2s3VlIxa0kzeXd2ckg4blR1cmdDSGJKUmlSUXFIMlAxVmhUWUZ6a3VBV3Q4LUFjSG9fdG9XYmhaUFh5Ti1FUmNLQkxWSzlSdVZRdGNVVjhkSDAxY0dSaVRUMHdXbUtmYlJFWWFkSWFmSG9SOE9nSW9UNEFzajUwcVNFeDcwYjkybk9IQ1NvM3BJRzF5c1Q0S0VPbUxhQ21XOEVrcWR4enVLVDl3dm54OFU3SQ?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": true,
-    "wp_revisado": "2026-11-26"
-  },
-  {
-    "nombre": "El Ancasti",
-    "dominio": "elancasti.com.ar",
-    "primera_deteccion": "2026-12-15",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 10,
-    "ultima_url": "https://www.elancasti.com.ar/policiales/catamarca-fue-sede-la-ultima-reunion-del-ano-la-comision-directiva-jufejus-n627976",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-12-16"
-  },
-  {
-    "nombre": "El Diario Web",
-    "dominio": "eldiarioweb.com",
-    "primera_deteccion": "2026-10-22",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 167,
-    "ultima_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1JRMGZPU2RHTEIzNjRkT1ZDN29fTWFwTmhWWDU5V0Z3aGFadzVJUEt5cWIxT1ptS2ZkanhreE9qaVE5WWhhRGhidzR6aUpKdWxPem9EREFaM21pTl81LUNMX2E2WjdoZXVmODNHVXV5WkNJSkFBMkJ1N0h2a3FrUnVFUlMyLUVaNnh3SHczX2I0VDdNWUFleC0xYjl3TVFGS21lRmF5SWotV3d3MTdDdUtWeDktemdPSmlIaTQ1Y2MxNXE3Nmc?oc=5",
     "estado": "seguimiento_google_news"
   },
   {
@@ -2769,18 +2403,9 @@
     "ultima_deteccion": "2026-12-18",
     "detecciones": 1,
     "ultima_url": "https://www.elindependiente.com.ar/pagina.php?id=388329",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Elonce.com",
-    "dominio": "elonce.com",
-    "primera_deteccion": "2026-11-10",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 40,
-    "ultima_url": "https://www.elonce.com/sociedad/dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer.htm",
-    "estado": "visto_en_historial",
+    "estado": "seguimiento_google_news",
     "wp": false,
-    "wp_revisado": "2026-12-11"
+    "wp_revisado": "2026-12-18"
   },
   {
     "nombre": "El Tiempo",
@@ -2794,66 +2419,6 @@
     "wp_revisado": "2026-12-06"
   },
   {
-    "nombre": "El Tribuno de Jujuy",
-    "dominio": "eltribunodejujuy.com",
-    "primera_deteccion": "2026-12-05",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 9,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS2lQRUpURVpmNHM3VDlNMGFKV01BQ0ZjeFpOLTU2cFBBV1dsZWxpYm0yX3NCY3JMMm93dUJTekV1ZWFWZnpmSGtjT1IxZnVNTEwzUUJZazNYeWRGYnZ1eDhWc2Y1ZmJHcG5NQ0ZONVpBN0VVMkZEQjJWNDFUdlMwNm53QWpZaGEtUVZqN3RlZGlRem1yc3h1ZUl1T25VTzZybjdPX1pZLTN0ZVNCWGJWY2NyY3BDc2RielE5dEFQZTVIQ3lNTThFeWRkZEY4a2VHTXJucUNqUFM1UWZaOS0wNEdR0gHnAUFVX3lxTE1LejZDbUtieDJFSHVIUG5jbnJKMXlRRXRsRVhkeTE3MkJncFljM3dxOFgyTl9lc2Z6QmtaMVk1eTZOb2J0M3cyT1JBRUE4ZEswUmZoVXluNW4xalJfaTd1c2F3MjJWV0hfLUZneXdVNnRyTmpXYXVYc3otNkFIbUZoRjNHb0hheDhwdlRTa3lPYnB4Qml2b0h0aVVuQlZtN1ZyeV9HM2EtdEstbEpXaUVVVlY0SXN5Y191ZFNxci0zWnRMRE9jZkd6YjFnZHZ3T0dsMlBmdHFjWEIwTllpUkdVcW42M3JIYw?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-12-05"
-  },
-  {
-    "nombre": "Municipalidad de Esperanza",
-    "dominio": "esperanza.gob.ar",
-    "primera_deteccion": "2026-12-16",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 9,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWmhjVDd4TzZ4N0pwSGZQQVEtOGx0QlNYWkkzUlRuSTlKNXN4eHl5VUZxR1pWbTNhakt2YUh1eS1xSGVZbFVhWnplMUw0S01jT2dnR3dCa1VRN2pybkF0MjBvRG93cjNhYjZJb1p1OVZDb3FYcmcyOGFWLXVZbTJ2UXFDdlJlbGp2V2ZXaUp3RDhHa0RrblBVSDA0cjh2X24wa0ZwdWtsX09CaTdGdVEzSHl5YTE0cVlKYjhsN05LMmdES1U?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Europa Press",
-    "dominio": "europapress.es",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 40,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOXJaY2F6TUpxZC01dURXd1YxUmI5ODctSVlpUmYtN0Z6VDJ1bnpJdWpvZFIyc3RIdGlWTnI0TEhNTVBVMUxKRzRnTTkwY0ZKdDZvZUVqV25JZHBCOHlTRFEyZzFlVXRnMWpIQlFvTVBxU2RUNTk5c0FxZnFhRWhtYnEyLVdoZ2syNHNqdU5FbjlKZEZ6a0s5aXI1aHNtMmZKZ1FUcUVZSE9wdkhHZGdzZ1NKNllKUkdlOVFhU09jSXpsaU1wS2hCeE5VeFRmZEtoLTlHbkNNXzJ5dlRI?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "examedia.com.ar",
-    "dominio": "examedia.com.ar",
-    "primera_deteccion": "2026-10-21",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 130,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WUEtIZzJaVXFsVkg5SVlGTEgydkdGenliYzNTalRDRDRYUkxqblhnY0doZEtzNm1Ea3I3RG54S25Ndi1tM0x4aVJEZXFBOWhoWTNjUDYxQjNvbXNZRUE?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-24"
-  },
-  {
-    "nombre": "Flipr.news",
-    "dominio": "flipr.com.ar",
-    "primera_deteccion": "2026-10-21",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 44,
-    "ultima_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT1ZfVGRxM195MFNoWlpaSXZwck91R0pvTDhuNGI5eFAzd2Z3V2dUWHdUS0pqdTJjdkg0d2szY3p4aHFSWEpXMVpZN0R6ZmVBU0FFdUxSRjdiMFFPTFZCUEhVcWJKLTIzcGZnZWdCaktXek5IaGh5b3pZcU5UelE2U2U2MlJoaEN1NVkwbVlqeGtXbVpnX2pERGRHbTRUck84blpmQlhsNUVEa05fWlpV?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": true,
-    "wp_revisado": "2026-11-24"
-  },
-  {
-    "nombre": "Gaceta FM",
-    "dominio": "gaceta.facmed.unam.mx",
-    "primera_deteccion": "2026-11-27",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 40,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY0RzbGRQUlg3ZldIaUhvRC0ydTl4eElsb0lwMVFzZTRIMXNBakZlNVVYM1JOZldhWUNxcUZkcEllZ19IVmhzMjViRmdPUlR0TmxUQmtnX29ZOTJ2cGlMRVJ3NVVfTUIydEtIT2Nqa0ptbHdUb1RzbTB2YnhwaEhaQjNPUXJSZk5ieE1MOTFlb1NCNU1qVXZuTHdyQUduai16QXVOSVlBMHBSMjNjUEYySW44NzZicVc2MnBkTnBheEpPWjF3OGF2ZW1qakc5Y3czU0l0cnUtWERjc3pjZGVXRmZ5OWlmNkFUa2FJ?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
     "nombre": "Gob MX",
     "dominio": "gob.mx",
     "primera_deteccion": "2026-12-01",
@@ -2863,256 +2428,12 @@
     "estado": "seguimiento_google_news"
   },
   {
-    "nombre": "Secretaría Distrital de Gobierno de Bogotá",
-    "dominio": "gobiernobogota.gov.co",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 25,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjVuYVZNZ0NBdlFYY3k3ZFA4bHRxRWNCWWZwUjNmcElTUElkWUo0RlBfQjJ0VDRReVg5WjA0cFBsRHpJLTRPOTB4bUw5YkJISkdJdEIxZE9PSEFSM3NQUXE0YzZNaFY4cU1jejZkM0E1RVQtNWVURTcxZ0lLUE16T3A4dDRWUzg1?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "GUB.UY",
-    "dominio": "gub.uy",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 47,
-    "ultima_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTE1qVk1feEhxQlU2ZHA4V1VpeHFBYnJ2U2hjUUFSMVZhdGJaYWxja0JJODVTdnVzbXl1VGF5VlBfNmhBU25acXFxbVhrNUVUTTBYUm5XRHRwbGs0RXp4WkJaazNRV2tsWWxMdUREanJpNkNaWHdVM09MOXZVZ2pYa0NIVnkxTWJuR1YyU19iODAzTFdwdzFfTllBNFNfc3VQWWNqcThtWHhiaTFKUVgtS21senpMcTRHVENVcHE2YWkwOFBLME5j?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Infobae",
-    "dominio": "infobae.com",
-    "primera_deteccion": "2026-10-21",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 122,
-    "ultima_url": "https://www.infobae.com/peru/2026/11/25/dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-cual-es-el-origen-de-la-fecha-y-que-cifras-enfrenta-peru/",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-22"
-  },
-  {
-    "nombre": "https://www.infocop.es/",
-    "dominio": "infocop.es",
-    "primera_deteccion": "2026-12-18",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 2,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTF9ndFBjTVRWazRId0VnRWxva29MR2JqWHNNM21EeGhSVy1uRVhpT3R0eGFXVk9GaDlYVFpmLVhsb1FBck5sVUJERE5sLVBQTU11N2VPQjZFTGFFT0ZYZU10ZnNyeWh3OThJTzBiYzNXZDFPYTNUQU5xbFkzb2UzSkp6N1RIaWZucC1JV2ZSdW9ySk42bUNQQVNUS2xacDZLWXBHZGkwcW9JMHdMRFgwZjJLWS02dnl2cVpSOUEzbzZLZDVHLVg1eHpmcEdUdVJuSWtLMnBHYjZRZw?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Inforadiomontanaleonesa - Inforadiomontanaleonesa",
-    "dominio": "inforadiomontanaleonesa.com",
-    "primera_deteccion": "2026-12-05",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 13,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRUFkOXBtTVdiN19MNUlVSUFzWTdlblpiWTNYLWZfdDNhRE9MNEZKeEczNUUzRF9Idkt6WVJQOEd0bTBrVXlJTjVSMDQ5VzFDQ1ZfeklNWFBuWWRHa0ZmQXlxcVBmelE1MkVjcUN1cWYwN1NhWGtveWl4YVYxX2xla1pWM3dCaF9Kd2pUQVJmaF9uSjFuOHJBV0xXcGR6Qi14SEZFODNScWxLeFMxS1pvZ0g2bzlpRHc4SE9VUW84UFBZOWpBT2NfN1FELTlKcjdPWEdUcQ?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-12-05"
-  },
-  {
-    "nombre": "Infovallefertil",
-    "dominio": "infovallefertil.com",
-    "primera_deteccion": "2026-12-10",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 9,
-    "ultima_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnRmU3ZMZmZEQXBsUTFTUmtFY0xhWm5IN0h5c0hUT1pGclNqMmtvLUw3azhRcTdXeG5wdjhXbTFUaUVJUFVPVkNfYXN0dEtkZTc0Z1lNaU9kY0l2bU52Sk5CaERKd1BoNHA5dDBJU3dMbzk2LWpRVFZtdWl5WXA5OE5JQ3A2YU5LMkdmSHduejlfNFgyZ1JkRzJ4TWx4ZG950gGYAUFVX3lxTE9nWERNdEo1Wnhuc2NxdzRCMjBLejgwaUsxbkZsQ3NrYWFiVGdhX0RjSnBDZWNVeXF4MFhSalpIOVV6MWtoSzBEeVM1cmZFUGNQMlZyRHEzQ1dYUDl2RFFBVk1TRFpyQUpSTmE2VnN5LXdMQ3VrNncyeThIdDFubTRmX3B1Q3hfUUE1Y0JUMGRtNjVSZ0FvNUFr?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-12-11"
-  },
-  {
-    "nombre": "La Bancaria",
-    "dominio": "labancaria.org",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 12,
-    "ultima_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU3Jma0RSdEkxVVY1bXBRa0NFb2xYMlU0b21IMHVqekhMeVlYa1hNLWNaXzVVRHptTDY4NVREU3h4WVdvM2ZQUS1MOGdxY29LZkJXcWZ4b2d6b01PdUFPOU41Ym1IcWxVSExjcjgyRUtMWDZZZDh2SUxlZFg3bnY5TmNVU09kSFpuTmttRV9MbWpxN09FQzJMVFFMZEZQV24wY0hWSWQ0bk55bm5PVGc?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": true,
-    "wp_revisado": "2026-11-28"
-  },
-  {
-    "nombre": "LA GACETA",
-    "dominio": "lagaceta.com.ar",
-    "primera_deteccion": "2026-11-18",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 37,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdFpZVmNKZU1QdTRGTmZFVXBBeUJXdk5TQlYzamt4MnJ1dlgzTHNSdER1RmlmaTBmb3JHY011YlQzRHU3VGpxNXZNZHJ2dHRPM1h5WFdKdWZ4SEZtQkNsTFJRMW5WWGxISU55ZV8zLUNnUUVVdUhHci10LUhzUTljYlZGYWJwaU14OERxSElFLUNRMjBUWUN0NzNBOUlkTW5zVm1oQzYxMHpxZkw2dmtNUlV1eV83TWpJc3p5TFdNYzRINmtYT0I0Ykt4bjI3WUptWkVEQWNJbTdxaGNqWHgzWElhaHlmVVN3U2NDa1l3eWZmSFA5dFAzREhoUW9BWDTSAYQCQVVfeXFMTmNmNFR2WTh6UHdqTEtuWWJ1b1dsNURWeUdHZXdfQTRLejhUQ3FNZkZHdWF3WkE5WmVJZlJPN25jRHlnV1NmbXBFX0IzQ2NlWnZ1QlFwV3d6YXp5aURRS0ZxSzVwU3dlc0hvVWFGdXB3MEltX1RFR05UZ1lSV19JQkY0TXl5Z2pKQjh2WnVxRjBrY0JEdWlESzlWMXlzbms2R2puQU9QMnU3S2NLLXlDV1VQU2FjRlFnaFpuSDNRc1lmU3lXRzhjVmxXSEJuQk81Y3VhYk5pdjlyanRFU1lnNFFjSktGMWZpOFNxWkF2Ql9TOVh5dG9qZ2daRWFGRGJ3RU8yME0?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-19"
-  },
-  {
-    "nombre": "La Opinión Austral",
-    "dominio": "laopinionaustral.com.ar",
-    "primera_deteccion": "2026-11-18",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 59,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZlRmTTlNN2wzWFZiaWJ1R1NWZ2o1bXdMbUlNUXU2SWdSVkpHSHN2cl8wMlNMRUVaVW00dFliX2llVXdxYkhVLVVJSWh5a1hpd1JuTDRuMXYzMVlVNThkUzVjUHZCa241YTRSeHFTVElRWU8yR284T2x4T3BZMm1qZ21zZFczN0trMmJ2MVVUTnBWZWNMRE1oYzMybWpqZ0oxUk1xLVdYRU01Z0labWl5ZzZtV3phcGJtMll3SFpaZFZpVTBnSXVwMnJCYlloQURlMTRqWUw4aHhheGxKQU5vblRIUXRMZll3cGZaeUp3MTFrVHIyeTBHQQ?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-18"
-  },
-  {
     "nombre": "Villa de la Orotava",
     "dominio": "laorotava.es",
     "primera_deteccion": "2026-12-11",
     "ultima_deteccion": "2026-12-18",
     "detecciones": 15,
     "ultima_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0hMTF9USVBLWU90Zm9GSy1iNWNEZndqU0I3YTk0OGVGY2VuTHVDM1NETTU1Nk13UTR6ZXg1VEdsZFAzMUdGRGVoa3VqczE1RjUzaDN3YUY5MlVvVDA5SDZGWlFWLU9YUkZZQloyOU9qb2pjTGY0SHNiclFlWW5QZ3Q2bGxhaG8zT0VhT3E3c0JwSUthQW84V3R3MHEwYjR5WEpDN2RXdGxyeTQ?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "La Posta Comodorense",
-    "dominio": "lapostacomodorense.com.ar",
-    "primera_deteccion": "2026-11-17",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 268,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbFJiSnQtczZSTjdyRUx6TWxuaU0ybi1maFU2a0hMdlV1YmJRV3VLclU1QkxTTG55RGdtX3J1LU9JMFUwYS1mVkpHNEZhMTkxekVMU2JqbEpEU0hMS1ZObnFQbG9IX0RXVXFTZV9TLVdMS3ZjX3RQSHRFNU9Hc0RMOV9udnNfdFB1RF9mSl9yLVJ1aTVhUFh6VTNHOEJBazNlY2hwV29aQ3ZSTkF3RmJxc19YRQ?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "lasflores.gob.ar",
-    "dominio": "lasflores.gob.ar",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 36,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM0pqMmg3aDBRN0pMaXFZZ0ZicDd2UVJLeWVpYW1nb3hUeFJrMDlQVlNXaDFOZk1wVHY0UWJTWG55SDVCTTRmajluWHRNb0twWlZhckxYT3JXSExFdTRWdVVISVZPU1ZjMWhfY3c5eVk5S254dFRFNDlHaEI4TTloZXo5amJNem8xczhhUEkxMHZGWVhjbjhNb0RWOEg5b0haSmhWWlNGZ1E4eW1UZmRrUzFRbl9ldWN3cnc?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "La Tribuna de Talavera",
-    "dominio": "latribunadetalavera.es",
-    "primera_deteccion": "2026-12-05",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 27,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT2QtVnE1VUdYUV9uTUdsNjItb2h6SFBDb1Nfb1FCYXVpTFpVdlNnYW5SZHlBeWk1MHNFeERsd0hMc0xMenllS3hHZzlRTFpLakZUeDR6NTVMUEhBbHRyWTF4ODY4a0Fscm11TlhYcGZ0OEd0ZVlEVWUwbjNmbWZORXlLd3JkX0NFWEVRWF85Z3VwRW9OekJPSmhtOEZiZGJpVmduVjFfNEh0dmwwaVhnQmVrcU9hMlBXYy1nWEJjYkwySXl5SEtnd3NCYnhHekgwOXdFV0Y3YXNOVG9QMjNqMA?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Legislatura Querétaro",
-    "dominio": "legislaturaqueretaro.gob.mx",
-    "primera_deteccion": "2026-12-02",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 23,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaWhSdUVlbFo5TkNLaFliMm5QN1E0MWF5UnZnZHhLNko2ZE42SUgxckNNZ3R2NTJodWV1Qm1RanNNamF5TDUtaHA0ZWN6VS0zNGdHcnRvN3lmUjFiSVZjcFNWc1B1emkzcnc0NUJYb0xScWtBM0oyOHJPMlV3N1pMVk80cjJzUDh5cmpJVTBFTi1ET2hEc3hsM3NDVm1Zd20zVzJkNmE3YXVHOENHN1N0LUl3QlBTVGE0TU5FX3R6bV9QTGM4QWp5X2F0bkNLdWlfVjdPUGpsY3lfU0JJTUluaWNFeXdZbVg4TmlkRkZCYUM0eFM2U1poT0FYVjU?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Litigio Periodismo Judicial",
-    "dominio": "litigio.com.ar",
-    "primera_deteccion": "2026-12-05",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 22,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ1V5Um9YU3RUTF9MeVBwTDBvMXpMOFh1eTloZnl5dEdmb01TR1daZEg3ZkpUUVoyWHhJZTVCRndOMDhRdFAyalZDaUtNd2lDZHNmTkREWlBRTXd4aUkwR0xPT1QyT1lBY2lickllLXBYWF9YTUVSYWVjQXRRdktNMTdrVnNNZGRYT2FuekM2ek5KN0tRcW81QzVscF9YNmZmdVlpYmF4dVNneVQwQ2FObmJYcjJHMGFNUVpTbHNETlEwM3M?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": true,
-    "wp_revisado": "2026-12-05"
-  },
-  {
-    "nombre": "LU17",
-    "dominio": "lu17.com",
-    "primera_deteccion": "2026-10-21",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 657,
-    "ultima_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNXVfRGZlbEgwZ2ZVcFZoTGVnRkZPeDU0dmZ2ZGRmVnc2U2V6SE9sYTZNb1pzSEdlTDVPVWwwWkZScU42cTZEV2hOV2pObjVjTnJWU1Z1bEdVLWlPVDNmNDZnbnZJdjYzcm9PQ1EzbFdpaVVsakJSVlhUUUNaeHZfWTZ5RlltdjFtNUtwZFJpb25iZV9yVzVVZkFEQWN3eGN2dlA3azZHdDE4NzhQZ3BzNG1xcnRXY2VMb1lBazBtSW1PZWRZUUpyM0lVQmlpeDg?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-24"
-  },
-  {
-    "nombre": "Madryn Ahora",
-    "dominio": "madrynahora.com",
-    "primera_deteccion": "2026-11-17",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 105,
-    "ultima_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOGFOeWdzaEZnajdnVjBUWnpGRzRETTZ5YkYtMV9uaWJQM1ktT0tiTEhNV0R1TjQycHVVTjdGQmNPajhvc0M0SF9xQ3ZaWDVpdWZLaVBQR1Z2THN5VDVqTXNSSVllNGFXYVFVNDAtbjRPMjM2UE1nYm9xamhFQXd4dlpfcVBuUkdIQWdSUndUSjRuWm40YVR5SV8tc1lUMWU2S0h5V29FRlZLdjZ0TzVxdFZVYUJjN2FGTmxaVjN5d2VFczBzcnlkV1dlWHo1c1BRbGkzcEFiWS15d9IB1gFBVV95cUxNZElOd2JJY1V3cGFaQVZsSS1FcnJPczJYRUNaY0d3MUh5Nzc1QTlBWVk5cHIwbGNsNXAzaEZBVHNYU2syOEhmaFdxcjVrOXhkbUZHU1Vta2Uwb3RkLTJjcmRMejZFQnA5RGRlMEhzbGJMc3Y0LTQ1MWJDT0dOcGQ2MmxCZTU3WEppaWNOamxxb2VsME01a0J6OThQN0tlY19JTEgxQWRHZ0lBbi1SQmp6RERXbGFqNnpCcEo1cjh5RkdRTzZ6U3dwZkFPd08xb0VlMWJCbzRR?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-12-18"
-  },
-  {
-    "nombre": "mdz online",
-    "dominio": "mdzol.com",
-    "primera_deteccion": "2026-10-22",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 56,
-    "ultima_url": "https://www.mdzol.com/policiales/2026/11/26/condenaron-al-hijo-de-nancy-godoy-a-14-anos-de-prision-por-el-abuso-sexual-de-dos-nenas-1998080.html",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-24"
-  },
-  {
-    "nombre": "Portal Educativo DGE",
-    "dominio": "mendoza.edu.ar",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 36,
-    "ultima_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEx5cE5QRkQzNm90MmpVYktVNG9Iek9JQThCMkI2cFFNTklVWmdQQ09IQ3UwSktEY2s1MjN0d0tVRnJocE9Ha1N0ajN3eE5lWm9LRXdrZnN6TDJLWkhUY3NYWE1yMzM0Q3AwNXRGOEJwUnRnMXhCM2dWLUdYM2VvbVNYdkhFZzhNWDcwU1JHWWt5aEp3dDFybkdGRzZFVFdibXRMbEpmLWQ3SVRBdzJ5Sg?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": true,
-    "wp_revisado": "2026-11-28"
-  },
-  {
-    "nombre": "mpfchubut",
-    "dominio": "mpfchubut.gov.ar",
-    "primera_deteccion": "2026-12-17",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 7,
-    "ultima_url": "https://www.mpfchubut.gov.ar/centro-de-noticias/lago-puelo/se-desarrolla-en-lago-puelo-un-juicio-por-jurados-por-multiples-hechos-de-violencia-de-genero",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Municipalidad de Arica",
-    "dominio": "muniarica.cl",
-    "primera_deteccion": "2026-12-17",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 6,
-    "ultima_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGxFYzNNdVpCWm50NFFxYjJUUE1vTVFQaWhVd3Y5WkRYT29mZ2N0RGNPVzB0LUYyQ0loTzVadkdqMGUyYldpaVpnc2NxRlJDYm9lZHFGMVBmM2EwaDZNS3NKQjRTcW9KMEoxcEN4c292UExNTElXTU1ONmY1U05VeTJIMXpUMnJ6dUxVNkRDanV6R0V2cHNLbjYyeGlNT2lxSXVoWTNPZWh6enRLWkZmSnEtYm9ueENmSW12SGQzenRwakhk?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Parlamentario",
-    "dominio": "parlamentario.com",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 18,
-    "ultima_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGVPd29SWUhLZDB5UWE0SDNzR2NNQ21CcjNZZkFJNW03a0VkUktFT1ZfNS03X3NUYVlUTGN5TEJjSVFXRzlFaElRZnNMdW9pYjg2OXpTOFNsckUzUFhVdEZURExJWDB5cmx5OFVzUXJ3NldQbTVxZ2ZvUjg2RzNhbExLRklBYXZPVzVTUFRwUFd6LTBkSkZyZWpkV19Jb2JERS04Yg?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": true,
-    "wp_revisado": "2026-11-27"
-  },
-  {
-    "nombre": "Pilar a Diario",
-    "dominio": "pilaradiario.com",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 27,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVnVFSHlja0RseS11cTMxX2FHZGU0STF3dWlYRHFHM3Y1U0Q3QUR1bG1xb1JXYXBTT3dqaUFjZ0VjYTY2djNYUmttQVJrdklkeE5Cb1U5Zms2Wng1VVFnQWc0RjlPYnpDTHhGY1pGTUp0Zm9YZzVlUmM1OWRvQUphZzZiNUY2YWw2aGdUcldoWWhpWUMtdEFQYVJGSUY4ei0wcEZJclhpZEV4Y0oxZVdocFk3UdIBuAFBVV95cUxQeU9kT1FLcFlQdzgyY0lNb0M5YnUzWkZJdy1GNzZnbUdPTWJuRWE0bG1jbDJ0UGpGNEJkY0FLaEM5dWppSWVEUHFNbmlVU0R4cFNDTGFSU2ZSUzAxSXVYdTUtYl9LY3dxX2RJbERfbnJ3QVh3WWJBc2dFS2NnTmd5SGNtOWY1SVNIa3RuSXc4SWpaLW93TjZyR3NaeGtKVW1YUE9wVkRQSXNYRXBJem54ZnBtZzNNcUJx?oc=5",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-28"
-  },
-  {
-    "nombre": "Plano Informativo",
-    "dominio": "planoinformativo.com",
-    "primera_deteccion": "2026-12-12",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 15,
-    "ultima_url": "https://planoinformativo.com/1184267/25n-dia-internacional-de-la-eliminacion-de-la-violencia-contra-las-mujeres",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-12-12"
-  },
-  {
-    "nombre": "Policía Nacional de Colombia",
-    "dominio": "policia.gov.co",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 39,
-    "ultima_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQmlreFRQdE9GYXdDazZ2VWVRRUhpbUFkUG1ndGV3QlFmX1F4MlcwMkdHaWd5TlFUM0hla1FzNUxSQmtSTVFXdDk3VjFPOXVFdV84RHBFOEJkdTNkNHVaTEZacTBSVUlMcW15SFlhTGpLWmJuQ3pfc2RRSlFxcWt5MkZQR25YMUZVTGpfb0Vsd0tPMWdYNGc?oc=5",
     "estado": "seguimiento_google_news"
   },
   {
@@ -3125,44 +2446,6 @@
     "estado": "seguimiento_google_news",
     "wp": false,
     "wp_revisado": "2026-12-14"
-  },
-  {
-    "nombre": "Radio 3 Cadena Patagonia",
-    "dominio": "radio3cadenapatagonia.com.ar",
-    "primera_deteccion": "2026-10-22",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 408,
-    "ultima_url": "https://radio3cadenapatagonia.com.ar/continua-en-trelew-el-juicio-por-el-violento-robo-a-farmacia-gutierrez/",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Reporte Índigo",
-    "dominio": "reporteindigo.com",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 10,
-    "ultima_url": "https://www.reporteindigo.com/cdmx/marcha-25n-en-cdmx-colectivas-protestan-en-el-marco-del-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-20261125-0101.html",
-    "estado": "seguimiento_google_news",
-    "wp": false,
-    "wp_revisado": "2026-11-27"
-  },
-  {
-    "nombre": "RTVE.es",
-    "dominio": "rtve.es",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 39,
-    "ultima_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcDcxTl9ZdDc3X1FqRi1ZUkNvQlhwZTh6OHd0eWkxV1lJUTRVb1k3NUNHSzZUQzZyVDJGLXMzZmlmRkVyYWNINnRaQVhxcWRZbl9wRkNYQnpVZFJENDNIdWlGWk9CYXZWY010emdYRGZzcnJNR0ctQzZsMlNlU0w0bndoSnZPd1FvdlFZWFVLdXFyXzl0SlRHTW1tYU5oVG1qSlo1WXo3eU10MldkblVIYWJoSk1IM3QwckE?oc=5",
-    "estado": "seguimiento_google_news"
-  },
-  {
-    "nombre": "Servicio Penitenciario Bonaerense",
-    "dominio": "spb.gba.gob.ar",
-    "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 43,
-    "ultima_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUi1TWEdIQmVuVnU2TGg1TmF2UkNNV193X01qSnBfWk5lNnhLMlZxbHB3Vi1YeWhkbWVmUkRYUUFubkJkVDNQRk5Dcl9JY3BYWTN4Yk80a2ZFLWpkNThJcldIbzBqQ2JNMDc4VDBvMGtEWkpHTF9fUzVFSlVqQlkyelV5NTVTanE3OVB0dUo0Mzhldm04NFV4cTBnNmpEVnRKMXNlNHZybU51ekpWbEZET2dfdjRXVFF3SkdLMzQ1YjlTbXF0WU1HSTdSUmE?oc=5",
-    "estado": "seguimiento_google_news"
   },
   {
     "nombre": "Junta de Andalucía",
@@ -3183,11 +2466,739 @@
     "estado": "seguimiento_google_news"
   },
   {
+    "nombre": "0264Noticias",
+    "dominio": "0264noticias.com.ar",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 44,
+    "ultima_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcXJBRElWc2NRUkV2a05sSzhVMHpPd3JxdWZfaGo3Q0xBYmoteUctdmNKZ3Q2RUhnZmNzTVhJbzdGbzNMdDJ2ZDlaUnBncG5XQ0Jmano4T2FQdzE4aUlnX2V6MFpTWXRCSG1oUGdqaDN1QTdYcGM0bFlacHctUS1IcmUzcXYtSDVuUVpBaC1nOUFuTzdGQTRqQXRYelRrbXAyNHFqbU11aV9XWnBkWDY4Xy1vQWlrWW45elpvbTFJUmhLSGhjYmF0cXZUQlhCdjZQU25IT1RfX0hsdmNQZU1RbFFiWWhfZTRjNVpON05aLXhLVUc5dTg0UUJUWWJZSnVDT2ZXTzNOQdIBjAJBVV95cUxORnA4YWlHZmFsR2EzaWg5cFBLR0pOTnBackV3bVl4NmlxbFp0QUhMQ0IxX1AxaVpxVjV0OXdOQ0pReTNndWpKTlRqN1MtT2w0bWlZOUlCZExpZ2tMZFJ5REZoLVpVUHhOeENYZGVfd2VZQ19XaGhvUHktcTFzd0RZOHI2WHU3T3k1MFZfOWFUUnlPWGY2Z3E5VkRNSTM3QU83Wk94LVltNlhpYkFudE1wZ1c0a2p2dXBSM1ZJTVh1VDUzcVNaM1kxemFuMFBocHZWSUhJNE9ualZhTU5BalJZUXVRUnJ4THVGaTExSlZEWUtEaHllcDFmY1BYNXQ2ME9HdEFDdF91TVRnRDBO?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-26"
+  },
+  {
+    "nombre": "20 Minutos",
+    "dominio": "20minutos.es",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 40,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM3FoV3F0bG1QVTc2TWEwSzBnVkg0NkxtckJZX1RrUFZlOXB3UlNYS1BjdldpRm1HclV1TF9UM3AwT1VjQ1owdmRDdlJEY2Fob1dRMDYyckRnSHp5ZkItb3hJd3ZUVmJXVWE3MnBWMExnM00yN1I5SnhZV1pGWWdJUFExc2dESE4yUUw3Zm4xd1hYLVZlcy02a0FhaW9McUVNY0dwelJKN0NaQnRPTjAtQ1VaWUxlYXQ0RV9UWFNmVWo1WDdLNUdTdGYtSzcxbC02NDd6UVlWTmJjUFE?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "ABC",
+    "dominio": "abc.es",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 45,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ2N2MDdoTDVfTUc3Y210cWNqXy1fU3ljcGxNMDgxMGZnUGlITG9CeW5ES2kxR2VTUllGUXlQTE42YzJOZU50Y1Y3bU1SVFJKc0tyN2t3LXVmN2Y0ZjZDd0otTjR2NVRJaC02ckZJLXVLTmJzQ2xEOWtncFJYc1NYX3lJa05UbUlSWjJDcXhid2xVSDV0R1pPUDktYkpkZGsxMmZXYS1FZk5oclg5SEdvN3FpTUVhUDVn0gG-AUFVX3lxTE1uVUl1MUpxbHBZV1BEaGRBV2N1dlh3eEQ4TUw3dnV4cWFkUVVZR2NWNVF4NnRVMUNJRmpUY3kyZDRsZHlscVYyR0JDMU5WcXFQaTRvT3Q3WF9jcUFxZ2U1aXVrV1JaUm05V0VSenMzZ3hwUi1nUnFMMFg1UFdPNDJNQXluQnExVWNyeFRqWjhLR1NqYkFrUUdFcWlUOEpfSDRhcVFpcktDdWVwczBySThzOGk5N0VQWTd0bjgzQ2c?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "ABC Diario",
+    "dominio": "abcdiario.com.ar",
+    "primera_deteccion": "2026-10-21",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 237,
+    "ultima_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeURSQjZmU3NGZ2hETnVhRDJ5M2xuZW14RFFyN045VHJ5NDBDaVNHTS1qeEpaNl8tejcwcU9VRlRuMXpkSFlaOGdUbmM4Zk55TFVsNDN3eEl4Q3JGbGZyUDZuQlRjLVZYMnJEalNMdk5rMmVrTUpqX3VJX3pLYXl0dUhvbHhQVHExaDkwbmVrYzVlSmlfNmJ6UUw0YmJLX3NuMFFQOUhtbnkyVFZMVVdJX2std0vSAasBQVVfeXFMUHFpNUdBV1pKaW4weVN2NFZqQk9zdUhFc2ZCNFNvTFZjRTdudC1aTHM0VENrWC1tVkIxNG5WQ2tSeE53QXhFVlBrZjRGUW1iemRraWp1Q0I3d0dQak40ZVg1dG8talJYMjdiODZNNWZLQXREc0F1cUFXTWZpZmRMQTVtUFVhMXNWaGpZRUdDdWJRb1ItVVB3c3dOUFh1cW9KaGo2MWZkYTVHU3FJ?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-22"
+  },
+  {
+    "nombre": "ADN Sur",
+    "dominio": "adnsur.com.ar",
+    "primera_deteccion": "2026-10-21",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 284,
+    "ultima_url": "https://www.adnsur.com.ar/politica/andres-giacomone-sera-el-presidente-del-superior-tribunal-de-justicia-de-chubut-en-2027_a6b1ac27764a0ac6dc4bb6cfc",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-22"
+  },
+  {
+    "nombre": "Aire Libre FM 96.3",
+    "dominio": "airelibre.com.ar",
+    "primera_deteccion": "2026-11-10",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 52,
+    "ultima_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdndPUlJRX21hWVNyTEJtSFZ6bklJdmJQSVU0RzRzRWFMUUhSc1FfRG5CUThUdy1SV1lac21LaHFMYnJ0cmpFTTRtdUNzQnl6RGloSWVfRjhfOWFjX1dUTy1FRHkxYktCY09RWkRIWnZvYXVmY3dMRElTb0NyeWtxc2stWXdCZGl5RUJGLTY4VzY2Wjc1bGVLZzk5bWlVVjhBRmZXRDB1TQ?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": true,
+    "wp_revisado": "2026-12-11"
+  },
+  {
+    "nombre": "Ajuntament de Barcelona",
+    "dominio": "ajuntament.barcelona.cat",
+    "primera_deteccion": "2026-12-09",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 20,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjJCU0VWdUZmU1VKTjhLcEgzVVItUm5YR08yVTBsZDlsc2J2OW9BMzhkc1l5NVNiNTZJNzYzcTdZcW1qS2NEc3hjcnp5ZG50VWFKeUpBZkVkYzg0RGZSSk4tLXVIMVM5UTFkWnJTejhwbGlQeER2VlBtQVR0ZTZrY3RTMmxFOVh5THk0MzVLbXVGUlcwUUNTVW1wYnQ2T1VJS2dFQ1JuSHlpekp1Zlp1WnUtTF9YRml5SWRvd29VVzhBOEk3N1llb1BKMVlOdm9lZ3BOX1NRUQ?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-12-09"
+  },
+  {
+    "nombre": "Excmo. Ayuntamiento de Almagro - Ciudad Conjunto Histórico-Artístico",
+    "dominio": "almagro.es",
+    "primera_deteccion": "2026-12-17",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 7,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX3ZfV19QLWx2azVycHdMdFFCM0dOeU41TXlqUlNLLUxVcGFCZHBPYkVkMUhPTmdmTUc1MHNybmdobWs0N003V0tMT2RKWlBCSnY3dFlRaFZ3c0otQUNsOHR5eVdSNVRSVDhQa1ZqM0R3cE40UVFoU3ctV3VmWDVZaU9yZmE3UjdkWm9pWjBjNjdJT05DWl9qV3lINkxTRVFqa0Vqb3R4RjRrVElmLWw1d1A1V2wwRFpPc2JuV3cwMzJ5M0c4b01jMHRFdGdkM2Q2Y2c?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Ambito Financiero",
+    "dominio": "ambito.com",
+    "primera_deteccion": "2026-10-21",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 52,
+    "ultima_url": "https://www.ambito.com/informacion-general/25-noviembre-dia-internacional-la-eliminacion-la-violencia-contra-la-mujer-que-se-conmemora-y-origen-la-fecha-n6349144",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-22"
+  },
+  {
+    "nombre": "ANBariloche",
+    "dominio": "anbariloche.com.ar",
+    "primera_deteccion": "2026-10-21",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 105,
+    "ultima_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR2xkcGREcFcxMnRZSlcyandmNTN4Qndwa0pRWFZXZHdPUE1zS3RaMnlPQ1ppRHE1UlpidDhtdlBsSnB6SWtGUWVIUFNQNE5XNFFUUlU4Q2Q1RGVBbHA4ajZkaWNJZDlZXy1qazVKbGRKR1VNTXduTU0takZzUk5NcERuWHZZMnZLekZMU1dwSzk1Tjd0aVlUbER4clhsVDhaUmI2b3NoM3FNcExDY3g0S3BBRzhvTVJUZjZ0M3p0ZENQc09tSU5fdXpzNTPSAdIBQVVfeXFMT0lpU1pkTkpVVDM2UlhYU2QyU01VSTVta19mTUxwNFlPVmFncm9VVWhUVk0tYUF1SHE5M19XRE1yTGQ1WGpVZVQ3dTNIY21peHFfRldpTVlHVTIxT1FGcENZTXk2bDRTQndCdVZsYjF1YmpiMkd1bFdJLXZZVFhjcEtzMTFBMVk4aHFvZG55U1JyeUdKaG0zeFgtWHJvSHRoSDY1Y1V3VFNNQUhQV0UwSmdfUEFQTDZtMzRlV0szcklrNndidGg3SUxETE1KQ2dPdzZB?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-22"
+  },
+  {
+    "nombre": "Argentar Noticias",
+    "dominio": "argentarnoticias.com.ar",
+    "primera_deteccion": "2026-10-30",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 159,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2lpUkJYVWhKdXAtNndlQlZZLTk5RU04dUh1aE01YkFMTm9CRUFtNGpRZnhDSWp2SE15dGU1eTJVaV9TZW13SHc1Z0wtdmZiVng3aHhXU0I1a3NsV05QOHVSTWE0YTBZV192OTFYWXE3aEJHMDkydl9GdWU3a3JCZ3p5dGZVYVd3UVhYZDZhVmFqRkpZYVZmU08tQ3FHd1Q4UGM2T1ZFWXpEUlBibkxfYlJ6SmJrUEhFQURjdWVWMHUxbzA3WVFlSWVKeDI1XzJCZ2FFSlNDVFY2TGo4YzRaaThsTEMtQlRSQmFpMg?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Atresmedia",
+    "dominio": "atresmedia.com",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 41,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZGhBTFhYSnlkbDNLcWpYQ2JIdUEyRTZFbWJHR0lhSTlXdTlGSlpDTmJjUmRiVktyUUJ3YXFHdUx2NXZmRm02LWhXYlNITTRSTGJxdHBJWXVXdWFJMXRscF9WdWxLbzJwb2tsOEtFZV9OdHY4bGRiWmI4VWlWQVlZeWkxVTRWM3ZuUVJzNzdLVnNkT2dRc3NLVlRBWENLOVdqTWpSdk5rVU9fNkJVT2VqOXVFQ1Q4S0kybFJSUEFZdWV2Tzh5bldWRWN6TDd6TVB3RVdUaG01ZGlhR3k50gHcAUFVX3lxTE1oUU41SGNIb0FTU243SHEyOXlyRDFXOEhVY3U4YXRhNEdhV25qSEg2ekNXQ3NWOVhKeHpqTDFJTWRDOVFJSWpzaG5ZMXpzdVp4aWs5VEtVazROVVY2cXBtSlRtdFl1dXVjcEFEclhRaV9fS3djeTA1OFVNd1oxUVhfazVnR09xZHFXdGFDeVdsZFJZeFlCbjdERWlESW5UaW14WEI5NGhWbkxPdzFNX1dQVzdvTFNuVW9kYzYyWVc2dWVadTQza3k5RkhSYzRDbFV6azlRMk5QdF85OS0?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-27"
+  },
+  {
+    "nombre": "Ayuntamiento de Estepona",
+    "dominio": "ayuntamiento.estepona.es",
+    "primera_deteccion": "2026-12-16",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 10,
+    "ultima_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3NsaGpiTGtBb2V4cDZrdDRoazEtOGxpTE95UmNPRzBCamJaS3B2bzI3RGtLNVcxWjBzRnQ2UEJicV9DMG1YMlhLUXNSa0ktZ2pQNDBmWG1waGxkR0RONHphTWV3YjNTUmNxczlmc0l3LWpqZ044aVB4ckNUdUcxY1puVEV3dXZBdVIza1pmdXlFSXdDZTc4T2wxSHRzdThNenBkd1NZb2dyYnhwbEdGcXhB?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "STEC Cantabria",
+    "dominio": "cantabriastec.org",
+    "primera_deteccion": "2026-12-09",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 20,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVZFV19nYlY0YnJEN09LaUVJdHZGdTE5QnFWNEVnLUtUZnFWUXZncXFnVnZsMVZNV3ZnZ2VGUDdFN0dTeE1XZktrNUZRQWg1ZVZGWE5CM3F5RmxnUmZBRElhSW5WaFV6bGt6bnlMWWZiUXJwcWJqNDUwVXJLa2wtY09xeWdxUTR6MHJCVzBydHZ5RDJwbUhnbTlqX005cGRwUEk1RldTeEFfR205T0FXU0pIQkNsQ1c3ejFBN19WQlViUQ?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": true,
+    "wp_revisado": "2026-12-09"
+  },
+  {
+    "nombre": "caritas.org",
+    "dominio": "caritas.org",
+    "primera_deteccion": "2026-11-27",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 27,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0VobmNzVHVNZ243MnJQV09SbWhEcXNZQ1ZCY1Nkckl4TFpYN29yZWdDWTVVeWRKMDVfY3JqeURtS2FzQ1Q2XzRQZldqV0tlZU0wdGQ5UWNxR2xCZ0l6SlFZMk5JRXhqUG1vZTVkMnRkX0R0S095Q1VZek80aEMzMU9KMV8wWG9XWGNGUmNSWmNpWm0yelR3em9JUll3bWtRT28tUEljbXN3WTVkalFRbGRrblVpU3lN?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": true,
+    "wp_revisado": "2026-11-27"
+  },
+  {
+    "nombre": "Ayuntamiento de Caspe",
+    "dominio": "caspe.es",
+    "primera_deteccion": "2026-12-04",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 26,
+    "ultima_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1dpVGdaVEVMcWhfR0FOc192N01BcUZDVWxZM2dpQmZPTEZ4MmdsOE9PSk1Pb0VRTE9tVEJSS1l4ekFPSXNyVXVBSy1qVm1Fek55NFRpakxYQktCLWJhMGJfQ1EyRTNQUERXYTFjQVlOc0o5d20wcDgtSmJmWnhrV3RFQUFsUXc2Rkg5cnhuWXpZSDZ1R3liQg?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "CCOO Servicios",
+    "dominio": "ccooservicios.es",
+    "primera_deteccion": "2026-12-14",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 12,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlJQTXlMOXlhMWVadWVRUHE2ZmdtRjJ2WDZ6RTc3bUdnN08zLXJCbTB4bC1ZbUFPbFZhTXpuTk4yVDFlcXgtWHhoaG9uR1pyWXdIX1BFX1dUWlpNYlF6UHdQalI4cU9IbVVSUWljRXZhUXdybk9IeU9KZkllWTVFdFgzUmNTc1RyMlhNMVpMejdHOWFIV0VtY0pJTlRNenpZeG5ZQ0piQ19vVm5ublpYdWkwWk1OMWtldy1z?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Cholila Online",
+    "dominio": "cholilaonline.ar",
+    "primera_deteccion": "2026-12-17",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 7,
+    "ultima_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2dKUjlEUkpjTnRIQTJSQi16aElNdFpqUG5PY1RZSnMtMHBmeV85ZVNLYmdfT3JQYThvX2RfbE9RM0FIOGFicUZua0tZLTNkQW5KLTFBaExMOGdCdF8xSkRSeXlydlZBX0Z0c0p0WnFwQ2FsRjdBSmhONnZkYnpYSTJDNFpQdkhyTkhJTEpB?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "unmissions.org",
+    "dominio": "colombia.unmissions.org",
+    "primera_deteccion": "2026-12-16",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 10,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUxHU0k3N1NZWmcycVpqNVdjOXdGaG1PUnBrQkc1MWc1YWt2N3NrQ2ZDcVJOVnBYTi1odmNRLUxCejRwQ0cyeXowdjdKZHBNcE4yUkJzSnpvMXAweTJmTG5YY2NBMmcwTi1BZFFfeXd1QTdjeFFEcC0xT0F5bEpqb0UxRFFjdXFXMHJFRVRuLTJkMUtGUVI4a09HTDVYQmxNb3pxNUhvdHQtMGFpUXczQmxVamp2SGJCZVdv?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-12-16"
+  },
+  {
+    "nombre": "Comodoro 24",
+    "dominio": "comodoro24.com.ar",
+    "primera_deteccion": "2026-10-21",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 603,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLV9LbkwzSk1HU242Z1JtS2F5cjh4dXdveDVVYWdBZ2xjVlpzWG1Yb0pQb3JXVERWRXNYYlY1R29TdXU5ejk1WWFrMWdsUWFRRWU3YkVfVzEwcHA2QkVaeW1PTW1aZzZXbjdmQ05aUmkzZmY2MGh1ZFdld3RUWFZ0SDdVQUVHVjExeTE1NlFxdXFWMDZWUkdFQ1cydklQaTg0WUFxbmw1MlU0VnR4QVlXc0Ywbjh2c3dYTnc?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Senado de la Republica",
+    "dominio": "comunicacionsocial.senado.gob.mx",
+    "primera_deteccion": "2026-12-17",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 7,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTjRPS1lXNHFLNkNXN2ZYc0ZsUzJ2TExVSURyZkNwakZGZVVKLUxxeWJ5dlFIaDlWeHBwcldUY2NBNUFIazVia0xnNTR0VzNMLVA1Y1pGQXYzUlYxa2ZfRTFUN2hkaENrLW5XMGMtSjFCbXh5VzE0VzRUZkc2YkxZRHJqaHQ4ZkRsSHlscVdPZFpmSmtXY2dJMjcycnBKRmNWTWtKOS1SUlEtaVJZZXBLV2FINkl2eHdBY0R5NkotWGhwSENEejd3dE95UTROYTFTOVVBT2xnZFF2Q1E2RlVrN29LUndNNjNWNzNUYXhxZUdZa01hYzd2c2Zad1lVN2JnVjZoaVpvTV9JZlU?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Defensoria del Pueblo Peru",
+    "dominio": "defensoria.gob.pe",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 45,
+    "ultima_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWpfZjJCbUFxSnBsdlFGc1B3dFFJWTg0ODFTdF94Yk1tTklKQjduQ0h2dmtOUUxEVFdkM29XSWg1OXczOVBaRUZIVFRBTFhDdllqYzFQc0J5bDRWSXFTc2ZGS0Z6d2RkQTktdmppeno0WUlPYlB2a1oxYkNfbVBYSkFkRktTaHNDVkN5QlhIeEFrb2NuSmxydDFfYVhZVWs?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "desarrollozonal.com",
+    "dominio": "desarrollozonal.com",
+    "primera_deteccion": "2026-12-04",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 29,
+    "ultima_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdndIYndVVHlTMnUwY3g3QUpkSXB2WXFYa0RmOU8ycVFiejVla2RFVTZXcnc4ODRxS0dtU21OdVlmNGYyNDlLMWpFUGUtNlVKRFR1cHdqenF0Y0ZLUWU3N1VDMWx5MTB5LTZ2UHJySG1nRERVeEJCR2tlek82T1RMMGlNOHRGZDRKRjJmU3I2bkhZZw?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": true,
+    "wp_revisado": "2026-12-04"
+  },
+  {
+    "nombre": "Universidad Austral de Chile",
+    "dominio": "diario.uach.cl",
+    "primera_deteccion": "2026-12-01",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 16,
+    "ultima_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY1BNS0c3N0hrd1R1OG5fMHhGQUJmU1F4dmxKUWV3anluVno3UTduaVYzdnJlbmtDTmpOSU1MenZOT3ctT2ZqTUVrR19WUDk0QldrdTFOSFRUU1E4MUhaMmQ5MU9DQThQbS15ZzJONF9ZS0Y4bUxNZlNBb2ZWSFU3MV9NVnRPamJ5TUhoMkZnNXhrRVlLWVlDQnRqOGJKX0NjbjJYZHh3?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Crónica, Comodoro Rivadavia",
+    "dominio": "diariocronica.com.ar",
+    "primera_deteccion": "2026-10-28",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 32,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeFlhNkNndTlWcHRmVEJqSU01d2FlRFhYSmZ0RmJOam5XRWliVGpfZ2NYVWVic2JZUFpDWUIzWnJQMjNnazZVeUV5WDJUYjJlSDR5NG11WlBYdk05Y0pSVmMtY2I3RURHM2VtTUpuTGV0SC1mSm42YjhpblF1VXRMOVJwMm1DQV83X1hUZlVydmo0Ujg5WWhRWUtRWmdVM2Q3VUVhUjdqeUlLRWpGS0EwUWQyR1R4VWp3S0hhUlVua2xveTDSAcMBQVVfeXFMTXhZYTZDZ3U5VnB0ZlRCaklNNXdhZURYWEpmdEZiTmpuV0VpYlRqX2djWFVlYnNiWVBaQ1lCM1pyUDIzZ2s2VXlFeVgyVGIyZUg0eTRtdVpQWHZNOWNKUlZjLWNiN0VERzNlbU1KbkxldEgtZkpuNmI4aW5RdVV0TDlScDJtQ0FfN19YVGZVcnZqNFI4OVloUVlLUVpnVTNkN1VFYVI3anlJS0VqRktBMFFkMkdUeFVqd0tIYVJVbmtsb3kw?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-28"
+  },
+  {
+    "nombre": "Diario Jornada",
+    "dominio": "diariojornada.com.ar",
+    "primera_deteccion": "2026-10-30",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 9,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ0FteHViaEliMXlpTXBRLWtNbUVPR3BVanlwQjFNZlZZOWdpTjBaem9VMkY5aE5JOWJSMDdlU0V4bmFiZVRKUUVPMzZHdDlhOXN5cFNxRktwMUk5UFJEYlN1UUk2Q3VJRzdGN0VmbWprbi1kM1hQNDQ3bzh6WDJCMW1Ya2ZrOVZqZDYxMVVrRXl6NlhHZDEyZjdzdFJGMFdxY2M5TTd0d0RMQkExYmJFQXU5Yzl0X3VlM2RR?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-30"
+  },
+  {
+    "nombre": "Diario Judicial",
+    "dominio": "diariojudicial.com",
+    "primera_deteccion": "2026-10-21",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 588,
+    "ultima_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONDN2Y2tpZDZUMDNETk1vSEwyTXVuWnJmd0Zid1RFamJ4aGZMSDY2eDlYZ0I5T0FFa3FZMTVZY0huVmhhREdJRmlnWjBOTDNnSGVKMzBhei00SHM5S2NRdHFtLV9acmhCeXVZdGpHaTYxUUw1dzBCSF9leWttRzVGNmZteGQ1dHZSb2s5Vm8zR1dSMjNPSVE?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-24"
+  },
+  {
+    "nombre": "Diario Tiempo Digital - 9 de Julio",
+    "dominio": "diariotiempodigital.com",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 25,
+    "ultima_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWFFyVmF4WGE1Qjh1X0E5SEVZWkYyaWZ3M19WSFczNmtCVGRDYlJvT3RvWkh6Ykk1cE9pR3RWaFhxT0VqODZUX2M4NUxZOElmdDd1dE1raUVEbjljemI1YlRPdm1sdk5rRUN6MFBUNU40QlFKelNBTmw4dHhqWUttMzBydThhNmtjMFdwXzZjZF9nSkZFeXZJMnFiUFV5NHNPSmo4OHBwY0F0QXBKOG9GaDduRjY0bHJrcEVrUUp5MDB6cTg2bkE?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-26"
+  },
+  {
+    "nombre": "Diario UNO",
+    "dominio": "diariouno.com.ar",
+    "primera_deteccion": "2026-11-10",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 39,
+    "ultima_url": "https://www.diariouno.com.ar/politica/marcha-mendoza-el-dia-internacional-la-eliminacion-la-violencia-contra-la-mujer-n1620027",
+    "estado": "visto_en_historial",
+    "wp": false,
+    "wp_revisado": "2026-12-11"
+  },
+  {
+    "nombre": "Discapnet - El Portal de las Personas con Discapacidad",
+    "dominio": "discapnet.es",
+    "primera_deteccion": "2026-11-29",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 35,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkJ1N002WGhGbUFnaUJHR1Ywbk1GVzJBMWFVc2tsa0VtSDJaWlRUdEJuczhMMVNaTmpHRFVQYUVCMW9iTU5vNWJoTEZ5bG9lOE5CRmU2QWpJSHBGY21yM2J5MGd1WmdwTGVOSWRoYVo5X0E1R3AzdC1aNW9VZmdLZGNOSktRakVhUU1NUGg4VTMwZ3p0OTY5M3dIUld5eUhNMWc?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "DW.com",
+    "dominio": "dw.com",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 49,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONm42VVNtZ0lkejh0N203WTRoSlgzNGctUWEwY04zQmJLWnNvX291Wkx5ZllMbHFhTkZ2OGdTUlNaaWxhMEVRTHpVckxQMWlpRUkwMGU2bFN6Y3JHVG8wZUtqdlF6ckxITHduWXNLQ0p2OTJjVVFvQ2szcTFMOXpVRDJIZFpldG96ZU00Z1UzbVhMR2hkYnd6VWhyQ3ZNMjZfWUpMVGE5VHh5VDFiQ3ZNX016ZlR6WFc4cHZsVS1iOHNGTDFMTWlxNnFMa1Q5dkRtVXlCRTczNTRaZE3SAdsBQVVfeXFMUGZqX0tnWjhjcE1uR2cyc3FiTGlTc2c3OXlvel94cmFDekRoNjVpQTFiQ1hfR0FPREJBUnhSald5bmF0MlFabkwyZHJ6ekcwMkZacWlGM2dURnU1OGFkRlVZMHF0elVCZG83YWxwQWVZWEdNNWN6anp4eGstdzhzT2FmaHkydnVYMHpaZGF1MDk0V1ZkTVhka2ppR2xfREszMlhwOUt1MHJuVTlEVno4bEpGN2xKNnhLMFJ2NlR3dzdUNHlJMVJOWUw4NlAtZm1ONXdPSGUtLTVDQ1o4?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-26"
+  },
+  {
+    "nombre": "EAPN España",
+    "dominio": "eapn.es",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 27,
+    "ultima_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRU9CWmNJZzBodWxTNDRib2l1UGlWTERLYnI1ZUphM2ZhcC1ENjhTdVVYaWxhdVlfZUpETFRVeXhuV2l2RERKNFpSd1lnbWY0RGsxd0pXWUpiWk9ZRGxmWWRuVGNROGhTd0hpTnBRZEthU2tpZjVUWVZyM0pZREo2bGh4aHp5TEN4cHQ1TXBqZV9TVGhVV2lkcVRWdktfTDAzZmVVcklRNFR1ejhJ?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Universidad Nacional de Cuyo",
+    "dominio": "educacion.uncuyo.edu.ar",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 48,
+    "ultima_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHZwRm1KY2NFdXhnc0ZBdld2S3FjRDBzSk4yUHhTWUwtNDhJNFZ6SkNXV0hlWFY4a2t2RnNYeU04VjdWX0ZkVDN0bUV0bGVnWEI0YkN4cC1MdHVRRVgtLWZTeGxoUm9XUlJlT0RpRHo3VDNnUGJLdE5MWlk4RnFWbWlNcHFzT1FCY2d0cnNHMEI0cjhUTWlBTnFFQ3ZLMUxTN2xZY19R?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-26"
+  },
+  {
+    "nombre": "el1.com.ar",
+    "dominio": "el1.com.ar",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 45,
+    "ultima_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZGV0YWYyb2NTeDAzV2s3VlIxa0kzeXd2ckg4blR1cmdDSGJKUmlSUXFIMlAxVmhUWUZ6a3VBV3Q4LUFjSG9fdG9XYmhaUFh5Ti1FUmNLQkxWSzlSdVZRdGNVVjhkSDAxY0dSaVRUMHdXbUtmYlJFWWFkSWFmSG9SOE9nSW9UNEFzajUwcVNFeDcwYjkybk9IQ1NvM3BJRzF5c1Q0S0VPbUxhQ21XOEVrcWR4enVLVDl3dm54OFU3SQ?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": true,
+    "wp_revisado": "2026-11-26"
+  },
+  {
+    "nombre": "El Ancasti",
+    "dominio": "elancasti.com.ar",
+    "primera_deteccion": "2026-12-15",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 11,
+    "ultima_url": "https://www.elancasti.com.ar/policiales/catamarca-fue-sede-la-ultima-reunion-del-ano-la-comision-directiva-jufejus-n627976",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-12-16"
+  },
+  {
+    "nombre": "El Diario Web",
+    "dominio": "eldiarioweb.com",
+    "primera_deteccion": "2026-10-22",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 170,
+    "ultima_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1JRMGZPU2RHTEIzNjRkT1ZDN29fTWFwTmhWWDU5V0Z3aGFadzVJUEt5cWIxT1ptS2ZkanhreE9qaVE5WWhhRGhidzR6aUpKdWxPem9EREFaM21pTl81LUNMX2E2WjdoZXVmODNHVXV5WkNJSkFBMkJ1N0h2a3FrUnVFUlMyLUVaNnh3SHczX2I0VDdNWUFleC0xYjl3TVFGS21lRmF5SWotV3d3MTdDdUtWeDktemdPSmlIaTQ1Y2MxNXE3Nmc?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Elonce.com",
+    "dominio": "elonce.com",
+    "primera_deteccion": "2026-11-10",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 41,
+    "ultima_url": "https://www.elonce.com/sociedad/dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer.htm",
+    "estado": "visto_en_historial",
+    "wp": false,
+    "wp_revisado": "2026-12-11"
+  },
+  {
+    "nombre": "El Tribuno de Jujuy",
+    "dominio": "eltribunodejujuy.com",
+    "primera_deteccion": "2026-12-05",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 10,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS2lQRUpURVpmNHM3VDlNMGFKV01BQ0ZjeFpOLTU2cFBBV1dsZWxpYm0yX3NCY3JMMm93dUJTekV1ZWFWZnpmSGtjT1IxZnVNTEwzUUJZazNYeWRGYnZ1eDhWc2Y1ZmJHcG5NQ0ZONVpBN0VVMkZEQjJWNDFUdlMwNm53QWpZaGEtUVZqN3RlZGlRem1yc3h1ZUl1T25VTzZybjdPX1pZLTN0ZVNCWGJWY2NyY3BDc2RielE5dEFQZTVIQ3lNTThFeWRkZEY4a2VHTXJucUNqUFM1UWZaOS0wNEdR0gHnAUFVX3lxTE1LejZDbUtieDJFSHVIUG5jbnJKMXlRRXRsRVhkeTE3MkJncFljM3dxOFgyTl9lc2Z6QmtaMVk1eTZOb2J0M3cyT1JBRUE4ZEswUmZoVXluNW4xalJfaTd1c2F3MjJWV0hfLUZneXdVNnRyTmpXYXVYc3otNkFIbUZoRjNHb0hheDhwdlRTa3lPYnB4Qml2b0h0aVVuQlZtN1ZyeV9HM2EtdEstbEpXaUVVVlY0SXN5Y191ZFNxci0zWnRMRE9jZkd6YjFnZHZ3T0dsMlBmdHFjWEIwTllpUkdVcW42M3JIYw?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-12-05"
+  },
+  {
+    "nombre": "Municipalidad de Esperanza",
+    "dominio": "esperanza.gob.ar",
+    "primera_deteccion": "2026-12-16",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 10,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWmhjVDd4TzZ4N0pwSGZQQVEtOGx0QlNYWkkzUlRuSTlKNXN4eHl5VUZxR1pWbTNhakt2YUh1eS1xSGVZbFVhWnplMUw0S01jT2dnR3dCa1VRN2pybkF0MjBvRG93cjNhYjZJb1p1OVZDb3FYcmcyOGFWLXVZbTJ2UXFDdlJlbGp2V2ZXaUp3RDhHa0RrblBVSDA0cjh2X24wa0ZwdWtsX09CaTdGdVEzSHl5YTE0cVlKYjhsN05LMmdES1U?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Europa Press",
+    "dominio": "europapress.es",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 41,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOXJaY2F6TUpxZC01dURXd1YxUmI5ODctSVlpUmYtN0Z6VDJ1bnpJdWpvZFIyc3RIdGlWTnI0TEhNTVBVMUxKRzRnTTkwY0ZKdDZvZUVqV25JZHBCOHlTRFEyZzFlVXRnMWpIQlFvTVBxU2RUNTk5c0FxZnFhRWhtYnEyLVdoZ2syNHNqdU5FbjlKZEZ6a0s5aXI1aHNtMmZKZ1FUcUVZSE9wdkhHZGdzZ1NKNllKUkdlOVFhU09jSXpsaU1wS2hCeE5VeFRmZEtoLTlHbkNNXzJ5dlRI?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "examedia.com.ar",
+    "dominio": "examedia.com.ar",
+    "primera_deteccion": "2026-10-21",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 134,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WUEtIZzJaVXFsVkg5SVlGTEgydkdGenliYzNTalRDRDRYUkxqblhnY0doZEtzNm1Ea3I3RG54S25Ndi1tM0x4aVJEZXFBOWhoWTNjUDYxQjNvbXNZRUE?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-24"
+  },
+  {
+    "nombre": "Flipr.news",
+    "dominio": "flipr.com.ar",
+    "primera_deteccion": "2026-10-21",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 45,
+    "ultima_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT1ZfVGRxM195MFNoWlpaSXZwck91R0pvTDhuNGI5eFAzd2Z3V2dUWHdUS0pqdTJjdkg0d2szY3p4aHFSWEpXMVpZN0R6ZmVBU0FFdUxSRjdiMFFPTFZCUEhVcWJKLTIzcGZnZWdCaktXek5IaGh5b3pZcU5UelE2U2U2MlJoaEN1NVkwbVlqeGtXbVpnX2pERGRHbTRUck84blpmQlhsNUVEa05fWlpV?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": true,
+    "wp_revisado": "2026-11-24"
+  },
+  {
+    "nombre": "Gaceta FM",
+    "dominio": "gaceta.facmed.unam.mx",
+    "primera_deteccion": "2026-11-27",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 41,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY0RzbGRQUlg3ZldIaUhvRC0ydTl4eElsb0lwMVFzZTRIMXNBakZlNVVYM1JOZldhWUNxcUZkcEllZ19IVmhzMjViRmdPUlR0TmxUQmtnX29ZOTJ2cGlMRVJ3NVVfTUIydEtIT2Nqa0ptbHdUb1RzbTB2YnhwaEhaQjNPUXJSZk5ieE1MOTFlb1NCNU1qVXZuTHdyQUduai16QXVOSVlBMHBSMjNjUEYySW44NzZicVc2MnBkTnBheEpPWjF3OGF2ZW1qakc5Y3czU0l0cnUtWERjc3pjZGVXRmZ5OWlmNkFUa2FJ?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Secretaría Distrital de Gobierno de Bogotá",
+    "dominio": "gobiernobogota.gov.co",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 26,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWjVuYVZNZ0NBdlFYY3k3ZFA4bHRxRWNCWWZwUjNmcElTUElkWUo0RlBfQjJ0VDRReVg5WjA0cFBsRHpJLTRPOTB4bUw5YkJISkdJdEIxZE9PSEFSM3NQUXE0YzZNaFY4cU1jejZkM0E1RVQtNWVURTcxZ0lLUE16T3A4dDRWUzg1?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "GUB.UY",
+    "dominio": "gub.uy",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 48,
+    "ultima_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTE1qVk1feEhxQlU2ZHA4V1VpeHFBYnJ2U2hjUUFSMVZhdGJaYWxja0JJODVTdnVzbXl1VGF5VlBfNmhBU25acXFxbVhrNUVUTTBYUm5XRHRwbGs0RXp4WkJaazNRV2tsWWxMdUREanJpNkNaWHdVM09MOXZVZ2pYa0NIVnkxTWJuR1YyU19iODAzTFdwdzFfTllBNFNfc3VQWWNqcThtWHhiaTFKUVgtS21senpMcTRHVENVcHE2YWkwOFBLME5j?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Infobae",
+    "dominio": "infobae.com",
+    "primera_deteccion": "2026-10-21",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 124,
+    "ultima_url": "https://www.infobae.com/peru/2026/11/25/dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-cual-es-el-origen-de-la-fecha-y-que-cifras-enfrenta-peru/",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-22"
+  },
+  {
+    "nombre": "https://www.infocop.es/",
+    "dominio": "infocop.es",
+    "primera_deteccion": "2026-12-18",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 3,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTF9ndFBjTVRWazRId0VnRWxva29MR2JqWHNNM21EeGhSVy1uRVhpT3R0eGFXVk9GaDlYVFpmLVhsb1FBck5sVUJERE5sLVBQTU11N2VPQjZFTGFFT0ZYZU10ZnNyeWh3OThJTzBiYzNXZDFPYTNUQU5xbFkzb2UzSkp6N1RIaWZucC1JV2ZSdW9ySk42bUNQQVNUS2xacDZLWXBHZGkwcW9JMHdMRFgwZjJLWS02dnl2cVpSOUEzbzZLZDVHLVg1eHpmcEdUdVJuSWtLMnBHYjZRZw?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Inforadiomontanaleonesa - Inforadiomontanaleonesa",
+    "dominio": "inforadiomontanaleonesa.com",
+    "primera_deteccion": "2026-12-05",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 14,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRUFkOXBtTVdiN19MNUlVSUFzWTdlblpiWTNYLWZfdDNhRE9MNEZKeEczNUUzRF9Idkt6WVJQOEd0bTBrVXlJTjVSMDQ5VzFDQ1ZfeklNWFBuWWRHa0ZmQXlxcVBmelE1MkVjcUN1cWYwN1NhWGtveWl4YVYxX2xla1pWM3dCaF9Kd2pUQVJmaF9uSjFuOHJBV0xXcGR6Qi14SEZFODNScWxLeFMxS1pvZ0g2bzlpRHc4SE9VUW84UFBZOWpBT2NfN1FELTlKcjdPWEdUcQ?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-12-05"
+  },
+  {
+    "nombre": "Infovallefertil",
+    "dominio": "infovallefertil.com",
+    "primera_deteccion": "2026-12-10",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 10,
+    "ultima_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYnRmU3ZMZmZEQXBsUTFTUmtFY0xhWm5IN0h5c0hUT1pGclNqMmtvLUw3azhRcTdXeG5wdjhXbTFUaUVJUFVPVkNfYXN0dEtkZTc0Z1lNaU9kY0l2bU52Sk5CaERKd1BoNHA5dDBJU3dMbzk2LWpRVFZtdWl5WXA5OE5JQ3A2YU5LMkdmSHduejlfNFgyZ1JkRzJ4TWx4ZG950gGYAUFVX3lxTE9nWERNdEo1Wnhuc2NxdzRCMjBLejgwaUsxbkZsQ3NrYWFiVGdhX0RjSnBDZWNVeXF4MFhSalpIOVV6MWtoSzBEeVM1cmZFUGNQMlZyRHEzQ1dYUDl2RFFBVk1TRFpyQUpSTmE2VnN5LXdMQ3VrNncyeThIdDFubTRmX3B1Q3hfUUE1Y0JUMGRtNjVSZ0FvNUFr?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-12-11"
+  },
+  {
+    "nombre": "La Bancaria",
+    "dominio": "labancaria.org",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 13,
+    "ultima_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU3Jma0RSdEkxVVY1bXBRa0NFb2xYMlU0b21IMHVqekhMeVlYa1hNLWNaXzVVRHptTDY4NVREU3h4WVdvM2ZQUS1MOGdxY29LZkJXcWZ4b2d6b01PdUFPOU41Ym1IcWxVSExjcjgyRUtMWDZZZDh2SUxlZFg3bnY5TmNVU09kSFpuTmttRV9MbWpxN09FQzJMVFFMZEZQV24wY0hWSWQ0bk55bm5PVGc?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": true,
+    "wp_revisado": "2026-11-28"
+  },
+  {
+    "nombre": "LA GACETA",
+    "dominio": "lagaceta.com.ar",
+    "primera_deteccion": "2026-11-18",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 38,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdFpZVmNKZU1QdTRGTmZFVXBBeUJXdk5TQlYzamt4MnJ1dlgzTHNSdER1RmlmaTBmb3JHY011YlQzRHU3VGpxNXZNZHJ2dHRPM1h5WFdKdWZ4SEZtQkNsTFJRMW5WWGxISU55ZV8zLUNnUUVVdUhHci10LUhzUTljYlZGYWJwaU14OERxSElFLUNRMjBUWUN0NzNBOUlkTW5zVm1oQzYxMHpxZkw2dmtNUlV1eV83TWpJc3p5TFdNYzRINmtYT0I0Ykt4bjI3WUptWkVEQWNJbTdxaGNqWHgzWElhaHlmVVN3U2NDa1l3eWZmSFA5dFAzREhoUW9BWDTSAYQCQVVfeXFMTmNmNFR2WTh6UHdqTEtuWWJ1b1dsNURWeUdHZXdfQTRLejhUQ3FNZkZHdWF3WkE5WmVJZlJPN25jRHlnV1NmbXBFX0IzQ2NlWnZ1QlFwV3d6YXp5aURRS0ZxSzVwU3dlc0hvVWFGdXB3MEltX1RFR05UZ1lSV19JQkY0TXl5Z2pKQjh2WnVxRjBrY0JEdWlESzlWMXlzbms2R2puQU9QMnU3S2NLLXlDV1VQU2FjRlFnaFpuSDNRc1lmU3lXRzhjVmxXSEJuQk81Y3VhYk5pdjlyanRFU1lnNFFjSktGMWZpOFNxWkF2Ql9TOVh5dG9qZ2daRWFGRGJ3RU8yME0?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-19"
+  },
+  {
+    "nombre": "La Opinión Austral",
+    "dominio": "laopinionaustral.com.ar",
+    "primera_deteccion": "2026-11-18",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 60,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZlRmTTlNN2wzWFZiaWJ1R1NWZ2o1bXdMbUlNUXU2SWdSVkpHSHN2cl8wMlNMRUVaVW00dFliX2llVXdxYkhVLVVJSWh5a1hpd1JuTDRuMXYzMVlVNThkUzVjUHZCa241YTRSeHFTVElRWU8yR284T2x4T3BZMm1qZ21zZFczN0trMmJ2MVVUTnBWZWNMRE1oYzMybWpqZ0oxUk1xLVdYRU01Z0labWl5ZzZtV3phcGJtMll3SFpaZFZpVTBnSXVwMnJCYlloQURlMTRqWUw4aHhheGxKQU5vblRIUXRMZll3cGZaeUp3MTFrVHIyeTBHQQ?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-18"
+  },
+  {
+    "nombre": "La Posta Comodorense",
+    "dominio": "lapostacomodorense.com.ar",
+    "primera_deteccion": "2026-11-17",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 273,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbFJiSnQtczZSTjdyRUx6TWxuaU0ybi1maFU2a0hMdlV1YmJRV3VLclU1QkxTTG55RGdtX3J1LU9JMFUwYS1mVkpHNEZhMTkxekVMU2JqbEpEU0hMS1ZObnFQbG9IX0RXVXFTZV9TLVdMS3ZjX3RQSHRFNU9Hc0RMOV9udnNfdFB1RF9mSl9yLVJ1aTVhUFh6VTNHOEJBazNlY2hwV29aQ3ZSTkF3RmJxc19YRQ?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "lasflores.gob.ar",
+    "dominio": "lasflores.gob.ar",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 37,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM0pqMmg3aDBRN0pMaXFZZ0ZicDd2UVJLeWVpYW1nb3hUeFJrMDlQVlNXaDFOZk1wVHY0UWJTWG55SDVCTTRmajluWHRNb0twWlZhckxYT3JXSExFdTRWdVVISVZPU1ZjMWhfY3c5eVk5S254dFRFNDlHaEI4TTloZXo5amJNem8xczhhUEkxMHZGWVhjbjhNb0RWOEg5b0haSmhWWlNGZ1E4eW1UZmRrUzFRbl9ldWN3cnc?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "La Tribuna de Talavera",
+    "dominio": "latribunadetalavera.es",
+    "primera_deteccion": "2026-12-05",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 28,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT2QtVnE1VUdYUV9uTUdsNjItb2h6SFBDb1Nfb1FCYXVpTFpVdlNnYW5SZHlBeWk1MHNFeERsd0hMc0xMenllS3hHZzlRTFpLakZUeDR6NTVMUEhBbHRyWTF4ODY4a0Fscm11TlhYcGZ0OEd0ZVlEVWUwbjNmbWZORXlLd3JkX0NFWEVRWF85Z3VwRW9OekJPSmhtOEZiZGJpVmduVjFfNEh0dmwwaVhnQmVrcU9hMlBXYy1nWEJjYkwySXl5SEtnd3NCYnhHekgwOXdFV0Y3YXNOVG9QMjNqMA?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Legislatura Querétaro",
+    "dominio": "legislaturaqueretaro.gob.mx",
+    "primera_deteccion": "2026-12-02",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 24,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaWhSdUVlbFo5TkNLaFliMm5QN1E0MWF5UnZnZHhLNko2ZE42SUgxckNNZ3R2NTJodWV1Qm1RanNNamF5TDUtaHA0ZWN6VS0zNGdHcnRvN3lmUjFiSVZjcFNWc1B1emkzcnc0NUJYb0xScWtBM0oyOHJPMlV3N1pMVk80cjJzUDh5cmpJVTBFTi1ET2hEc3hsM3NDVm1Zd20zVzJkNmE3YXVHOENHN1N0LUl3QlBTVGE0TU5FX3R6bV9QTGM4QWp5X2F0bkNLdWlfVjdPUGpsY3lfU0JJTUluaWNFeXdZbVg4TmlkRkZCYUM0eFM2U1poT0FYVjU?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Litigio Periodismo Judicial",
+    "dominio": "litigio.com.ar",
+    "primera_deteccion": "2026-12-05",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 23,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ1V5Um9YU3RUTF9MeVBwTDBvMXpMOFh1eTloZnl5dEdmb01TR1daZEg3ZkpUUVoyWHhJZTVCRndOMDhRdFAyalZDaUtNd2lDZHNmTkREWlBRTXd4aUkwR0xPT1QyT1lBY2lickllLXBYWF9YTUVSYWVjQXRRdktNMTdrVnNNZGRYT2FuekM2ek5KN0tRcW81QzVscF9YNmZmdVlpYmF4dVNneVQwQ2FObmJYcjJHMGFNUVpTbHNETlEwM3M?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": true,
+    "wp_revisado": "2026-12-05"
+  },
+  {
+    "nombre": "LU17",
+    "dominio": "lu17.com",
+    "primera_deteccion": "2026-10-21",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 660,
+    "ultima_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNXVfRGZlbEgwZ2ZVcFZoTGVnRkZPeDU0dmZ2ZGRmVnc2U2V6SE9sYTZNb1pzSEdlTDVPVWwwWkZScU42cTZEV2hOV2pObjVjTnJWU1Z1bEdVLWlPVDNmNDZnbnZJdjYzcm9PQ1EzbFdpaVVsakJSVlhUUUNaeHZfWTZ5RlltdjFtNUtwZFJpb25iZV9yVzVVZkFEQWN3eGN2dlA3azZHdDE4NzhQZ3BzNG1xcnRXY2VMb1lBazBtSW1PZWRZUUpyM0lVQmlpeDg?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-24"
+  },
+  {
+    "nombre": "Madryn Ahora",
+    "dominio": "madrynahora.com",
+    "primera_deteccion": "2026-11-17",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 106,
+    "ultima_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOGFOeWdzaEZnajdnVjBUWnpGRzRETTZ5YkYtMV9uaWJQM1ktT0tiTEhNV0R1TjQycHVVTjdGQmNPajhvc0M0SF9xQ3ZaWDVpdWZLaVBQR1Z2THN5VDVqTXNSSVllNGFXYVFVNDAtbjRPMjM2UE1nYm9xamhFQXd4dlpfcVBuUkdIQWdSUndUSjRuWm40YVR5SV8tc1lUMWU2S0h5V29FRlZLdjZ0TzVxdFZVYUJjN2FGTmxaVjN5d2VFczBzcnlkV1dlWHo1c1BRbGkzcEFiWS15d9IB1gFBVV95cUxNZElOd2JJY1V3cGFaQVZsSS1FcnJPczJYRUNaY0d3MUh5Nzc1QTlBWVk5cHIwbGNsNXAzaEZBVHNYU2syOEhmaFdxcjVrOXhkbUZHU1Vta2Uwb3RkLTJjcmRMejZFQnA5RGRlMEhzbGJMc3Y0LTQ1MWJDT0dOcGQ2MmxCZTU3WEppaWNOamxxb2VsME01a0J6OThQN0tlY19JTEgxQWRHZ0lBbi1SQmp6RERXbGFqNnpCcEo1cjh5RkdRTzZ6U3dwZkFPd08xb0VlMWJCbzRR?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-12-18"
+  },
+  {
+    "nombre": "mdz online",
+    "dominio": "mdzol.com",
+    "primera_deteccion": "2026-10-22",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 57,
+    "ultima_url": "https://www.mdzol.com/policiales/2026/11/26/condenaron-al-hijo-de-nancy-godoy-a-14-anos-de-prision-por-el-abuso-sexual-de-dos-nenas-1998080.html",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-24"
+  },
+  {
+    "nombre": "Portal Educativo DGE",
+    "dominio": "mendoza.edu.ar",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 37,
+    "ultima_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEx5cE5QRkQzNm90MmpVYktVNG9Iek9JQThCMkI2cFFNTklVWmdQQ09IQ3UwSktEY2s1MjN0d0tVRnJocE9Ha1N0ajN3eE5lWm9LRXdrZnN6TDJLWkhUY3NYWE1yMzM0Q3AwNXRGOEJwUnRnMXhCM2dWLUdYM2VvbVNYdkhFZzhNWDcwU1JHWWt5aEp3dDFybkdGRzZFVFdibXRMbEpmLWQ3SVRBdzJ5Sg?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": true,
+    "wp_revisado": "2026-11-28"
+  },
+  {
+    "nombre": "mpfchubut",
+    "dominio": "mpfchubut.gov.ar",
+    "primera_deteccion": "2026-12-17",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 8,
+    "ultima_url": "https://www.mpfchubut.gov.ar/centro-de-noticias/lago-puelo/se-desarrolla-en-lago-puelo-un-juicio-por-jurados-por-multiples-hechos-de-violencia-de-genero",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "MPPS",
+    "dominio": "mpps.gob.ve",
+    "primera_deteccion": "2026-12-19",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 1,
+    "ultima_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS2hqUGpLUTV3ejRwNFVwLVVSZnZjZUw5Mkw5el9ocDBVeGphX2dLY29JN1ZibmN3VjRtRG5QSk02TVp4UjViMWtxYWVoWWJoUVpsbFI5bXFibUh5bE0wSGtjc2EzVlc5VnZkOFdGWENLSXBSSjNtVm9Ec2JYaTYzUUlWWnFzcHFJYVlfV1ExOGhYQVBZVnVNNWVzcFBLZ0dyaVlhT0piY3VCYTE4RXRMd20xbWFTVW9fM0xfTGpkMTFGa3UwWjV1OUhzVEc?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Municipalidad de Arica",
+    "dominio": "muniarica.cl",
+    "primera_deteccion": "2026-12-17",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 7,
+    "ultima_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGxFYzNNdVpCWm50NFFxYjJUUE1vTVFQaWhVd3Y5WkRYT29mZ2N0RGNPVzB0LUYyQ0loTzVadkdqMGUyYldpaVpnc2NxRlJDYm9lZHFGMVBmM2EwaDZNS3NKQjRTcW9KMEoxcEN4c292UExNTElXTU1ONmY1U05VeTJIMXpUMnJ6dUxVNkRDanV6R0V2cHNLbjYyeGlNT2lxSXVoWTNPZWh6enRLWkZmSnEtYm9ueENmSW12SGQzenRwakhk?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Parlamentario",
+    "dominio": "parlamentario.com",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 19,
+    "ultima_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGVPd29SWUhLZDB5UWE0SDNzR2NNQ21CcjNZZkFJNW03a0VkUktFT1ZfNS03X3NUYVlUTGN5TEJjSVFXRzlFaElRZnNMdW9pYjg2OXpTOFNsckUzUFhVdEZURExJWDB5cmx5OFVzUXJ3NldQbTVxZ2ZvUjg2RzNhbExLRklBYXZPVzVTUFRwUFd6LTBkSkZyZWpkV19Jb2JERS04Yg?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": true,
+    "wp_revisado": "2026-11-27"
+  },
+  {
+    "nombre": "Pilar a Diario",
+    "dominio": "pilaradiario.com",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 28,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVnVFSHlja0RseS11cTMxX2FHZGU0STF3dWlYRHFHM3Y1U0Q3QUR1bG1xb1JXYXBTT3dqaUFjZ0VjYTY2djNYUmttQVJrdklkeE5Cb1U5Zms2Wng1VVFnQWc0RjlPYnpDTHhGY1pGTUp0Zm9YZzVlUmM1OWRvQUphZzZiNUY2YWw2aGdUcldoWWhpWUMtdEFQYVJGSUY4ei0wcEZJclhpZEV4Y0oxZVdocFk3UdIBuAFBVV95cUxQeU9kT1FLcFlQdzgyY0lNb0M5YnUzWkZJdy1GNzZnbUdPTWJuRWE0bG1jbDJ0UGpGNEJkY0FLaEM5dWppSWVEUHFNbmlVU0R4cFNDTGFSU2ZSUzAxSXVYdTUtYl9LY3dxX2RJbERfbnJ3QVh3WWJBc2dFS2NnTmd5SGNtOWY1SVNIa3RuSXc4SWpaLW93TjZyR3NaeGtKVW1YUE9wVkRQSXNYRXBJem54ZnBtZzNNcUJx?oc=5",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-28"
+  },
+  {
+    "nombre": "Plano Informativo",
+    "dominio": "planoinformativo.com",
+    "primera_deteccion": "2026-12-12",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 16,
+    "ultima_url": "https://planoinformativo.com/1184267/25n-dia-internacional-de-la-eliminacion-de-la-violencia-contra-las-mujeres",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-12-12"
+  },
+  {
+    "nombre": "Policía Nacional de Colombia",
+    "dominio": "policia.gov.co",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 40,
+    "ultima_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQmlreFRQdE9GYXdDazZ2VWVRRUhpbUFkUG1ndGV3QlFmX1F4MlcwMkdHaWd5TlFUM0hla1FzNUxSQmtSTVFXdDk3VjFPOXVFdV84RHBFOEJkdTNkNHVaTEZacTBSVUlMcW15SFlhTGpLWmJuQ3pfc2RRSlFxcWt5MkZQR25YMUZVTGpfb0Vsd0tPMWdYNGc?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Radio 3 Cadena Patagonia",
+    "dominio": "radio3cadenapatagonia.com.ar",
+    "primera_deteccion": "2026-10-22",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 418,
+    "ultima_url": "https://radio3cadenapatagonia.com.ar/continua-en-trelew-el-juicio-por-el-violento-robo-a-farmacia-gutierrez/",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Reporte Índigo",
+    "dominio": "reporteindigo.com",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 11,
+    "ultima_url": "https://www.reporteindigo.com/cdmx/marcha-25n-en-cdmx-colectivas-protestan-en-el-marco-del-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-20261125-0101.html",
+    "estado": "seguimiento_google_news",
+    "wp": false,
+    "wp_revisado": "2026-11-27"
+  },
+  {
+    "nombre": "RTVE.es",
+    "dominio": "rtve.es",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 40,
+    "ultima_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcDcxTl9ZdDc3X1FqRi1ZUkNvQlhwZTh6OHd0eWkxV1lJUTRVb1k3NUNHSzZUQzZyVDJGLXMzZmlmRkVyYWNINnRaQVhxcWRZbl9wRkNYQnpVZFJENDNIdWlGWk9CYXZWY010emdYRGZzcnJNR0ctQzZsMlNlU0w0bndoSnZPd1FvdlFZWFVLdXFyXzl0SlRHTW1tYU5oVG1qSlo1WXo3eU10MldkblVIYWJoSk1IM3QwckE?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
+    "nombre": "Servicio Penitenciario Bonaerense",
+    "dominio": "spb.gba.gob.ar",
+    "primera_deteccion": "2026-11-26",
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 44,
+    "ultima_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUi1TWEdIQmVuVnU2TGg1TmF2UkNNV193X01qSnBfWk5lNnhLMlZxbHB3Vi1YeWhkbWVmUkRYUUFubkJkVDNQRk5Dcl9JY3BYWTN4Yk80a2ZFLWpkNThJcldIbzBqQ2JNMDc4VDBvMGtEWkpHTF9fUzVFSlVqQlkyelV5NTVTanE3OVB0dUo0Mzhldm04NFV4cTBnNmpEVnRKMXNlNHZybU51ekpWbEZET2dfdjRXVFF3SkdLMzQ1YjlTbXF0WU1HSTdSUmE?oc=5",
+    "estado": "seguimiento_google_news"
+  },
+  {
     "nombre": "Suteba",
     "dominio": "suteba.org.ar",
     "primera_deteccion": "2026-11-29",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 33,
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 34,
     "ultima_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzNTc2EtYktCUno5bW5NZ0pJMk9qOWx4VGNDT0FjYUZVWHMtcTZreXljcXZnOHVDMEZ1TDlmNGxYWWl6QUNPSDE5SENESjlFUUdXaERValptU0poWThQTWZNbXdKOURCZXpmVGo0eC1ZdHltaGZkc1pHb1I5NTRIaW1oQm8tUTdxOVgyNkU1VUxlQzZMLU1ZOEZhQmpjbzd5Q284MW8wMEZTSS1fOTVaRlpKTnROZHMyTWc4?oc=5",
     "estado": "seguimiento_google_news",
     "wp": false,
@@ -3197,8 +3208,8 @@
     "nombre": "Uabjo",
     "dominio": "uabjo.mx",
     "primera_deteccion": "2026-12-12",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 14,
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 15,
     "ultima_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVl92WGc3OVF3YW1YOU1oNHFka1ViTnE3QjAyYnlSV3FSLWxNZTc0Nkpuc3kxOGJWZHM0R000WVV3NGlsb2lWRkpnUmprY2tPYk5JVGR3Vkh2dWswcmxVWUM5TDNKaDZXTEQxVmZ2OV9palBOZ09HRDItVDB4ci16ZGtQVGhRYl92YlNNNnJaSklCbENKSERwSXZ1Vk9yOXZyR2NnM2xXN05XWmUyS0JDUmM1X1VfeDA?oc=5",
     "estado": "seguimiento_google_news"
   },
@@ -3206,8 +3217,8 @@
     "nombre": "Universidad Autónoma del Estado de Morelos",
     "dominio": "uaem.mx",
     "primera_deteccion": "2026-12-04",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 37,
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 38,
     "ultima_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMzE2VlhHcFQ4VVo3cU5tT1VDS2tVQjctWnhqVC1hOEQ2VnZJRHV4SUpsdzFrY1A5V0l0VmVHZUVfSXp5dERnZmJzOGFacTBRSG43ZU1oTGpfcnI2cEt2aURUb2xSWU9QeE5xVDdXRmZDSC1ibF83TE15Q3N6SDBfeTZKNHViako4OWVqMDlzWHhJTnBDMHgtZjJ3Wl9RWkpqV0VYVnUtTEtHenMzNDR1Ulc3TUR6ZHdoOXY2cDV6dmJVM2NOR3Byay1Ra3FNcjJuWkh5Uw?oc=5",
     "estado": "seguimiento_google_news"
   },
@@ -3215,8 +3226,8 @@
     "nombre": "Última Hora",
     "dominio": "ultimahora.com",
     "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 9,
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 10,
     "ultima_url": "https://www.ultimahora.com/25n-los-14-puntos-exigidos-durante-la-marcha-por-la-eliminacion-de-la-violencia-contra-la-mujer",
     "estado": "seguimiento_google_news",
     "wp": false,
@@ -3226,8 +3237,8 @@
     "nombre": "Universidad de Málaga",
     "dominio": "uma.es",
     "primera_deteccion": "2026-11-27",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 18,
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 19,
     "ultima_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY2doTHR5WnJiY0hKallLVVFsVGtwZHoyQmJ5elJvbk1CcHZldGNWTjJJSW56N3htMDJlbFVIOVVCdi15V1Myb0otTjVlQ1h6MkdVX053Rk5ua0x2SGV6VEhHU3JBWmxqbVo3eXhPeURyd3NjblQyZEVzV2ZWVDZDVVNBaENQOHNnbmE3WnlmcUg3QUVtVWcwZWtvMUlhSlVSb3dSSkgwbndjUHQ3cVhjbk5BeGtFaE81TlhUTVZZSjdwckJQOTZfRHFtYzVmVkE?oc=5",
     "estado": "seguimiento_google_news"
   },
@@ -3235,8 +3246,8 @@
     "nombre": "Universidad Pablo de Olavide",
     "dominio": "upo.es",
     "primera_deteccion": "2026-12-15",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 10,
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 11,
     "ultima_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNlhYUThaVmgzcTg0LXNVWEg3azVTamxYMXQtaGV6d2w5b2tGblRKWnBrSTZjdjQzcVlOOWhoX1VSM0JGTTY0d0RwYXBWREZ1MGstTXZsWHJLcVVHRThjbXJlMUlac0QyWXRnVTR2UGpKNndIM3p2bjJuZUNpV1hGU0otOWs2WnRLREhxTTRyQTdSTm5vYU5yOEUyYnhTOUpqcW5WNFJxZTR2eDh2Ync0MjdMNFVLa2RuNGc0d1VIZWpaSWhkamIzM0lxaEtTM1VHZElRUmZIWkk1d3ZKVkFJdA?oc=5",
     "estado": "seguimiento_google_news"
   },
@@ -3244,8 +3255,8 @@
     "nombre": "Municipio de Villa Constitución",
     "dominio": "villaconstitucion.gob.ar",
     "primera_deteccion": "2026-11-26",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 30,
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 31,
     "ultima_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTS13NzRFUWMwTW9BVzE3bkVmaWZWY3hwcUt0SFJjUUxRdzk2UllBbmU2bVczZS1xU3RBeDFRXy1PVVJwOUl1SmdTZWMwZ2c3dDRqZC1LZjlYdkdQdVFoOXM0U01kZzdwVFI5R21jR2hXSGtNdXh1UHBjSkhYVkpUdU5EUnFtQzA2Y3o2OWhOVGZ5bk9hbENySl9hX2pDSGx4NzZQWm9uQUk3c0tR?oc=5",
     "estado": "seguimiento_google_news"
   },
@@ -3253,8 +3264,8 @@
     "nombre": "Gobierno de Canarias",
     "dominio": "www3.gobiernodecanarias.org",
     "primera_deteccion": "2026-12-04",
-    "ultima_deteccion": "2026-12-18",
-    "detecciones": 19,
+    "ultima_deteccion": "2026-12-19",
+    "detecciones": 20,
     "ultima_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOGpDZHF0Z1hOb29LbzNEWEx4RUJLbmlnT2xyOGF6dUFId0xGQjdjTzFsdFN6MmM1dGd3QkJOZExWalhCODNUZU9oQk8ydVR1R2NRbXdYd191ZzZzR200a29lMmt0NWFsQUg2aUNVUTdwanhoM2VQdzJIeFB5ajk1UFlXRHoxRkZybHF5T29BNFhkU2pvQVlidzlvNUxhcVA1YkFlTmZHR2lJNllyeVlreVVCOVZwamhFR0EyX0RyMDJpc3lJOXppWm41WTlQd2l0a3pFX2gwdGtVSnVqVVh6bVduazBjbWM?oc=5",
     "estado": "seguimiento_google_news",
     "wp": false,

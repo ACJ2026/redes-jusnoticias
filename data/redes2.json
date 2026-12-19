@@ -4745,7 +4745,7 @@
     "nota_id": null,
     "me_gusta": 0,
     "comentarios": 0,
-    "compartidos": 1,
+    "compartidos": 0,
     "vistas": null,
     "propia": "Sí",
     "key": "fb-116101835114568_1811975150928072",
@@ -5086,7 +5086,7 @@
     "me_gusta": 3,
     "comentarios": 0,
     "compartidos": 0,
-    "vistas": 118,
+    "vistas": 120,
     "propia": "Sí",
     "key": "tt-7720337542171708693",
     "url": "https://www.tiktok.com/@juschubut/video/7720337542171708693?utm_campaign=tt4d_open_api&utm_source=sbaw9943git83c8l01"
@@ -5111,7 +5111,7 @@
     "fecha": "2026-12-18",
     "texto": "⚖️El STJ inauguró el nuevo",
     "nota_id": null,
-    "me_gusta": 17,
+    "me_gusta": 30,
     "comentarios": 0,
     "compartidos": null,
     "vistas": null,
@@ -5127,10 +5127,24 @@
     "nota_id": null,
     "me_gusta": 0,
     "comentarios": 0,
-    "compartidos": 0,
-    "vistas": 37,
+    "compartidos": 1,
+    "vistas": 79,
     "propia": "Sí",
     "key": "tt-7720728850761633045",
     "url": "https://www.tiktok.com/@juschubut/video/7720728850761633045?utm_campaign=tt4d_open_api&utm_source=sbaw9943git83c8l01"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-18",
+    "texto": "Lago Puelo: jurado popular",
+    "nota_id": null,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1832879058837681",
+    "url": "https://www.facebook.com/1769483335177254/posts/1832879058837681"
   }
 ]
