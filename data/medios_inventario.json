@@ -278,9 +278,9 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por RSS)",
-      "publicaciones": 71,
-      "notas": 67,
-      "ejemplo": "https://www.eldiarioweb.com/2026/12/el-stj-homologo-acuerdo-entre-municipios-de-esquel-y-trevelin-por-el-tratamiento-de-los-residuos/",
+      "publicaciones": 72,
+      "notas": 68,
+      "ejemplo": "https://www.eldiarioweb.com/2026/12/jurado-popular-declaro-culpable-a-acusado-de-abuso-lesiones-y-privacion-de-la-libertad/",
       "primera_deteccion": "2026-10-22",
       "ultima_deteccion": "2026-12-19",
       "redes": {
@@ -425,8 +425,8 @@
       "tipo": "Portal digital",
       "localidad": "Puerto Madryn",
       "metodo": "WordPress (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 50,
       "notas": 49,
       "ejemplo": "https://digitalchubut.com/esquel-la-justicia-sanciono-a-ford-y-plan-ovalo-con-una-multa-de-4-millones-por-las-subas-desmedidas-de-cuotas/",
@@ -441,6 +441,39 @@
         ],
         "X": [
           "Dudosa: Dudosa: @MollMadryn"
+        ]
+      }
+    },
+    {
+      "nombre": "El Chubut",
+      "alias": [],
+      "dominio": "elchubut.com.ar",
+      "url": "https://elchubut.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Trelew",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Sin índice propio: se busca por Google Noticias (últimos 45 días)",
+      "publicaciones": 47,
+      "notas": 44,
+      "ejemplo": "https://www.elchubut.com.ar/regionales/2026-12-18-21-4-0-el-superior-tribunal-de-justicia-inauguro-el-nuevo-juzgado-de-paz-de-aldea-epulef",
+      "primera_deteccion": "2026-10-23",
+      "ultima_deteccion": "2026-12-11",
+      "redes": {
+        "Facebook": [
+          "/diarioelchubut"
+        ],
+        "Instagram": [
+          "@diarioelchubut"
+        ],
+        "X": [
+          "@elchubut"
+        ],
+        "YouTube": [
+          "@DiarioELCHUBUTwebTV"
+        ],
+        "TikTok": [
+          "@diarioelchubut"
         ]
       }
     },
@@ -474,39 +507,6 @@
         ],
         "TikTok": [
           "@vivotrelew"
-        ]
-      }
-    },
-    {
-      "nombre": "El Chubut",
-      "alias": [],
-      "dominio": "elchubut.com.ar",
-      "url": "https://elchubut.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Trelew",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Sin índice propio: se busca por Google Noticias (últimos 45 días)",
-      "publicaciones": 46,
-      "notas": 43,
-      "ejemplo": "https://www.elchubut.com.ar/regionales/2026-12-16-21-2-0-inauguran-juzgado-de-paz-de-aldea-epulef",
-      "primera_deteccion": "2026-10-23",
-      "ultima_deteccion": "2026-12-11",
-      "redes": {
-        "Facebook": [
-          "/diarioelchubut"
-        ],
-        "Instagram": [
-          "@diarioelchubut"
-        ],
-        "X": [
-          "@elchubut"
-        ],
-        "YouTube": [
-          "@DiarioELCHUBUTwebTV"
-        ],
-        "TikTok": [
-          "@diarioelchubut"
         ]
       }
     },
@@ -645,8 +645,8 @@
       "tipo": "Portal digital",
       "localidad": "Chubut (localidad por verificar)",
       "metodo": "WordPress (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 30,
       "notas": 30,
       "ejemplo": "https://www.chubuthoy.com/2026/12/11/esquel-prision-perpetua-para-beatriz-giorgi-por-el-homicidio-de-ernesto-olenik/",
@@ -772,9 +772,9 @@
       "metodo": "Sin método automático",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 21,
-      "notas": 17,
-      "ejemplo": "https://www.examedia.com.ar/portada/post/88434885",
+      "publicaciones": 22,
+      "notas": 18,
+      "ejemplo": "https://www.examedia.com.ar/portada/post/88457010",
       "primera_deteccion": "",
       "ultima_deteccion": "",
       "redes": {
@@ -834,7 +834,7 @@
       "notas": 19,
       "ejemplo": "https://www.elvalleonline.com.ar/una-concesionaria-de-chubut-demoro-en-entregar-un-0-km-y-debera-pagar-una-multa-de-223-millones/",
       "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-12-16",
+      "ultima_deteccion": "2026-12-19",
       "redes": {
         "Facebook": [
           "/ElValleOnline"
@@ -1209,6 +1209,23 @@
       }
     },
     {
+      "nombre": "AHORA Entre Ríos",
+      "alias": [],
+      "dominio": "ahora.com.ar",
+      "url": "https://ahora.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "publicaciones": 10,
+      "notas": 10,
+      "ejemplo": "https://ahora.com.ar/policiales/dictaron-prision-preventiva-para-el-hombre-que-mato-a-punaladas-a-su-yerno",
+      "primera_deteccion": "2026-12-09",
+      "ultima_deteccion": "2026-12-09",
+      "redes": {}
+    },
+    {
       "nombre": "Diario El Libertador",
       "alias": [],
       "dominio": "diarioellibertador.com.ar",
@@ -1226,10 +1243,10 @@
       "redes": {}
     },
     {
-      "nombre": "AHORA Entre Ríos",
+      "nombre": "9 Digital",
       "alias": [],
-      "dominio": "ahora.com.ar",
-      "url": "https://ahora.com.ar",
+      "dominio": "9digital.com.ar",
+      "url": "https://9digital.com.ar",
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "WordPress descubierto (lectura directa)",
@@ -1237,9 +1254,9 @@
       "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
       "publicaciones": 9,
       "notas": 9,
-      "ejemplo": "https://ahora.com.ar/sociedad/abren-convocatoria-publica-provincial-para-la-adopcion-de-dos-hermanos",
-      "primera_deteccion": "2026-12-09",
-      "ultima_deteccion": "2026-12-09",
+      "ejemplo": "https://9digital.com.ar/dictaron-prision-preventiva-para-el-hombre-que-mato-a-punaladas-a-su-yerno/",
+      "primera_deteccion": "2026-12-13",
+      "ultima_deteccion": "2026-12-13",
       "redes": {}
     },
     {
@@ -1323,23 +1340,6 @@
       }
     },
     {
-      "nombre": "9 Digital",
-      "alias": [],
-      "dominio": "9digital.com.ar",
-      "url": "https://9digital.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
-      "publicaciones": 8,
-      "notas": 8,
-      "ejemplo": "https://9digital.com.ar/abren-convocatoria-publica-provincial-para-la-adopcion-de-dos-hermanos/",
-      "primera_deteccion": "2026-12-13",
-      "ultima_deteccion": "2026-12-13",
-      "redes": {}
-    },
-    {
       "nombre": "desarrollozonal.com",
       "alias": [],
       "dominio": "desarrollozonal.com",
@@ -1357,6 +1357,23 @@
       "redes": {}
     },
     {
+      "nombre": "El Monterizo",
+      "alias": [],
+      "dominio": "elmonterizo.com",
+      "url": "https://elmonterizo.com",
+      "tipo": "Portal digital",
+      "localidad": "San Miguel de Tucumán",
+      "metodo": "Sin método automático",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
+      "publicaciones": 8,
+      "notas": 7,
+      "ejemplo": "https://elmonterizo.com/el-jurado-popular-dio-su-veredicto-en-lago-puelo-7-de-8-cargos-y-un-detalle-que-define-la-pena",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {}
+    },
+    {
       "nombre": "FM de la Cordillera",
       "alias": [],
       "dominio": "fmdelacordillera.com.ar",
@@ -1364,8 +1381,8 @@
       "tipo": "Radio",
       "localidad": "Por verificar",
       "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 8,
       "notas": 7,
       "ejemplo": "https://fmdelacordillera.com.ar/lago-puelo-comenzo-un-juicio-por-jurados-contra-un-hombre-acusado-de-abuso-sexual-y-violencia-de-genero/",
@@ -1478,23 +1495,6 @@
           "/channel/UCWhsV1YALBkWBsbJQBkGv1g"
         ]
       }
-    },
-    {
-      "nombre": "El Monterizo",
-      "alias": [],
-      "dominio": "elmonterizo.com",
-      "url": "https://elmonterizo.com",
-      "tipo": "Portal digital",
-      "localidad": "San Miguel de Tucumán",
-      "metodo": "Sin método automático",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 7,
-      "notas": 6,
-      "ejemplo": "https://elmonterizo.com/una-jueza-dejo-que-un-nene-de-11-anos-se-vaya-a-vivir-a-espana-el-detalle-que-peso-en-la-decision",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {}
     },
     {
       "nombre": "Infobae",
@@ -3249,7 +3249,7 @@
       "notas": 1,
       "ejemplo": "https://www.analisisdigital.com.ar/provinciales/2026/12/09/ruaer-abrio-una-convocatoria-publica-provincial-para-la-adopcion-de-dos-hermanos",
       "primera_deteccion": "2026-12-09",
-      "ultima_deteccion": "2026-12-18",
+      "ultima_deteccion": "2026-12-19",
       "redes": {}
     },
     {
@@ -3432,7 +3432,7 @@
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-12-14",
-      "ultima_deteccion": "2026-12-14",
+      "ultima_deteccion": "2026-12-19",
       "redes": {}
     },
     {
@@ -3443,13 +3443,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-11-28",
-      "ultima_deteccion": "2026-12-05",
+      "ultima_deteccion": "2026-12-19",
       "redes": {}
     },
     {
@@ -5213,13 +5213,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-12-18",
-      "ultima_deteccion": "2026-12-18",
+      "ultima_deteccion": "2026-12-19",
       "redes": {}
     },
     {
@@ -6574,8 +6574,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
