@@ -221,9 +221,9 @@
       "metodo": "Sitemap / índice propio",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (títulos; texto en casos dudosos)",
-      "publicaciones": 77,
-      "notas": 67,
-      "ejemplo": "https://www.eqsnotas.com/judiciales/reves-para-la-cooperativa-16-de-octubre--la-justicia-fallo-a-favor-de-un-usuario-por-un-cargo-extra-en-la-factura_a69986c060ea49d5d7db934bf",
+      "publicaciones": 78,
+      "notas": 68,
+      "ejemplo": "https://www.eqsnotas.com/judiciales/tras-siete-horas-de-deliberacion--no-hubo-veredicto-en-un-juicio-por-abuso-sexual-y-debera-hacerse-un-nuevo-debate_a6b2557313b3d1680e5e0bc97",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-11",
       "redes": {
@@ -425,8 +425,8 @@
       "tipo": "Portal digital",
       "localidad": "Puerto Madryn",
       "metodo": "WordPress (lectura directa)",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 50,
       "notas": 49,
       "ejemplo": "https://digitalchubut.com/esquel-la-justicia-sanciono-a-ford-y-plan-ovalo-con-una-multa-de-4-millones-por-las-subas-desmedidas-de-cuotas/",
@@ -645,8 +645,8 @@
       "tipo": "Portal digital",
       "localidad": "Chubut (localidad por verificar)",
       "metodo": "WordPress (lectura directa)",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 30,
       "notas": 30,
       "ejemplo": "https://www.chubuthoy.com/2026/12/11/esquel-prision-perpetua-para-beatriz-giorgi-por-el-homicidio-de-ernesto-olenik/",
@@ -1277,6 +1277,33 @@
       "redes": {}
     },
     {
+      "nombre": "FM de la Cordillera",
+      "alias": [],
+      "dominio": "fmdelacordillera.com.ar",
+      "url": "https://fmdelacordillera.com.ar",
+      "tipo": "Radio",
+      "localidad": "Por verificar",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
+      "publicaciones": 9,
+      "notas": 8,
+      "ejemplo": "https://fmdelacordillera.com.ar/lago-puelo-un-jurado-popular-declaro-culpable-a-un-hombre-por-abuso-sexual-y-violencia-de-genero/",
+      "primera_deteccion": "2026-10-23",
+      "ultima_deteccion": "2026-10-23",
+      "redes": {
+        "Instagram": [
+          "@laradiodelacordillera"
+        ],
+        "YouTube": [
+          "/@laradiodelacordillera105.5"
+        ],
+        "TikTok": [
+          "@laradiodelacordillera"
+        ]
+      }
+    },
+    {
       "nombre": "La Opinión Austral",
       "alias": [],
       "dominio": "laopinionaustral.com.ar",
@@ -1372,33 +1399,6 @@
       "primera_deteccion": "",
       "ultima_deteccion": "",
       "redes": {}
-    },
-    {
-      "nombre": "FM de la Cordillera",
-      "alias": [],
-      "dominio": "fmdelacordillera.com.ar",
-      "url": "https://fmdelacordillera.com.ar",
-      "tipo": "Radio",
-      "localidad": "Por verificar",
-      "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
-      "publicaciones": 8,
-      "notas": 7,
-      "ejemplo": "https://fmdelacordillera.com.ar/lago-puelo-comenzo-un-juicio-por-jurados-contra-un-hombre-acusado-de-abuso-sexual-y-violencia-de-genero/",
-      "primera_deteccion": "2026-10-23",
-      "ultima_deteccion": "2026-10-23",
-      "redes": {
-        "Instagram": [
-          "@laradiodelacordillera"
-        ],
-        "YouTube": [
-          "/@laradiodelacordillera105.5"
-        ],
-        "TikTok": [
-          "@laradiodelacordillera"
-        ]
-      }
     },
     {
       "nombre": "Mil Patagonias",
@@ -1508,7 +1508,7 @@
       "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
       "publicaciones": 7,
       "notas": 6,
-      "ejemplo": "https://www.infobae.com/sociedad/policiales/2026/12/03/condenaron-a-10-anos-de-prision-a-un-hombre-que-abuso-de-una-nina-de-su-familia-y-tenia-antecedentes-por-robo/",
+      "ejemplo": "https://www.infobae.com/peru/2026/11/25/dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-cual-es-el-origen-de-la-fecha-y-que-cifras-enfrenta-peru/",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-19",
       "redes": {
@@ -1854,7 +1854,7 @@
       "notas": 4,
       "ejemplo": "https://www.elesquiu.com/nacionales/2026/11/28/confirman-la-condena-por-la-matanza-de-pinguinos-en-chubut-605107.html",
       "primera_deteccion": "2026-11-06",
-      "ultima_deteccion": "2026-12-18",
+      "ultima_deteccion": "2026-12-19",
       "redes": {}
     },
     {
@@ -2058,6 +2058,23 @@
       "ejemplo": "https://caracol.com.co/2026/12/05/ejemplar-condena-de-mas-de-56-anos-a-hombre-que-abuso-y-asesino-a-un-nino-en-bogota/",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-05",
+      "redes": {}
+    },
+    {
+      "nombre": "Crónica, Comodoro Rivadavia",
+      "alias": [],
+      "dominio": "diariocronica.com.ar",
+      "url": "https://diariocronica.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "publicaciones": 3,
+      "notas": 3,
+      "ejemplo": "",
+      "primera_deteccion": "2026-10-28",
+      "ultima_deteccion": "2026-12-19",
       "redes": {}
     },
     {
@@ -2470,23 +2487,6 @@
       }
     },
     {
-      "nombre": "Crónica, Comodoro Rivadavia",
-      "alias": [],
-      "dominio": "diariocronica.com.ar",
-      "url": "https://diariocronica.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
-      "publicaciones": 2,
-      "notas": 2,
-      "ejemplo": "",
-      "primera_deteccion": "2026-10-28",
-      "ultima_deteccion": "2026-12-19",
-      "redes": {}
-    },
-    {
       "nombre": "Diario Huarpe",
       "alias": [],
       "dominio": "diariohuarpe.com",
@@ -2549,7 +2549,7 @@
       "notas": 2,
       "ejemplo": "https://bizkeliza.org/noticia/dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-queda-mucho-por-hacer/",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-11-26",
+      "ultima_deteccion": "2026-12-19",
       "redes": {}
     },
     {
@@ -2819,7 +2819,7 @@
       "localidad": "Por verificar",
       "metodo": "WordPress descubierto (lectura directa)",
       "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 2,
       "notas": 2,
       "ejemplo": "https://www.eljaya.com/278463/hermanas-mirabal-origen-dia-eliminacion-violencia-mujer/",
@@ -3294,8 +3294,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "WordPress (lectura directa)",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://atentochubut.com/el-banco-del-chubut-y-el-superior-tribunal-de-justicia-firmaron-un-convenio-de-cooperacion-institucional/",
@@ -3959,7 +3959,7 @@
       "notas": 1,
       "ejemplo": "https://www.elindependiente.com.ar/pagina.php?id=388329",
       "primera_deteccion": "2026-12-18",
-      "ultima_deteccion": "2026-12-18",
+      "ultima_deteccion": "2026-12-19",
       "redes": {}
     },
     {
@@ -4565,8 +4565,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://www.eltiempo.com/cultura/gente/que-se-conmemora-el-25-de-noviembre-el-origen-del-dia-de-la-eliminacion-de-la-violencia-contra-la-mujer-y-la-historia-detras-de-las-marchas-del-25n-3604085",
@@ -4931,6 +4931,23 @@
       "notas": 1,
       "ejemplo": "",
       "primera_deteccion": "2026-12-04",
+      "ultima_deteccion": "2026-12-19",
+      "redes": {}
+    },
+    {
+      "nombre": "Gobierno de Jalisco",
+      "alias": [],
+      "dominio": "fiscalia.jalisco.gob.mx",
+      "url": "https://fiscalia.jalisco.gob.mx",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-12-19",
       "ultima_deteccion": "2026-12-19",
       "redes": {}
     },
@@ -6109,8 +6126,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
