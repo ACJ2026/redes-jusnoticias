@@ -10,7 +10,7 @@
       "localidad": "Trelew",
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 201,
       "notas": 157,
       "ejemplo": "https://radio3cadenapatagonia.com.ar/violencia-de-genero-un-jurado-popular-declaro-culpable-a-un-acusado-por-15-delitos/",
@@ -1869,7 +1869,7 @@
       "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
       "publicaciones": 4,
       "notas": 4,
-      "ejemplo": "https://www.elsol.com.ar/de-revista/la-ley-ema-y-la-proteccion-de-ninas-ninos-y-adolescentes-frente-a-la-era-digital/",
+      "ejemplo": "https://www.elsol.com.ar/el-pais/anses-quienes-cobran-este-jueves-20-de-agosto/",
       "primera_deteccion": "2026-12-09",
       "ultima_deteccion": "2026-12-09",
       "redes": {}
@@ -2317,7 +2317,7 @@
       "notas": 3,
       "ejemplo": "https://tn.com.ar/policiales/2026/12/06/fue-condenado-por-abuso-sexual-salio-de-su-casa-pese-al-arresto-domiciliario-y-arrastro-a-un-hombre-sobre-el-capo-de-su-auto/",
       "primera_deteccion": "2026-10-28",
-      "ultima_deteccion": "2026-12-16",
+      "ultima_deteccion": "2026-12-21",
       "redes": {},
       "observaciones": "Sitio del medio, leído el 13/11/2026: https://tn.com.ar — datos del sitio (addressLocality): «CABA»",
       "_manual": {
@@ -2391,7 +2391,7 @@
       "notas": 2,
       "ejemplo": "https://www.anbariloche.com.ar/noticias/2026/12/03/124487-condenaron-a-seis-anos-y-ocho-meses-de-prision-a-un-hombre-por-violentos-asaltos-en-la-comarca-andina",
       "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-12-20",
+      "ultima_deteccion": "2026-12-21",
       "redes": {
         "Facebook": [
           "/ANBariloche"
@@ -3511,8 +3511,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://www.bhinfo.com.ar/noticia/30669-Indignacion_encontraron_en_la_calle_a_un_hombre_condenado_por_abuso_sexual-06112026",
@@ -3613,8 +3613,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -5737,9 +5737,9 @@
       "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
       "publicaciones": 1,
       "notas": 1,
-      "ejemplo": "",
+      "ejemplo": "https://www.marca.com/mx/actualidad/sociedad/2026/11/25/marcha-25n-2026-horario-ruta-cdmx-dia-internacional-eliminacion-violencia-mujer.html",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-11-30",
+      "ultima_deteccion": "2026-12-21",
       "redes": {}
     },
     {
