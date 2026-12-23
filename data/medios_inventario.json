@@ -41,8 +41,8 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (texto comparado)",
-      "publicaciones": 140,
-      "notas": 113,
+      "publicaciones": 141,
+      "notas": 114,
       "ejemplo": "https://canal12web.com/imputaron-por-homicidio-culposo-agravado-al-conductor-que-provoco-la-muerte-de-una-mujer-de-75-anos-en-esquel/",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-10-23",
@@ -192,7 +192,7 @@
       "cobertura": "Revisión completa (títulos; texto en casos dudosos)",
       "publicaciones": 97,
       "notas": 80,
-      "ejemplo": "https://www.adnsur.com.ar/policiales---judiciales/condenaron-a-14-anos-de-carcel-a-un-hombre-por-abusar-de-su-expareja-y-mantenerla-cautiva-en-chubut_a6b2bba2d8c4c21c6b460b1e1",
+      "ejemplo": "https://www.adnsur.com.ar/policiales---judiciales/fallo-historico-contra-despegar--debera-devolver-el-dinero-o-reprogramar-vuelos-que-cancelo-en-la-pandemia_a698c76adb1c82e7acc2c97dd",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-23",
       "redes": {
@@ -563,11 +563,11 @@
       "tipo": "Portal digital",
       "localidad": "Cobertura nacional",
       "metodo": "Sin método automático",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin novedades legibles",
-      "publicaciones": 36,
-      "notas": 31,
-      "ejemplo": "https://www.justicia.ar/novedades/6895/2026/12/convocatoria-publica-nacional",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por número)",
+      "publicaciones": 37,
+      "notas": 32,
+      "ejemplo": "https://www.justicia.ar/novedades/6911/2026/12/violencia-de-genero-programa-judicial-chubutense-fue-incorporado-en-la-rioja",
       "primera_deteccion": "",
       "ultima_deteccion": "",
       "redes": {},
@@ -587,9 +587,9 @@
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (texto comparado)",
-      "publicaciones": 35,
-      "notas": 31,
-      "ejemplo": "https://diariolaportada.com.ar/2026/12/17/se-desarrolla-juicio-por-jurados-por-multiples-hechos-de-violencia-de-genero/",
+      "publicaciones": 36,
+      "notas": 32,
+      "ejemplo": "https://diariolaportada.com.ar/2026/12/23/condenaron-a-14-anos-de-prision-a-un-hombre-por-siete-hechos-de-violencia-de-genero-contra-su-expareja/",
       "primera_deteccion": "",
       "ultima_deteccion": "",
       "redes": {
@@ -896,38 +896,6 @@
       "redes": {}
     },
     {
-      "nombre": "ABC Diario",
-      "alias": [
-        "www.abcdiario.com.ar"
-      ],
-      "dominio": "abcdiario.com.ar",
-      "url": "https://abcdiario.com.ar",
-      "tipo": "Prensa gráfica",
-      "localidad": "Cobertura provincial (Comodoro Rivadavia, Trelew y Rawson)",
-      "metodo": "Sin método automático",
-      "estado": "Sin datos en la última consulta",
-      "cobertura": "Sin datos: el índice del sitio no respondió; se conserva el historial previo",
-      "publicaciones": 16,
-      "notas": 16,
-      "ejemplo": "https://www.abcdiario.com.ar/locales/fallo-historico-en-chubut-ordenan-a-seros-cubrir-un-tratamiento-de-fertilizacion-para-una-pareja-de-mujeres/",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {
-        "Facebook": [
-          "/abcdiarioar"
-        ],
-        "Instagram": [
-          "@abcdiarioar"
-        ],
-        "X": [
-          "@abcdiarioar"
-        ],
-        "YouTube": [
-          "Dudosa: Dudosa: @abcdiarioar"
-        ]
-      }
-    },
-    {
       "nombre": "Diario EL NORTE",
       "alias": [],
       "dominio": "diarioelnorte.com.ar",
@@ -1113,6 +1081,36 @@
         ],
         "YouTube": [
           "/channel/UCCE0crhUBmuuz4ZbxBIVqgg"
+        ]
+      }
+    },
+    {
+      "nombre": "ABC Diario",
+      "alias": [],
+      "dominio": "abcdiario.com.ar",
+      "url": "https://abcdiario.com.ar",
+      "tipo": "Prensa gráfica",
+      "localidad": "Cobertura provincial (Comodoro Rivadavia, Trelew y Rawson)",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Sin datos en la última consulta",
+      "cobertura": "Sin datos: el índice del sitio no respondió; se conserva el historial previo",
+      "publicaciones": 14,
+      "notas": 14,
+      "ejemplo": "https://www.abcdiario.com.ar/locales/fallo-historico-en-chubut-ordenan-a-seros-cubrir-un-tratamiento-de-fertilizacion-para-una-pareja-de-mujeres/",
+      "primera_deteccion": "2026-10-21",
+      "ultima_deteccion": "2026-12-23",
+      "redes": {
+        "Facebook": [
+          "/abcdiarioar"
+        ],
+        "Instagram": [
+          "@abcdiarioar"
+        ],
+        "X": [
+          "@abcdiarioar"
+        ],
+        "YouTube": [
+          "Dudosa: Dudosa: @abcdiarioar"
         ]
       }
     },
@@ -2308,6 +2306,23 @@
       }
     },
     {
+      "nombre": "Radiofonica 100.7",
+      "alias": [],
+      "dominio": "radiofonica.com",
+      "url": "https://radiofonica.com",
+      "tipo": "Radio",
+      "localidad": "Por verificar",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "publicaciones": 3,
+      "notas": 3,
+      "ejemplo": "https://radiofonica.com/25-de-noviembre-dia-de-la-eliminacion-de-la-violencia-contra-la-mujer/",
+      "primera_deteccion": "2026-12-23",
+      "ultima_deteccion": "2026-12-23",
+      "redes": {}
+    },
+    {
       "nombre": "Sitio Andino",
       "alias": [],
       "dominio": "sitioandino.com.ar",
@@ -2362,6 +2377,23 @@
         "localidad": true,
         "observaciones": true
       }
+    },
+    {
+      "nombre": "www.abcdiario.com.ar",
+      "alias": [],
+      "dominio": "",
+      "url": "",
+      "tipo": "Prensa gráfica",
+      "localidad": "Por verificar",
+      "metodo": "Sin método automático",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
+      "publicaciones": 3,
+      "notas": 3,
+      "ejemplo": "",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {}
     },
     {
       "nombre": "Actualidad TDF",
@@ -2615,8 +2647,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 2,
       "notas": 1,
       "ejemplo": "https://www.eluniversal.com.mx/mundo/fotos-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-asi-se-vive-el-25n-en-el-mundo/",
@@ -3394,8 +3426,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -3751,8 +3783,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Sin método automático",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -3972,8 +4004,8 @@
       "tipo": "Prensa gráfica",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -5820,8 +5852,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -6482,23 +6514,6 @@
       "ejemplo": "https://radiosintonia.com/las-mujeres-rurales-de-fuerteventura-2026-son-las-protagonistas-de-la-rosa-de-fuerteventura/",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-10-21",
-      "redes": {}
-    },
-    {
-      "nombre": "Radiofonica 100.7",
-      "alias": [],
-      "dominio": "radiofonica.com",
-      "url": "https://radiofonica.com",
-      "tipo": "Radio",
-      "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
-      "publicaciones": 1,
-      "notas": 1,
-      "ejemplo": "",
-      "primera_deteccion": "2026-12-23",
-      "ultima_deteccion": "2026-12-23",
       "redes": {}
     },
     {
