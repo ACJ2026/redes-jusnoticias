@@ -744,6 +744,35 @@
       }
     },
     {
+      "nombre": "Examedia",
+      "alias": [
+        "examedia.com.ar"
+      ],
+      "dominio": "examedia.com.ar",
+      "url": "https://examedia.com.ar",
+      "tipo": "Portal digital",
+      "localidad": "Entre Ríos (localidad por verificar)",
+      "metodo": "Sin método automático",
+      "estado": "Activo: lectura directa",
+      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
+      "publicaciones": 24,
+      "notas": 19,
+      "ejemplo": "https://www.examedia.com.ar/portada/post/88483660",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {
+        "Facebook": [
+          "/examedia"
+        ],
+        "Instagram": [
+          "@examediaok"
+        ],
+        "X": [
+          "@ExamediaAR"
+        ]
+      }
+    },
+    {
       "nombre": "LU17",
       "alias": [],
       "dominio": "lu17.com",
@@ -788,35 +817,6 @@
         ],
         "YouTube": [
           "/channel/UCU8Wfj82wQ-Eea7kx5lwU6g"
-        ]
-      }
-    },
-    {
-      "nombre": "Examedia",
-      "alias": [
-        "www.examedia.com.ar"
-      ],
-      "dominio": "examedia.com.ar",
-      "url": "https://examedia.com.ar",
-      "tipo": "Portal digital",
-      "localidad": "Entre Ríos (localidad por verificar)",
-      "metodo": "Sin método automático",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 21,
-      "notas": 16,
-      "ejemplo": "https://www.examedia.com.ar/portada/post/88483660",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {
-        "Facebook": [
-          "/examedia"
-        ],
-        "Instagram": [
-          "@examediaok"
-        ],
-        "X": [
-          "@ExamediaAR"
         ]
       }
     },
@@ -1497,23 +1497,6 @@
       }
     },
     {
-      "nombre": "examedia.com.ar",
-      "alias": [],
-      "dominio": "",
-      "url": "",
-      "tipo": "Portal digital",
-      "localidad": "Entre Ríos (localidad por verificar)",
-      "metodo": "Sin método automático",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
-      "publicaciones": 7,
-      "notas": 7,
-      "ejemplo": "",
-      "primera_deteccion": "",
-      "ultima_deteccion": "",
-      "redes": {}
-    },
-    {
       "nombre": "frente a Cano",
       "alias": [],
       "dominio": "frenteacano.com.ar",
@@ -1749,7 +1732,7 @@
       "notas": 4,
       "ejemplo": "https://www.mdzol.com/politica/2026/11/18/la-camara-de-casacion-redujo-a-14-anos-la-condena-a-jose-alperovich-por-abuso-sexual-1996360.html",
       "primera_deteccion": "2026-10-22",
-      "ultima_deteccion": "2026-12-23",
+      "ultima_deteccion": "2026-12-24",
       "redes": {
         "Facebook": [
           "/DiarioMDZOnline"
@@ -1994,6 +1977,23 @@
       "ejemplo": "https://www.sol915.com.ar/robaron-45-mil-dolares-8-mil-euros-y-5-millones-de-pesos-de-una-vivienda-en-santo-tome/",
       "primera_deteccion": "2026-11-26",
       "ultima_deteccion": "2026-11-26",
+      "redes": {}
+    },
+    {
+      "nombre": "www.examedia.com.ar",
+      "alias": [],
+      "dominio": "",
+      "url": "",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 4,
+      "notas": 4,
+      "ejemplo": "",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
       "redes": {}
     },
     {
@@ -2244,8 +2244,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 3,
       "notas": 3,
       "ejemplo": "https://litigio.com.ar/2026/10/09/la-camara-federal-ordeno-a-osde-cubrir-el-acompanante-terapeutico-de-un-nino-con-discapacidad/",
@@ -2647,13 +2647,13 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Solo historial (no se consulta directamente)",
-      "cobertura": "Se conservan publicaciones de revisiones anteriores",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
       "publicaciones": 2,
       "notas": 1,
       "ejemplo": "https://www.eluniversal.com.mx/mundo/fotos-dia-internacional-de-la-eliminacion-de-la-violencia-contra-la-mujer-asi-se-vive-el-25n-en-el-mundo/",
       "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-23",
+      "ultima_deteccion": "2026-12-24",
       "redes": {}
     },
     {
@@ -2817,7 +2817,7 @@
       "notas": 1,
       "ejemplo": "https://www.losandes.com.ar/politica/la-justicia-confirmo-la-condena-jose-alperovich-abuso-sexual-pero-le-redujo-la-pena-n6014799",
       "primera_deteccion": "2026-11-21",
-      "ultima_deteccion": "2026-12-02",
+      "ultima_deteccion": "2026-12-24",
       "redes": {}
     },
     {
@@ -2957,7 +2957,7 @@
       "notas": 2,
       "ejemplo": "https://cantabriastec.org/25-noviembre-dia-internacional-para-eliminar-la-violencia-contra-las-mujeres-manifiesto-y-webinar/",
       "primera_deteccion": "2026-12-09",
-      "ultima_deteccion": "2026-12-23",
+      "ultima_deteccion": "2026-12-24",
       "redes": {}
     },
     {
@@ -3426,8 +3426,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -3841,6 +3841,23 @@
       "ejemplo": "",
       "primera_deteccion": "2026-12-16",
       "ultima_deteccion": "2026-12-17",
+      "redes": {}
+    },
+    {
+      "nombre": "Cricket Fanatics Magazine",
+      "alias": [],
+      "dominio": "lasflores.gob.ar",
+      "url": "https://lasflores.gob.ar",
+      "tipo": "Portal digital",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 1,
+      "notas": 1,
+      "ejemplo": "",
+      "primera_deteccion": "2026-11-26",
+      "ultima_deteccion": "2026-12-24",
       "redes": {}
     },
     {
@@ -5406,7 +5423,7 @@
       "notas": 1,
       "ejemplo": "https://www.jujuyalmomento.com/hombre/condena-10-anos-prision-efectiva-un-hombre-abusos-sexuales-y-violencia-genero-n210824",
       "primera_deteccion": "2026-12-05",
-      "ultima_deteccion": "2026-12-08",
+      "ultima_deteccion": "2026-12-24",
       "redes": {}
     },
     {
@@ -5434,8 +5451,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://junin24.com/locales/fue-absuelto-un-hombre-acusado-de-abuso-sexual-agravado-por-haber-sido-cometido-por-ascendiente/",
@@ -5468,8 +5485,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://www.justiciajujuy.gov.ar/registro-unico-de-postulantes-para-adopcion/convocatoria-publica-para-la-adopcion-de-un-nino-de-10-anos/",
@@ -5733,8 +5750,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
@@ -5830,18 +5847,18 @@
     {
       "nombre": "lasflores.gob.ar",
       "alias": [],
-      "dominio": "lasflores.gob.ar",
-      "url": "https://lasflores.gob.ar",
+      "dominio": "",
+      "url": "",
       "tipo": "Portal digital",
       "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "metodo": "Sin método automático",
+      "estado": "Solo historial (no se consulta directamente)",
+      "cobertura": "Se conservan publicaciones de revisiones anteriores",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "",
-      "primera_deteccion": "2026-11-26",
-      "ultima_deteccion": "2026-12-24",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
       "redes": {}
     },
     {
