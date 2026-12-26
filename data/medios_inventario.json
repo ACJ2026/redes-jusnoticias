@@ -165,7 +165,7 @@
       "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 100,
       "notas": 86,
-      "ejemplo": "https://lapostacomodorense.com.ar/2026/12/23/condenaron-a-un-hombre-a-14-anos-de-carcel-por-reiterados-hechos-de-violencia-contra-su-expareja/",
+      "ejemplo": "https://lapostacomodorense.com.ar/2026/12/20/juicio-por-jurados-un-acusado-fue-declarado-culpable-por-numerosos-hechos-cometidos-en-contexto-de-violencia-de-genero/",
       "primera_deteccion": "2026-11-17",
       "ultima_deteccion": "2026-12-26",
       "redes": {
@@ -192,7 +192,7 @@
       "cobertura": "Revisión completa (títulos; texto en casos dudosos)",
       "publicaciones": 97,
       "notas": 80,
-      "ejemplo": "https://www.adnsur.com.ar/policiales---judiciales/fallo-historico-contra-despegar--debera-devolver-el-dinero-o-reprogramar-vuelos-que-cancelo-en-la-pandemia_a698c76adb1c82e7acc2c97dd",
+      "ejemplo": "https://www.adnsur.com.ar/policiales---judiciales/condena-millonaria-en-chubut--deberan-pagar-mas-de-47-millones-de-pesos-por-un-accidente-de-transito_a6a1b0ab6c9ab49335fea6329",
       "primera_deteccion": "2026-10-21",
       "ultima_deteccion": "2026-12-26",
       "redes": {
@@ -1834,6 +1834,25 @@
       "redes": {}
     },
     {
+      "nombre": "Diario Nuevo Día",
+      "alias": [
+        "El Diario Nuevo Día"
+      ],
+      "dominio": "eldiarionuevodia.com.ar",
+      "url": "https://eldiarionuevodia.com.ar",
+      "tipo": "Prensa gráfica",
+      "localidad": "Río Gallegos",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "publicaciones": 4,
+      "notas": 4,
+      "ejemplo": "",
+      "primera_deteccion": "2026-10-21",
+      "ultima_deteccion": "2026-12-26",
+      "redes": {}
+    },
+    {
       "nombre": "Diario UNO",
       "alias": [
         "diariouno.com.ar"
@@ -2095,25 +2114,6 @@
       "redes": {}
     },
     {
-      "nombre": "Diario Nuevo Día",
-      "alias": [
-        "El Diario Nuevo Día"
-      ],
-      "dominio": "eldiarionuevodia.com.ar",
-      "url": "https://eldiarionuevodia.com.ar",
-      "tipo": "Prensa gráfica",
-      "localidad": "Río Gallegos",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
-      "publicaciones": 3,
-      "notas": 3,
-      "ejemplo": "",
-      "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-12-26",
-      "redes": {}
-    },
-    {
       "nombre": "DW",
       "alias": [
         "DW.com",
@@ -2244,8 +2244,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "WordPress descubierto (lectura directa)",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 3,
       "notas": 3,
       "ejemplo": "https://litigio.com.ar/2026/10/09/la-camara-federal-ordeno-a-osde-cubrir-el-acompanante-terapeutico-de-un-nino-con-discapacidad/",
@@ -2314,7 +2314,7 @@
       "localidad": "Por verificar",
       "metodo": "WordPress descubierto (lectura directa)",
       "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (fuente descubierta, lectura directa)",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 3,
       "notas": 3,
       "ejemplo": "https://radiofonica.com/25-de-noviembre-dia-de-la-eliminacion-de-la-violencia-contra-la-mujer/",
@@ -3012,7 +3012,7 @@
       "notas": 2,
       "ejemplo": "https://cantabriastec.org/25-noviembre-dia-internacional-para-eliminar-la-violencia-contra-las-mujeres-manifiesto-y-webinar/",
       "primera_deteccion": "2026-12-09",
-      "ultima_deteccion": "2026-12-24",
+      "ultima_deteccion": "2026-12-26",
       "redes": {}
     },
     {
@@ -5472,8 +5472,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://junin24.com/locales/fue-absuelto-un-hombre-acusado-de-abuso-sexual-agravado-por-haber-sido-cometido-por-ascendiente/",
@@ -6367,9 +6367,9 @@
       "url": "https://periodicolea.com.ar",
       "tipo": "Portal digital",
       "localidad": "Por verificar",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: solo por buscadores",
-      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "metodo": "WordPress descubierto (lectura directa)",
+      "estado": "Temporalmente no disponible",
+      "cobertura": "Fuente temporalmente no disponible; se conserva el historial previo",
       "publicaciones": 1,
       "notas": 1,
       "ejemplo": "https://www.periodicolea.com.ar/2026/12/25/convocatoria-publica-para-la-adopcion-de-un-nino-de-10-anos/",
