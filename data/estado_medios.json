@@ -3,7 +3,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -11,7 +11,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -27,7 +27,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -35,7 +35,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -65,17 +65,17 @@
  },
  "ABC Diario": {
   "alerta": true,
-  "fallos_seguidos": 17,
+  "fallos_seguidos": 18,
   "lectura_directa": true,
   "ultima_revision_ok": "2026-12-22T12:48:25Z",
   "ultimo_estado": "Sin datos: el índice del sitio no respondió; se conserva el historial previo",
-  "ultimo_fallo": "2026-12-27T16:08:00Z"
+  "ultimo_fallo": "2026-12-27T21:49:31Z"
  },
  "ADN Sur": {
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (títulos; texto en casos dudosos)",
   "ultimo_fallo": ""
  },
@@ -91,7 +91,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -107,7 +107,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -115,7 +115,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -139,7 +139,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -148,8 +148,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-11-15T17:40:15Z",
   "usar_rss": true
  },
@@ -165,7 +165,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -197,7 +197,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -214,7 +214,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -238,7 +238,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -254,8 +254,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-07T17:44:59Z",
   "usar_rss": true
  },
@@ -271,7 +271,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-10T12:37:10Z",
   "usar_rss": true
@@ -320,8 +320,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-12-02T22:35:43Z",
   "usar_rss": true
  },
@@ -337,8 +337,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "",
   "usar_rss": true
  },
@@ -362,7 +362,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -386,7 +386,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -394,7 +394,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -410,7 +410,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -426,7 +426,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -448,25 +448,25 @@
  },
  "Canal 12": {
   "alerta": false,
-  "fallos_seguidos": 2,
+  "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Fuente temporalmente no disponible; se conserva el historial previo",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (texto comparado)",
   "ultimo_fallo": "2026-12-27T16:08:00Z"
  },
  "Canal 4 Esquel": {
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": ""
  },
  "Canal Doce Misiones": {
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-11-09T10:08:15Z",
   "usar_rss": true
@@ -483,7 +483,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -507,7 +507,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": ""
  },
@@ -523,7 +523,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -532,8 +532,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-07T17:44:59Z",
   "usar_rss": true
  },
@@ -541,7 +541,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -550,7 +550,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -558,7 +558,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -566,7 +566,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-11-01T17:46:39Z",
   "usar_rss": true
@@ -591,7 +591,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -680,7 +680,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-12-21T18:58:54Z",
   "usar_rss": true
@@ -697,8 +697,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-12-22T20:15:58Z",
   "usar_rss": true
  },
@@ -706,7 +706,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": ""
  },
@@ -730,7 +730,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -746,7 +746,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -762,7 +762,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -770,7 +770,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -786,7 +786,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -802,7 +802,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -818,7 +818,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -826,7 +826,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (texto comparado)",
   "ultimo_fallo": "2026-12-27T07:19:39Z"
  },
@@ -842,7 +842,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -850,7 +850,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": ""
  },
@@ -866,7 +866,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -890,7 +890,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-11-04T22:02:32Z",
   "usar_rss": true
@@ -907,7 +907,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": ""
  },
@@ -915,7 +915,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -923,7 +923,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -939,8 +939,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-12T14:33:49Z",
   "usar_rss": true
  },
@@ -964,7 +964,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-12-02T12:09:42Z",
   "usar_rss": true
@@ -1005,7 +1005,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (títulos; texto en casos dudosos)",
   "ultimo_fallo": ""
  },
@@ -1013,7 +1013,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": ""
  },
@@ -1021,7 +1021,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -1045,7 +1045,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1069,7 +1069,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -1077,7 +1077,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -1094,7 +1094,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1118,15 +1118,15 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
  "El Diario Web": {
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-10-26T09:52:50Z",
   "usar_rss": true
@@ -1135,7 +1135,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1143,7 +1143,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1159,7 +1159,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1175,17 +1175,17 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
  "El Extremo Sur": {
   "alerta": true,
-  "fallos_seguidos": 261,
+  "fallos_seguidos": 262,
   "lectura_directa": true,
   "ultima_revision_ok": "",
   "ultimo_estado": "Sin datos: el índice del sitio no respondió; se conserva el historial previo",
-  "ultimo_fallo": "2026-12-27T16:08:00Z"
+  "ultimo_fallo": "2026-12-27T21:49:31Z"
  },
  "El Heraldo": {
   "alerta": false,
@@ -1207,7 +1207,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1223,7 +1223,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1263,7 +1263,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -1287,8 +1287,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T07:19:39Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
  "El Tiempo on MSN": {
@@ -1303,7 +1303,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1311,7 +1311,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1335,8 +1335,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-11-15T17:40:15Z",
   "usar_rss": true
  },
@@ -1344,7 +1344,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1368,7 +1368,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1384,7 +1384,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1408,7 +1408,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-11-01T17:46:39Z",
   "usar_rss": true
@@ -1417,7 +1417,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (texto comparado)",
   "ultimo_fallo": "2026-12-27T07:19:39Z"
  },
@@ -1425,8 +1425,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-12T10:04:58Z",
   "usar_rss": true
  },
@@ -1434,7 +1434,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (texto comparado)",
   "ultimo_fallo": "2026-12-27T07:19:39Z"
  },
@@ -1450,7 +1450,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1458,7 +1458,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -1467,7 +1467,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": "2026-12-27T07:19:39Z"
  },
@@ -1475,7 +1475,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -1500,7 +1500,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -1550,14 +1550,14 @@
   "fallos_seguidos": 0,
   "lectura_directa": false,
   "ultima_revision_ok": "",
-  "ultimo_estado": "Se conservan publicaciones de revisiones anteriores",
+  "ultimo_estado": "Encontrado por Google Noticias; fuente descubierta automáticamente",
   "ultimo_fallo": ""
  },
  "INFOZC NOTICIAS": {
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-12-23T22:17:44Z",
   "usar_rss": true
@@ -1574,7 +1574,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1582,7 +1582,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1590,7 +1590,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1598,7 +1598,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1646,7 +1646,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1662,7 +1662,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1670,7 +1670,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": "2026-12-27T07:19:39Z"
  },
@@ -1678,7 +1678,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por número)",
   "ultimo_fallo": ""
  },
@@ -1686,8 +1686,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "",
   "usar_rss": true
  },
@@ -1695,7 +1695,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1711,7 +1711,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1719,24 +1719,24 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-12-22T12:48:25Z",
   "usar_rss": true
  },
  "LU17": {
   "alerta": true,
-  "fallos_seguidos": 187,
+  "fallos_seguidos": 188,
   "lectura_directa": true,
   "ultima_revision_ok": "2026-11-03T21:44:40Z",
   "ultimo_estado": "Sin datos: el índice del sitio no respondió; se conserva el historial previo",
-  "ultimo_fallo": "2026-12-27T16:08:00Z"
+  "ultimo_fallo": "2026-12-27T21:49:31Z"
  },
  "La Bancaria": {
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -1745,15 +1745,15 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
  "La Crónica de Salamanca": {
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1769,7 +1769,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": "2026-12-27T07:19:39Z"
  },
@@ -1794,7 +1794,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1810,7 +1810,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (solo títulos)",
   "ultimo_fallo": ""
  },
@@ -1818,7 +1818,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1834,8 +1834,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-15T17:40:15Z",
   "usar_rss": true
  },
@@ -1851,7 +1851,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1859,7 +1859,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1867,7 +1867,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (solo títulos)",
   "ultimo_fallo": "2026-11-03T21:44:40Z"
  },
@@ -1875,7 +1875,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1907,7 +1907,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (solo títulos)",
   "ultimo_fallo": ""
  },
@@ -1939,7 +1939,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -1964,7 +1964,7 @@
   "fallos_seguidos": 0,
   "lectura_directa": true,
   "ultima_revision_ok": "2026-12-27T16:08:00Z",
-  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
+  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
   "ultimo_fallo": "2026-12-09T02:39:18Z",
   "usar_rss": true
  },
@@ -1980,7 +1980,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -1996,7 +1996,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -2004,16 +2004,16 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
  "MATS Sanidad": {
   "alerta": false,
-  "fallos_seguidos": 2,
+  "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Fuente temporalmente no disponible; se conserva el historial previo",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": "2026-12-27T16:08:00Z"
  },
  "MPPS": {
@@ -2028,7 +2028,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2036,7 +2036,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -2044,7 +2044,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2060,8 +2060,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-10T14:22:27Z",
   "usar_rss": true
  },
@@ -2069,7 +2069,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2077,7 +2077,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-11-01T17:46:39Z",
   "usar_rss": true
@@ -2102,7 +2102,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2158,8 +2158,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-11T18:12:24Z",
   "usar_rss": true
  },
@@ -2183,7 +2183,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2199,7 +2199,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -2223,7 +2223,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -2231,7 +2231,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2247,24 +2247,25 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-12-18T00:41:44Z",
   "usar_rss": true
  },
  "Periódico Lea": {
-  "alerta": true,
-  "fallos_seguidos": 3,
+  "alerta": false,
+  "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
-  "ultimo_fallo": "2026-12-27T00:49:58Z"
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
+  "ultimo_fallo": "2026-12-27T00:49:58Z",
+  "usar_rss": true
  },
  "Pilar a Diario": {
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2288,7 +2289,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -2313,7 +2314,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-11-11T10:07:14Z",
   "usar_rss": true
@@ -2330,7 +2331,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -2339,7 +2340,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": ""
  },
@@ -2363,7 +2364,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2371,7 +2372,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2387,8 +2388,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
-  "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-09T14:17:54Z",
   "usar_rss": true
  },
@@ -2396,8 +2397,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-13T13:27:45Z",
   "usar_rss": true
  },
@@ -2413,7 +2414,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-11-29T02:14:49Z",
   "usar_rss": true
@@ -2422,7 +2423,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-10-27T17:53:42Z",
   "usar_rss": true
@@ -2431,7 +2432,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -2464,8 +2465,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-10T14:22:27Z",
   "usar_rss": true
  },
@@ -2473,24 +2474,24 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "2026-11-10T12:37:10Z",
   "usar_rss": true
  },
  "STE-CLM": {
   "alerta": false,
-  "fallos_seguidos": 2,
+  "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Fuente temporalmente no disponible; se conserva el historial previo",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": "2026-12-27T16:08:00Z"
  },
  "STEC Cantabria": {
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -2498,7 +2499,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2538,7 +2539,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2546,7 +2547,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -2554,7 +2555,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2578,7 +2579,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2586,7 +2587,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2594,7 +2595,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": "2026-12-27T07:19:39Z"
  },
@@ -2608,10 +2609,10 @@
  },
  "Teledoce.com": {
   "alerta": false,
-  "fallos_seguidos": 2,
+  "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Fuente temporalmente no disponible; se conserva el historial previo",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": "2026-12-27T16:08:00Z"
  },
  "Tiempo Sur": {
@@ -2626,7 +2627,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2634,7 +2635,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2658,7 +2659,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2682,7 +2683,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": ""
  },
@@ -2722,7 +2723,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2730,7 +2731,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2738,8 +2739,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-13T13:27:45Z",
   "usar_rss": true
  },
@@ -2755,7 +2756,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-12-23T01:30:16Z",
   "usar_rss": true
@@ -2764,7 +2765,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2772,7 +2773,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2780,7 +2781,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2796,7 +2797,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2804,7 +2805,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -2820,7 +2821,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -2828,7 +2829,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -2861,7 +2862,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -2877,7 +2878,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": "2026-12-17T02:07:19Z"
  },
@@ -2901,7 +2902,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -2925,8 +2926,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
  "examedia.com.ar": {
@@ -2949,7 +2950,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -2957,7 +2958,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": "2026-12-27T07:19:39Z"
  },
@@ -2965,8 +2966,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": "2026-11-28T08:53:24Z",
   "usar_rss": true
  },
@@ -2982,7 +2983,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -3006,7 +3007,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -3014,7 +3015,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -3030,7 +3031,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "",
   "usar_rss": true
@@ -3039,7 +3040,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -3047,7 +3048,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -3063,7 +3064,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  },
@@ -3071,8 +3072,8 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T00:49:58Z",
-  "ultimo_estado": "Sin lista de noticias legible: se busca por Google y Bing",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
+  "ultimo_estado": "Revisión completa (lectura directa por RSS y mapa del sitio)",
   "ultimo_fallo": "",
   "usar_rss": true
  },
@@ -3080,7 +3081,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (fuente descubierta, lectura directa)",
   "ultimo_fallo": ""
  },
@@ -3112,7 +3113,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por RSS)",
   "ultimo_fallo": ""
  },
@@ -3128,7 +3129,7 @@
   "alerta": false,
   "fallos_seguidos": 0,
   "lectura_directa": true,
-  "ultima_revision_ok": "2026-12-27T16:08:00Z",
+  "ultima_revision_ok": "2026-12-27T21:49:31Z",
   "ultimo_estado": "Revisión completa (lectura directa por mapa del sitio)",
   "ultimo_fallo": ""
  }
