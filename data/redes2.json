@@ -5232,5 +5232,19 @@
     "url": "https://www.instagram.com/p/DhSwxkem6T7/",
     "cuenta_url": "https://www.instagram.com/abcdiarioar/",
     "carga": "búsqueda en redes de otras cuentas (título de la nota identificado)"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-28",
+    "texto": "Fallo con perspectiva de g",
+    "nota_id": null,
+    "me_gusta": 1,
+    "comentarios": 0,
+    "compartidos": 0,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1844372647688322",
+    "url": "https://www.facebook.com/1769483335177254/posts/1844372647688322"
   }
 ]
