@@ -5099,7 +5099,7 @@
     "nota_id": null,
     "me_gusta": 6,
     "comentarios": 1,
-    "compartidos": 0,
+    "compartidos": 1,
     "vistas": null,
     "propia": "Sí",
     "key": "fb-116101835114568_1832348862224034",
@@ -5246,5 +5246,47 @@
     "propia": "Sí",
     "key": "fb-116101835114568_1844372647688322",
     "url": "https://www.facebook.com/1769483335177254/posts/1844372647688322"
+  },
+  {
+    "red": "TikTok",
+    "cuenta": "JusChubut",
+    "fecha": "2026-12-29",
+    "texto": "📆 Un año de reformas, mod",
+    "nota_id": null,
+    "me_gusta": 1,
+    "comentarios": 0,
+    "compartidos": 0,
+    "vistas": 92,
+    "propia": "Sí",
+    "key": "tt-7724741196446223636",
+    "url": "https://www.tiktok.com/@juschubut/video/7724741196446223636?utm_campaign=tt4d_open_api&utm_source=sbaw9943git83c8l01"
+  },
+  {
+    "red": "Instagram",
+    "cuenta": "jus_chubut",
+    "fecha": "2026-12-29",
+    "texto": "📆Un año de reformas, mode",
+    "nota_id": null,
+    "me_gusta": 11,
+    "comentarios": 0,
+    "compartidos": null,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "ig-18187539436451253",
+    "url": "https://www.instagram.com/reel/DhiVyO3upee/"
+  },
+  {
+    "red": "Facebook",
+    "cuenta": "JusNoticias",
+    "fecha": "2026-12-29",
+    "texto": "Un año de reformas, modern",
+    "nota_id": null,
+    "me_gusta": 0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "vistas": null,
+    "propia": "Sí",
+    "key": "fb-116101835114568_1845621214230132",
+    "url": "https://www.facebook.com/1769483335177254/posts/1845621214230132"
   }
 ]
