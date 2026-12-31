@@ -250,7 +250,7 @@
       "localidad": "Puerto Madryn",
       "metodo": "WordPress (lectura directa)",
       "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
+      "cobertura": "Revisión completa (lectura directa por RSS)",
       "publicaciones": 78,
       "notas": 75,
       "ejemplo": "https://noticiaspmy.com/fallo-con-perspectiva-de-genero-jueza-de-familia-se-declaro-competente-para-resolver-sobre-division-de-bienes/",
@@ -772,8 +772,8 @@
       "metodo": "Sin método automático",
       "estado": "Activo: lectura directa",
       "cobertura": "Revisión completa (lectura directa por RSS y mapa del sitio)",
-      "publicaciones": 23,
-      "notas": 18,
+      "publicaciones": 24,
+      "notas": 19,
       "ejemplo": "https://www.examedia.com.ar/portada/post/88510429",
       "primera_deteccion": "",
       "ultima_deteccion": "",
@@ -1868,25 +1868,6 @@
       "redes": {}
     },
     {
-      "nombre": "Diario Nuevo Día",
-      "alias": [
-        "El Diario Nuevo Día"
-      ],
-      "dominio": "eldiarionuevodia.com.ar",
-      "url": "https://eldiarionuevodia.com.ar",
-      "tipo": "Prensa gráfica",
-      "localidad": "Río Gallegos",
-      "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Sin clasificar",
-      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
-      "publicaciones": 4,
-      "notas": 4,
-      "ejemplo": "",
-      "primera_deteccion": "2026-10-21",
-      "ultima_deteccion": "2026-12-31",
-      "redes": {}
-    },
-    {
       "nombre": "Diario UNO",
       "alias": [
         "diariouno.com.ar"
@@ -2642,6 +2623,23 @@
       }
     },
     {
+      "nombre": "Diario Nuevo Día",
+      "alias": [],
+      "dominio": "",
+      "url": "",
+      "tipo": "Prensa gráfica",
+      "localidad": "Río Gallegos",
+      "metodo": "Sin método automático",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
+      "publicaciones": 2,
+      "notas": 2,
+      "ejemplo": "",
+      "primera_deteccion": "",
+      "ultima_deteccion": "",
+      "redes": {}
+    },
+    {
       "nombre": "Diócesis de Bilbao",
       "alias": [],
       "dominio": "bizkeliza.org",
@@ -2675,6 +2673,23 @@
       "ejemplo": "https://economiasustentable.com/noticias/quedo-firme-la-condena-al-empresario-ricardo-la-regina-por-la-matanza-de-pinguinos-en-punta-tombo/",
       "primera_deteccion": "2026-11-27",
       "ultima_deteccion": "2026-11-27",
+      "redes": {}
+    },
+    {
+      "nombre": "El Diario Nuevo Día",
+      "alias": [],
+      "dominio": "eldiarionuevodia.com.ar",
+      "url": "https://eldiarionuevodia.com.ar",
+      "tipo": "Prensa gráfica",
+      "localidad": "Por verificar",
+      "metodo": "Google Noticias y Bing Noticias",
+      "estado": "Activo: solo por buscadores",
+      "cobertura": "Encontrado por Google Noticias; fuente descubierta automáticamente",
+      "publicaciones": 2,
+      "notas": 2,
+      "ejemplo": "https://www.eldiarionuevodia.com.ar/regionales/condenaron-a-14-anos-de-prision-a-un-hombre-por-abusar-y-mantener-cautiva-a-su-expareja-en-chubut-7888/",
+      "primera_deteccion": "2026-10-21",
+      "ultima_deteccion": "2026-12-31",
       "redes": {}
     },
     {
@@ -2719,8 +2734,8 @@
       "tipo": "Portal digital",
       "localidad": "Por verificar",
       "metodo": "Google Noticias y Bing Noticias",
-      "estado": "Activo: lectura directa",
-      "cobertura": "Revisión completa (lectura directa por mapa del sitio)",
+      "estado": "Sin clasificar",
+      "cobertura": "Sin lista de noticias legible: se busca por Google y Bing",
       "publicaciones": 2,
       "notas": 2,
       "ejemplo": "",
